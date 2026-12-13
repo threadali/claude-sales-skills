@@ -1,6 +1,6 @@
-# Pipeline Full · Claude Sales Skills
+# Pipeline Full · Claude Sales Skills and Agents
 
-Keep your pipeline full with Claude sales skills for prospecting, outreach, discovery calls and proposals.
+Keep your pipeline full with Claude sales skills and agents for prospecting, outreach, discovery calls and proposals.
 
 Work in progress. Not ready to install yet.
 
