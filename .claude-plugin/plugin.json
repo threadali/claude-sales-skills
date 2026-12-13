@@ -1,0 +1,12 @@
+{
+  "name": "pipeline-full-sales",
+  "description": "Keep your pipeline full with Claude sales skills for prospecting, outreach, discovery calls and proposals.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/pipeline-full-sales-claude-skills",
+  "repository": "https://github.com/threadali/pipeline-full-sales-claude-skills",
+  "license": "MIT"
+}
