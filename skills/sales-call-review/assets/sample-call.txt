@@ -1,0 +1,26 @@
+Maya: Thanks for making the time, Sara. I have 30 minutes down. Does that still work?
+Sara: Yes, I have a patient at half past.
+Maya: Good. I would like to understand how new patients find you and book today, then you can decide if it is worth a second conversation. Is it fine if I take notes?
+Sara: Sure.
+Maya: How do most new patients book with you right now?
+Sara: Mostly by phone. We have an online form but hardly anyone finishes it. The front desk says people start it and then call anyway, or they do not call at all.
+Maya: When they do not call at all, how do you find out?
+Sara: We do not, really. I only know because the form tool shows about forty people a week start it and maybe six finish.
+Maya: So roughly thirty four people a week begin to book and stop. What is a new patient worth to you in the first year?
+Sara: Around 900 dollars if they stay for the check ups and one treatment.
+Maya: And of those who drop off, what share do you think would have booked if the form were easy?
+Sara: I would guess a quarter. Some are just looking.
+Maya: Understood. What have you tried so far to fix it?
+Sara: Our web person removed two fields last year. It did not change much. We also tried a chat widget for a month and nobody used it.
+Maya: Who else would be involved in deciding to change the booking flow?
+Sara: Me and my practice manager, Jon. He handles the software side and he will ask about the patient system, because the form has to write into it.
+Maya: That is useful. If nothing changes in the next six months, what happens?
+Sara: Honestly we keep paying for ads that send people to a form they do not finish. That is the part that annoys me.
+Maya: How much are the ads a month?
+Sara: About 2,500.
+Maya: Thank you. Let me say it back. About forty people a week start to book, six finish, you think a quarter of the rest are real, each is worth around 900 dollars, and you pay 2,500 a month to send people there. Jon has to be happy that it works with the patient system. Did I get that right?
+Sara: Yes. And I do not want a six month project.
+Maya: Noted. We rebuild booking flows for clinics and usually start with a two week fix of the form before anything larger. I do not know yet if your patient system allows it, so the next step I would suggest is a 20 minute call with Jon to check that one thing. Would Thursday or Friday suit you both?
+Sara: Thursday at one works. I will ask Jon.
+Maya: I will send the invite for Thursday at one and a short recap of these numbers today so Jon has them.
+Sara: Great, thanks.
