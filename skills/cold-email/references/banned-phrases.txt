@@ -1,0 +1,101 @@
+# Phrases that make a cold email read as mass sent. One per line.
+# check_email.py reads this file. Add your own at the bottom.
+# A line that starts with a hash is a note.
+
+# Stale openers
+i hope this finds you well
+i hope this email finds you well
+i hope you are doing well
+hope you're doing well
+my name is
+i am reaching out
+i'm reaching out
+reaching out because
+i wanted to reach out
+i am writing to
+i'm writing to
+quick question
+allow me to introduce
+
+# Guilt follow ups
+just checking in
+just following up
+just bumping this
+bumping this to the top
+circling back
+following up on my last email
+per my last email
+did you see my last email
+did you get a chance to
+any thoughts on my last
+
+# Fake familiarity and flattery
+as we discussed
+i came across your profile
+i came across your website
+i was impressed by
+love what you're doing
+love what you are doing
+big fan of
+congrats on all the success
+
+# False urgency
+act now
+don't miss out
+last chance
+limited time
+only a few spots
+offer ends
+
+# Hype words
+game changer
+game-changing
+revolutionary
+cutting-edge
+cutting edge
+best-in-class
+best in class
+world-class
+world class
+synergy
+supercharge
+skyrocket
+next level
+10x your
+unlock
+
+# False promises
+guaranteed results
+guarantee results
+guaranteed ranking
+double your revenue
+risk free
+risk-free
+
+# Machine written tells
+delve
+leverage
+utilize
+robust
+seamless
+streamline
+elevate
+in today's fast-paced
+in today's digital landscape
+it's not just
+
+# Weak or generic
+i know you're busy
+i know you are busy
+we help companies like yours
+companies like yours
+touch base
+pick your brain
+hop on a call
+jump on a call
+let me know if you're interested
+let me know if you would like
+
+# Impersonal
+dear sir
+to whom it may concern

@@ -1,0 +1,10 @@
+Subject: Quick Question!
+
+Hi {{first_name}},
+
+I hope this finds you well. My name is Maya and I am reaching out because we help companies like yours leverage cutting-edge SEO to skyrocket revenue. We are a world-class agency with guaranteed results!
+
+- More traffic
+- More leads
+
+Check out https://example.com and https://example.com/pricing and let me know if you would like to hop on a call.

@@ -72,7 +72,7 @@ The output for the sample list, as printed.
 
 | Removed | Company | Reason |
 |---|---|---|
-| Ali | Solo Freelance Studio | Outside the customer profile |
+| Sam | Solo Freelance Studio | Outside the customer profile |
 | Dana | Kite Logistics | Opted out |
 | Lena | Harbour Lane Vets | Red flag check said stop |
 
