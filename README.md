@@ -97,7 +97,7 @@ flowchart LR
 |---|---|
 | `discovery-call` | Prepare a 30 minute call with an agenda, ten questions and the recap |
 | `sales-call-review` | Review a call transcript for talk share, coverage and what to change |
-| `objection-handling` | Draft a calm reply to price, timing, "send me information" and twelve more |
+| `objection-handling` | Draft a calm reply to price, timing, "send me information" and eleven more |
 | `follow-up-sequence` | Follow up after a call, a proposal or a silence, and list who is overdue |
 
 ### Proposal, negotiation and pipeline skills

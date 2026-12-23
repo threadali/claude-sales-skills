@@ -84,6 +84,16 @@ Keep the column names as written so a CRM import works without renaming.
 
 With no web access, give the recipes, the empty template and one filled example row, and say that nothing was looked up.
 
+## Worked example
+Two rows from a batch for a web studio that sells to dental groups in Texas. The studio and both companies are made up.
+
+| company | website | must_haves | signal | contact_name | role | route | route_status | source | status |
+|---|---|---|---|---|---|---|---|---|---|
+| Maple Street Dental | maplestreetdental.example | pass, pass, pass | Marketing coordinator role posted, seen 12 Jan | Sara | Owner dentist | email | published | Team page and careers page | new |
+| Harbour Lane Dental | harbourlanedental.example | pass, fail | None | | | | | Map listing | dropped, single location |
+
+The summary line for the batch. Found 64, passed 50, dropped 14. Top reasons were a single location (9), part of a corporate chain (3) and no contact route (2).
+
 ## Related skills
 `ideal-customer-profile` (who belongs on the list), `account-mapping` (which person in each company), `buying-signals` (why now), `lead-qualification` (the score), `cold-outreach-compliance` (what you may send where).
 
