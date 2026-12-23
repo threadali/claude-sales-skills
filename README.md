@@ -32,10 +32,10 @@ In Claude Code run
 
 Then just ask. "Write a cold email to the owner of this clinic", "Score these leads and tell me who to contact first" or "Review my pipeline for the quarter". Claude picks the right sales skill by itself. You can also call one by name, for example `/pipeline-full-sales:cold-email`.
 
-Already use the [Rank Arrow marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
+Already use the [360 Marketing marketplace](https://github.com/threadali/claude-marketing-skills)? Then one line is enough.
 
 ```
-/plugin install pipeline-full-sales@rankarrow
+/plugin install pipeline-full-sales@360-marketing
 ```
 
 Prefer plain files? Copy the skills and agents into your Claude folder. This works in macOS, Linux and Git Bash on Windows.
@@ -259,9 +259,9 @@ The skills are plain Markdown in the open Agent Skills format, so other tools th
 
 Yes. Everything here is under the MIT licence. You only need your own Claude plan.
 
-## More Claude skills from Rank Arrow
+## More Claude skills like these
 
-All sets install the same way and work together. The hub that lists them all is [Rank Arrow · Claude Skills](https://github.com/threadali/claude-marketing-skills).
+All sets install the same way and work together. The hub that lists them all is [360 Marketing · Claude Skills](https://github.com/threadali/claude-marketing-skills).
 
 | Skill set | What it helps with |
 |---|---|
@@ -291,6 +291,6 @@ Ideas and fixes are welcome as issues or pull requests. Please follow the [Contr
 
 ## Credits
 
-Made by Ali Sheikh. [Rank Arrow](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
+Made by Ali Sheikh. [Website](https://rankarrow.com) · [LinkedIn](https://www.linkedin.com/in/thread-ali/) · [YouTube](https://www.youtube.com/@AliSheikhSEO) · [Facebook](https://www.facebook.com/AliSheikhSEO/)
 
 **License** [MIT](LICENSE)
