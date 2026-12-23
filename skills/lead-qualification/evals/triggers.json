@@ -1,0 +1,24 @@
+{
+  "skill_name": "lead-qualification",
+  "should_trigger": [
+    "is this lead worth chasing",
+    "score these prospects and tell me who to contact first",
+    "qualify this inbound enquiry",
+    "run BANT on this deal",
+    "set up lead scoring for my list"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "anything worrying about this client brief",
+      "belongs_to": "red-flag-check"
+    },
+    {
+      "phrase": "review my pipeline for the quarter",
+      "belongs_to": "pipeline-review"
+    },
+    {
+      "phrase": "define our ideal customer profile",
+      "belongs_to": "ideal-customer-profile"
+    }
+  ]
+}

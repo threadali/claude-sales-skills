@@ -1,0 +1,24 @@
+{
+  "skill_name": "outbound-cadence",
+  "should_trigger": [
+    "build an outbound sequence across email, LinkedIn and phone",
+    "how many touches should I send and how long to wait between them",
+    "plan a prospecting campaign for 100 accounts",
+    "our outreach campaign gets few replies, what is wrong",
+    "set up a sales cadence for my team"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the first cold email",
+      "belongs_to": "cold-email"
+    },
+    {
+      "phrase": "write a follow up after a proposal",
+      "belongs_to": "follow-up-sequence"
+    },
+    {
+      "phrase": "review my pipeline",
+      "belongs_to": "pipeline-review"
+    }
+  ]
+}

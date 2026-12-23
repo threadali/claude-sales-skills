@@ -1,0 +1,24 @@
+{
+  "skill_name": "buying-signals",
+  "should_trigger": [
+    "why should we contact this company now",
+    "what trigger events should I look for",
+    "which hook should I open with for this prospect",
+    "how do I personalise my outreach to this account",
+    "add intent signal columns to my lead list"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold email to Sara",
+      "belongs_to": "cold-email"
+    },
+    {
+      "phrase": "research this company in full before the proposal",
+      "belongs_to": "prospect-research"
+    },
+    {
+      "phrase": "is this lead worth chasing",
+      "belongs_to": "lead-qualification"
+    }
+  ]
+}

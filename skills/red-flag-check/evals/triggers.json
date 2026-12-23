@@ -1,0 +1,24 @@
+{
+  "skill_name": "red-flag-check",
+  "should_trigger": [
+    "is this client a good idea",
+    "anything worrying about this enquiry",
+    "should we take on this customer",
+    "vet this prospect before I send the proposal",
+    "this client feels like a bad fit, check the brief"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "qualify this inbound lead and score it",
+      "belongs_to": "lead-qualification"
+    },
+    {
+      "phrase": "is cold email legal in Germany",
+      "belongs_to": "cold-outreach-compliance"
+    },
+    {
+      "phrase": "write a proposal for this client",
+      "belongs_to": "sales-proposal"
+    }
+  ]
+}

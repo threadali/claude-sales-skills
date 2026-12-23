@@ -1,0 +1,19 @@
+{
+  "skill_name": "ideal-customer-profile",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I run a 3 person bookkeeping firm. Our 12 clients are a mix. 5 restaurants that pay late and argue about scope, 4 ecommerce shops doing over 1 million in sales that stay for years and refer others, and 3 freelancers who leave within months. I want to start outbound. Who should I target?",
+      "expected_output": "A profile card pointing at ecommerce shops above a revenue band, with three to five checkable must haves, hard exclusions for restaurants and freelancers, the buying group, triggers, a targeting line and a note that 12 clients is a hypothesis.",
+      "assertions": [
+        "Recommends targeting the ecommerce segment and bases that on the client evidence given",
+        "Lists three to five must haves that can be checked from public information",
+        "Names hard exclusions and ties them to the restaurants or the freelancers in the evidence",
+        "Writes a one sentence targeting line",
+        "Names buying triggers or the buying group",
+        "Says the profile rests on few customers and is a hypothesis or needs testing"
+      ],
+      "files": []
+    }
+  ]
+}

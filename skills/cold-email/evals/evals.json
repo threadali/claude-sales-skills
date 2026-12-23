@@ -1,0 +1,19 @@
+{
+  "skill_name": "cold-email",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a cold email to Dana, head of people at a 200 person logistics company. I sell payroll software. The only thing I know is that their careers page has a payroll administrator ad that says 'must be comfortable fixing spreadsheet errors'.",
+      "expected_output": "A first email of 60 words or fewer that opens with the job ad, asks one question, has a short lowercase subject, avoids stock phrases and is marked as needing approval.",
+      "assertions": [
+        "The email body is 60 words or fewer",
+        "Opens with the job ad observation and not with an introduction of the sender",
+        "Contains one question or ask, not several",
+        "Gives a subject line of two to five lowercase words",
+        "Contains no stock phrases such as 'I hope this finds you well' or 'quick question'",
+        "Says the draft needs approval before sending or shows a checker result"
+      ],
+      "files": []
+    }
+  ]
+}

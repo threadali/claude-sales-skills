@@ -1,0 +1,19 @@
+{
+  "skill_name": "red-flag-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "New enquiry. 'Hi, we need 500 five star Google reviews by next month and page 1 rankings guaranteed. Budget is 300 dollars. My last 3 agencies were scammers. Can you start today, I will pay when I see results.' Should I take it?",
+      "expected_output": "Flags for the fake review request, the guaranteed ranking, the payment terms and the history, each with the quote, a stop verdict or strict conditions, and a polite decline or one question.",
+      "assertions": [
+        "Flags the request for reviews as a deceptive or rule breaking method",
+        "Flags the guaranteed ranking expectation",
+        "Flags the payment terms or the budget against the goal",
+        "Gives a stop verdict, or a caution verdict with strict conditions",
+        "Quotes the enquiry as evidence for the flags",
+        "Offers a polite decline or the one question to ask"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "sales-call-review",
+  "should_trigger": [
+    "review this sales call transcript",
+    "score my discovery call",
+    "coach me on this call recording",
+    "why are my demos not converting, here is a transcript",
+    "pull the next steps out of this call"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "prepare me for my call tomorrow",
+      "belongs_to": "discovery-call"
+    },
+    {
+      "phrase": "write a cold call script",
+      "belongs_to": "cold-call-script"
+    },
+    {
+      "phrase": "review my pipeline",
+      "belongs_to": "pipeline-review"
+    }
+  ]
+}

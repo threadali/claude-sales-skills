@@ -1,0 +1,24 @@
+{
+  "skill_name": "prospect-research",
+  "should_trigger": [
+    "research this company before my call tomorrow",
+    "write an account brief on Maple Street Dental",
+    "prepare a pre call brief on this prospect",
+    "do account research before I pitch them",
+    "what should I know about this prospect before the meeting"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "what questions should I ask on the discovery call",
+      "belongs_to": "discovery-call"
+    },
+    {
+      "phrase": "build a list of 50 prospects",
+      "belongs_to": "prospect-list-building"
+    },
+    {
+      "phrase": "who do I email at this company",
+      "belongs_to": "account-mapping"
+    }
+  ]
+}

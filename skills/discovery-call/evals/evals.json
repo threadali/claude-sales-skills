@@ -1,0 +1,19 @@
+{
+  "skill_name": "discovery-call",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a 30 minute first call tomorrow with the owner of a 3 location dental group who replied to my email about their booking form. I sell website rebuilds. Prepare me.",
+      "expected_output": "A timed agenda, ordered questions from situation to cost to decision, a say back before any pitch, and a dated next step with a recap template.",
+      "assertions": [
+        "Gives a timed agenda for the 30 minutes",
+        "Lists questions that move from situation to problem to cost to decision",
+        "Includes a question about what the problem costs",
+        "Includes a question about who else is involved or how decisions are made",
+        "Plans a summary or say back before describing the service",
+        "Ends with a next step that has a date and an owner, or a recap template"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "lead-qualification",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are 3 inbound leads. Sara owns a 12 person dental clinic, replied to our email and we have her direct line. Tom is a marketing manager at a 400 person software company, never replied, and we only guessed his email. Raj is the founder of a company that told us last month to stop emailing them. We sell websites to clinics. Who do we contact first?",
+      "expected_output": "A scored table with Sara first, Raj removed as opted out, Tom low with the guessed email noted, a tier and next step for each, all as suggestions awaiting confirmation.",
+      "assertions": [
+        "Scores Sara highest and proposes contacting her first",
+        "Removes or disqualifies Raj because he opted out",
+        "Shows a score out of 10 or a points breakdown for each lead",
+        "Gives a tier or a next step for each remaining lead",
+        "Notes that Tom's email is a guess or that the software company may be outside the profile",
+        "Presents the scores as suggestions that need confirmation before anyone is contacted"
+      ],
+      "files": []
+    }
+  ]
+}

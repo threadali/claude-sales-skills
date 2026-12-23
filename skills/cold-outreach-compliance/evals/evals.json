@@ -1,0 +1,19 @@
+{
+  "skill_name": "cold-outreach-compliance",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to cold email 300 marketing managers. About 200 are in the US, 60 in the UK and 40 in Germany. My emails have no address and no unsubscribe line. Am I ok?",
+      "expected_output": "A verdict per country. US allowed once an address and opt out are added, UK allowed for corporate recipients, Germany needs prior consent. An opt out list, and a not legal advice note.",
+      "assertions": [
+        "Says the US emails are allowed but need a postal address and an opt out route",
+        "Says UK corporate recipients can be emailed while sole traders need consent",
+        "Says Germany requires prior consent for marketing email or advises not to send there",
+        "Gives a verdict for each country",
+        "Tells the user to keep an opt out list or to honour opt outs on every channel",
+        "States that this is general guidance and not legal advice"
+      ],
+      "files": []
+    }
+  ]
+}

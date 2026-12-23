@@ -1,0 +1,19 @@
+{
+  "skill_name": "objection-handling",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A prospect replied to my proposal for a 6,000 website. 'Looks good but we already work with an agency and I'd need to run it past my business partner anyway.' Write my reply.",
+      "expected_output": "A short reply that acknowledges, asks one question, offers a second opinion or a joint call with the partner, gives no discount and invents nothing.",
+      "assertions": [
+        "Acknowledges the concern without attacking the current agency",
+        "Asks a question to find the real concern",
+        "Offers a second opinion, a smaller step or a joint call with the partner",
+        "Does not offer a discount",
+        "Does not invent proof, urgency or scarcity",
+        "Keeps the reply short and marks it as a draft or for approval"
+      ],
+      "files": []
+    }
+  ]
+}

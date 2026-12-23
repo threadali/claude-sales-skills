@@ -1,6 +1,6 @@
 ---
 name: prospect-research
-description: Research one prospect company before outreach, a call or a proposal and get a one page account brief with every fact sourced. Covers what they sell and to whom, size and model, online footprint, the people who decide, recent changes, three competitors, the likely gap you can fix, a suggested hook and the open questions. Use when asked to research a company or a prospect, prepare for a sales call or meeting, write an account brief or a pre call brief, or do account research before a pitch or a proposal.
+description: Research one prospect company before outreach, a call or a proposal and get a one page account brief with every fact sourced. Covers what they sell and to whom, size and model, online footprint, the people who decide, recent changes, three competitors, the likely gap you can fix, a suggested way in and the questions still open. Use when asked to research a company or a prospect, prepare for a sales call or meeting, write an account brief or a pre call brief, or do account research before a pitch or a proposal.
 metadata:
   version: 1.0.0
 ---

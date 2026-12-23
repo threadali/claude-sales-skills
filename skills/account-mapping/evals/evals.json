@@ -1,0 +1,19 @@
+{
+  "skill_name": "account-mapping",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I am trying to sell a 60,000 a year analytics contract to a 500 person retailer. My only contact is a junior analyst who likes our product. How do I get this deal moving?",
+      "expected_output": "A buying group map with roles to find, a plan that works through the junior contact as champion, a forwardable note or joint call, and contact rules for several people.",
+      "assertions": [
+        "Says to work with the junior contact as a champion and not to go around them",
+        "Names the roles to find, including the person who signs or controls the budget",
+        "Suggests asking how decisions get made or who else would want a say",
+        "Offers a note the contact can forward or a short joint call",
+        "Recommends reaching several people for a deal of this size, with a different angle for each",
+        "Includes contact rules such as gaps between touches or pausing when anyone replies"
+      ],
+      "files": []
+    }
+  ]
+}

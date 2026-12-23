@@ -1,0 +1,24 @@
+{
+  "skill_name": "sales-proposal",
+  "should_trigger": [
+    "write a proposal for this client",
+    "turn my discovery notes into a proposal",
+    "quote this website project with three packages",
+    "write a statement of work",
+    "review my proposal before it goes out"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "they want a discount on the quote",
+      "belongs_to": "price-negotiation"
+    },
+    {
+      "phrase": "the prospect went quiet after my proposal",
+      "belongs_to": "follow-up-sequence"
+    },
+    {
+      "phrase": "should we take on this customer",
+      "belongs_to": "red-flag-check"
+    }
+  ]
+}

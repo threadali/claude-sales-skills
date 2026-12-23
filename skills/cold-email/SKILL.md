@@ -89,7 +89,7 @@ Body     45 words
 Result: PASS. 0 to consider. A person still reads and approves it before it is sent.
 ```
 
-The same check on `assets/sample-bad.txt` ends with "Result: FIX 9 problems before approval. 2 to consider." and names 13 banned phrases. For a later email in the thread add `--followup` and `--max-words 75`. The phrase list is plain text in [banned-phrases.txt](references/banned-phrases.txt), so add your own.
+The same check on `assets/sample-bad.txt` ends with a result line that says FIX 9 problems before approval, and it names 13 banned phrases. For a later email in the thread add `--followup` and `--max-words 75`. The phrase list is plain text in [banned-phrases.txt](references/banned-phrases.txt), so add your own.
 
 With no shell, check by hand against the same list. Word count, subject rules, banned phrases, placeholders, links, one ask, plain text.
 

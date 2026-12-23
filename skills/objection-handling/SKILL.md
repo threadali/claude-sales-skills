@@ -1,6 +1,6 @@
 ---
 name: objection-handling
-description: Answer sales objections calmly and keep the conversation honest. Uses five steps, listen, acknowledge, ask, respond and confirm, and gives a first move and a reply draft for too expensive, no budget, not now, send me information, not interested, we already have a supplier, I need to ask my boss, we tried this before and can you guarantee results. Use when a prospect pushes back in an email, a call or a message, when asked how to respond to an objection or a brush off, to write objection replies, or to build an objection handling sheet for a team.
+description: Answer sales objections calmly and keep the conversation honest. Uses five steps, listen, acknowledge, ask, respond and confirm, and gives a first move and a reply draft for too expensive, no budget, not now, send me information, not interested, we already have a supplier, I need to ask my boss, we tried this before and can you guarantee results. Use when a prospect or a client pushes back in an email, a call or a message, when asked how to respond to an objection or a brush off, to write objection replies, or to build an objection handling sheet for a team.
 metadata:
   version: 1.0.0
 ---

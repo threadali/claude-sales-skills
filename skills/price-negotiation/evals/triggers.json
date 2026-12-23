@@ -1,0 +1,24 @@
+{
+  "skill_name": "price-negotiation",
+  "should_trigger": [
+    "the client wants a discount",
+    "they said a competitor is cheaper",
+    "they sent a counter offer",
+    "how do I prepare for the pricing conversation",
+    "they want more for the same price"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the proposal for this client",
+      "belongs_to": "sales-proposal"
+    },
+    {
+      "phrase": "they said send me some information",
+      "belongs_to": "objection-handling"
+    },
+    {
+      "phrase": "should we take on this customer",
+      "belongs_to": "red-flag-check"
+    }
+  ]
+}

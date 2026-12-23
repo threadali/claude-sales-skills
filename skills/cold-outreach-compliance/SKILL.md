@@ -56,7 +56,7 @@ Anywhere else, look up the country before sending and treat it as fix first unti
 |---|---|
 | From name and address | A real person or company, and a mailbox that is read |
 | Subject | True to the content. No fake reply or forward marks |
-| Body | Says who you are. For EU and UK recipients, says where you found them when they ask or in the first message |
+| Body | Says who you are. For EU and UK recipients, the first message also says where you found their details and that they can object |
 | Postal address | A valid one for the sender, in the footer |
 | Opt out line | One plain sentence, such as "Reply with no thanks and I will not write again" |
 

@@ -1,0 +1,24 @@
+{
+  "skill_name": "linkedin-outreach",
+  "should_trigger": [
+    "write a LinkedIn connection request to a marketing director",
+    "draft a LinkedIn DM to this prospect",
+    "how many connection requests can I send a day",
+    "write an InMail to a founder",
+    "plan a LinkedIn prospecting sequence"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold email to a founder",
+      "belongs_to": "cold-email"
+    },
+    {
+      "phrase": "plan a sequence across email and phone for 100 accounts",
+      "belongs_to": "outbound-cadence"
+    },
+    {
+      "phrase": "write a LinkedIn post about our product launch",
+      "belongs_to": "none"
+    }
+  ]
+}

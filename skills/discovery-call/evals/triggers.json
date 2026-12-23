@@ -1,0 +1,24 @@
+{
+  "skill_name": "discovery-call",
+  "should_trigger": [
+    "prepare me for a discovery call tomorrow",
+    "what questions should I ask a prospect on the first call",
+    "write an agenda for my intro call",
+    "write the recap after my sales meeting",
+    "give me a discovery script"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "review this call transcript and score it",
+      "belongs_to": "sales-call-review"
+    },
+    {
+      "phrase": "write a cold call opener",
+      "belongs_to": "cold-call-script"
+    },
+    {
+      "phrase": "research the company before the meeting",
+      "belongs_to": "prospect-research"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "pipeline-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review my pipeline. Target this quarter is 50,000 and I have won 10,000 so far. Open deals. A, proposal, 20,000, last contact 5 weeks ago, no next step. B, discovery, 8,000, last contact yesterday, call booked Friday. C, negotiation, 12,000, last contact 3 days ago, contract review Thursday. D, qualified, no amount yet, last contact 3 weeks ago.",
+      "expected_output": "Open pipeline of 40,000 against 40,000 still to win, thin coverage, deal A and deal D flagged, one action per deal and a forecast labelled as an estimate.",
+      "assertions": [
+        "Totals the open pipeline at 40,000 or lists amounts by stage",
+        "Flags deal A as stale with no next step",
+        "Flags deal D for a missing amount or for being stale",
+        "Compares the open pipeline with the 40,000 still to win and says coverage is thin",
+        "Gives one action for each deal",
+        "Says the forecast is an estimate or uses a chance per stage"
+      ],
+      "files": []
+    }
+  ]
+}

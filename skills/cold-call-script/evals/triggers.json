@@ -1,0 +1,24 @@
+{
+  "skill_name": "cold-call-script",
+  "should_trigger": [
+    "write a cold call script for calling dental clinics",
+    "what do I say to get past the gatekeeper",
+    "write a voicemail script",
+    "give me a cold call opener",
+    "how do I book meetings by phone"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "prepare questions for my discovery call",
+      "belongs_to": "discovery-call"
+    },
+    {
+      "phrase": "review this call transcript",
+      "belongs_to": "sales-call-review"
+    },
+    {
+      "phrase": "is cold email legal in the UK",
+      "belongs_to": "cold-outreach-compliance"
+    }
+  ]
+}

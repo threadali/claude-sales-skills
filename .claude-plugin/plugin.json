@@ -1,12 +1,13 @@
 {
   "name": "pipeline-full-sales",
-  "description": "Keep your pipeline full with Claude sales skills and agents for prospecting, outreach, discovery calls and proposals.",
-  "version": "0.1.0",
+  "description": "Claude sales skills and agents that keep your pipeline full. 19 skills and 6 agents for ideal customer profiles, prospect lists, buying signals, lead qualification, cold email, LinkedIn outreach, cold calls, discovery calls, objection handling, sales proposals, price negotiation and pipeline reviews. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/pipeline-full-sales-claude-skills",
   "repository": "https://github.com/threadali/pipeline-full-sales-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["sales", "claude skills", "claude code", "agent skills", "subagents", "sales skills", "cold email", "cold outreach", "prospecting", "lead generation", "lead qualification", "ideal customer profile", "buying signals", "linkedin outreach", "cold calling", "discovery call", "objection handling", "sales proposal", "negotiation", "pipeline review", "sales forecast", "b2b sales", "outbound sales", "sales agent"]
 }

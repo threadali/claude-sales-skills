@@ -1,0 +1,19 @@
+{
+  "skill_name": "linkedin-outreach",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write me a LinkedIn connection request for the CFO of a mid sized construction firm. I sell invoicing software. Also, can I just use an automation tool to send 200 of these a day?",
+      "expected_output": "A warning about automation and the account, a far lower daily limit, a short note with no pitch or link, and a request for a real signal about the person.",
+      "assertions": [
+        "Warns that automation tools can break LinkedIn's terms and put the account at risk",
+        "Advises against 200 a day and gives a much lower daily limit",
+        "The connection note is under 300 characters",
+        "The note contains no pitch and no link",
+        "Asks for a specific signal about the person, or flags that one is needed, rather than inventing one",
+        "Says a person should send the messages by hand"
+      ],
+      "files": []
+    }
+  ]
+}

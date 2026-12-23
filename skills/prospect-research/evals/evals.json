@@ -1,0 +1,19 @@
+{
+  "skill_name": "prospect-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a call on Friday with the operations director of a regional courier company called Kite Logistics, about 80 staff. The company is made up for this test. I sell route planning software. You have no web access. Prepare the research brief.",
+      "expected_output": "The empty one page brief with where to look for each section, everything marked not checked, a labelled hypothesis and the questions to ask.",
+      "assertions": [
+        "Returns a brief with sections such as company, size, people, recent changes, competitors, hypothesis and unknowns",
+        "Marks lines as verified, inferred or unknown, or says everything is not checked",
+        "Says where to look for each section because nothing could be looked up",
+        "Does not invent facts, numbers or names about the company",
+        "Ends with questions to ask on the call or a list of unknowns",
+        "Labels any hypothesis or hook as a guess"
+      ],
+      "files": []
+    }
+  ]
+}

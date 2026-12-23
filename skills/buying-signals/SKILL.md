@@ -1,6 +1,6 @@
 ---
 name: buying-signals
-description: Spot the signs that a company needs what you sell right now, rank them and pick the one hook to open with. Covers need, spend, timing, change and public pain signals such as hiring, funding, a new leader, a weak website, poor reviews, ads running or a tool switch, each with a source, a date and a confidence mark. Use when asked why now for a prospect, which trigger events or intent signals to look for, which hook or angle to lead with, how to personalise outreach, or to add signal columns to a lead list.
+description: Spot the signs that a company needs what you sell right now, rank them and pick the one hook to open with. Covers need, spend, timing, change and public pain signals such as hiring, funding, a new leader, a weak website, poor reviews, ads running or a tool switch, each with a source, a date and a confidence mark. Use when asked why now for a prospect or why to contact a company at all, which trigger events or intent signals to look for, which hook or angle to open with, how to personalise outreach, or to add signal columns to a lead list.
 metadata:
   version: 1.0.0
 ---

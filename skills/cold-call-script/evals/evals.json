@@ -1,0 +1,19 @@
+{
+  "skill_name": "cold-call-script",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a cold call script for calling owners of roofing companies about our lead tracking software. Include what to say if I get voicemail.",
+      "expected_output": "A script with a permission opener, a one line reason, open questions, a small ask with time options, a short voicemail and a note on do not call rules.",
+      "assertions": [
+        "Opens by saying who is calling and asks permission for a short amount of time",
+        "Gives a one line reason for the call or a slot for one specific observation",
+        "Includes open questions for the prospect",
+        "The ask is a short meeting with specific time options",
+        "Includes a voicemail of about 50 words or under 20 seconds",
+        "Mentions do not call rules or stopping when asked"
+      ],
+      "files": []
+    }
+  ]
+}

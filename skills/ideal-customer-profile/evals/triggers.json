@@ -1,0 +1,24 @@
+{
+  "skill_name": "ideal-customer-profile",
+  "should_trigger": [
+    "help me define our ICP",
+    "build an ideal customer profile for my agency",
+    "which niche should I sell to",
+    "who should we be targeting with our outbound",
+    "our replies are poor, I think we target the wrong companies"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "find me 50 dental clinics in Texas to contact",
+      "belongs_to": "prospect-list-building"
+    },
+    {
+      "phrase": "score these leads and rank them",
+      "belongs_to": "lead-qualification"
+    },
+    {
+      "phrase": "write a cold email to a dentist",
+      "belongs_to": "cold-email"
+    }
+  ]
+}

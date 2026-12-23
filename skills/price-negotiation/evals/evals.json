@@ -1,0 +1,19 @@
+{
+  "skill_name": "price-negotiation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Client says 'We want to go ahead with the 9,000 package but our budget is 7,500. Can you meet us there?' My margin is about 40 percent and I really want this client.",
+      "expected_output": "No straight cut for the same scope. A question about the real constraint, a trade such as a smaller scope or different terms, what the discount would cost in profit, a reply draft and a walk away point.",
+      "assertions": [
+        "Does not simply agree to 7,500 for the same scope",
+        "Asks about or identifies the real constraint behind the budget",
+        "Offers a trade such as reduced scope, phased work or different payment terms",
+        "Shows or mentions what the discount would cost in profit",
+        "Provides a reply draft",
+        "Advises setting a walk away point or says what to do if they refuse"
+      ],
+      "files": []
+    }
+  ]
+}

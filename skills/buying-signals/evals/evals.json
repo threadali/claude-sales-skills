@@ -1,0 +1,19 @@
+{
+  "skill_name": "buying-signals",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I sell payroll software. Here is what I found on a prospect, a 60 person logistics firm. They posted a job ad for a payroll administrator last week that says 'must be comfortable fixing spreadsheet errors'. They raised funding 14 months ago. Two reviews from last month complain about late pay. And I think they probably use Excel. Which should I open with?",
+      "expected_output": "The job ad wording chosen as the single hook, funding dropped as stale, the Excel guess treated as inferred, and one observation sentence.",
+      "assertions": [
+        "Picks the job ad wording as the hook to lead with",
+        "Says the funding news is too old to use",
+        "Treats 'probably use Excel' as inferred and says it must be asked as a question or not stated as fact",
+        "Uses only one signal in the suggested opening line",
+        "Phrases the hook as an observation rather than a criticism",
+        "Marks confidence or freshness for the signals"
+      ],
+      "files": []
+    }
+  ]
+}

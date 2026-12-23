@@ -1,0 +1,24 @@
+{
+  "skill_name": "cold-email",
+  "should_trigger": [
+    "write a cold email to the owner of a dental clinic",
+    "my cold emails get no replies, fix this one",
+    "write a three email outreach sequence",
+    "give me subject lines for my prospecting email",
+    "personalise these cold emails for my list"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a follow up after the proposal I sent",
+      "belongs_to": "follow-up-sequence"
+    },
+    {
+      "phrase": "is cold email legal in Germany",
+      "belongs_to": "cold-outreach-compliance"
+    },
+    {
+      "phrase": "write a LinkedIn message to a prospect",
+      "belongs_to": "linkedin-outreach"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "sales-call-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review this call. Rep: Hi, thanks for joining. Let me tell you about our platform. We have 40 integrations, AI reporting and a mobile app. We were founded in 2019 and have 300 customers. Our pricing starts at 500 a month. Buyer: Ok. We mostly struggle with late invoices. Rep: Great, our platform handles invoices too. It also does payroll and expenses. Should I send a proposal? Buyer: Sure, send something over. Rep: Will do, bye.",
+      "expected_output": "A low score with quotes. The rep talked far more than the buyer, pitched before asking, did not follow up on late invoices, found no cost or decision process and left with a vague next step.",
+      "assertions": [
+        "Says the rep talked far more than the buyer, or reports a talk share",
+        "Says the rep pitched before asking questions",
+        "Notes that the buyer's comment about late invoices was not followed up",
+        "Says no cost, decision process or decision maker was established",
+        "Says the next step is vague and has no date",
+        "Gives specific things to change and a low score"
+      ],
+      "files": []
+    }
+  ]
+}

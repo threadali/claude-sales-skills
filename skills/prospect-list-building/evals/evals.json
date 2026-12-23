@@ -1,0 +1,19 @@
+{
+  "skill_name": "prospect-list-building",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a list of 20 physiotherapy clinics in Manchester with 2 or more locations that I can contact about a new website. You have no web access right now, so tell me exactly how to do it and give me the template.",
+      "expected_output": "Search recipes and named public sources, a list template with source and contact route columns, a clean up step, and a plain statement that nothing was looked up.",
+      "assertions": [
+        "Gives repeatable search recipes or named public sources for finding the clinics",
+        "Provides a list template whose columns include a source and a contact route or its status",
+        "Says plainly that nothing was looked up or verified",
+        "Includes a step to remove duplicates, existing customers or people who opted out",
+        "Says guessed email addresses must be labelled as guesses or not presented as verified",
+        "Does not present invented clinic names or contact details as real"
+      ],
+      "files": []
+    }
+  ]
+}

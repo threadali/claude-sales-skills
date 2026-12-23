@@ -1,0 +1,19 @@
+{
+  "skill_name": "follow-up-sequence",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I sent a proposal to a clinic owner 6 days ago and have heard nothing. I sent one 'did you get it' email on day 2. What do I send now, and when do I stop?",
+      "expected_output": "A draft that adds something new, the remaining schedule with touches near day 10 and day 17, a close the loop message and the stop rules.",
+      "assertions": [
+        "Provides a follow up draft that adds something new and is not only a check in",
+        "Gives the remaining schedule with a touch around day 10 and a final one around day 17",
+        "Includes or describes a close the loop message",
+        "Does not use phrases such as 'just checking in' or 'bumping this'",
+        "Says to stop on an opt out or a clear no",
+        "Marks the drafts as needing approval or as sent by a person"
+      ],
+      "files": []
+    }
+  ]
+}

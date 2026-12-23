@@ -1,0 +1,24 @@
+{
+  "skill_name": "cold-outreach-compliance",
+  "should_trigger": [
+    "is cold email legal in Germany",
+    "can I email prospects in the UK under GDPR",
+    "what does my unsubscribe footer need to say",
+    "someone asked me to delete their data, what do I do",
+    "check this campaign against CAN-SPAM"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a cold email",
+      "belongs_to": "cold-email"
+    },
+    {
+      "phrase": "is this client a good idea",
+      "belongs_to": "red-flag-check"
+    },
+    {
+      "phrase": "write a LinkedIn connection request",
+      "belongs_to": "linkedin-outreach"
+    }
+  ]
+}

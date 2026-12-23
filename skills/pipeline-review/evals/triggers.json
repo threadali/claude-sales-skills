@@ -1,0 +1,24 @@
+{
+  "skill_name": "pipeline-review",
+  "should_trigger": [
+    "review my pipeline",
+    "forecast my sales for this quarter",
+    "which deals are stuck",
+    "do I have enough pipeline coverage to hit target",
+    "clean up this CRM export of deals"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "which leads are overdue for a follow up",
+      "belongs_to": "follow-up-sequence"
+    },
+    {
+      "phrase": "score these prospects",
+      "belongs_to": "lead-qualification"
+    },
+    {
+      "phrase": "review this sales call transcript",
+      "belongs_to": "sales-call-review"
+    }
+  ]
+}

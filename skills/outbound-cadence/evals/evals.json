@@ -1,0 +1,19 @@
+{
+  "skill_name": "outbound-cadence",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Plan an outbound sequence for 60 accounting firms in the UK starting Monday 2 March 2026. I can use email and phone but not LinkedIn.",
+      "expected_output": "A dated plan with email and phone touches only, emails about five working days apart, stop rules, numbers to watch and a pointer to the UK rules.",
+      "assertions": [
+        "Gives a dated plan that skips weekends",
+        "Uses only email and phone touches",
+        "Keeps email touches about five working days apart and stays at seven touches or fewer",
+        "States stop rules for a reply and for an opt out",
+        "Lists numbers to watch such as reply rate or bounce rate",
+        "Mentions UK rules or points to a compliance check"
+      ],
+      "files": []
+    }
+  ]
+}

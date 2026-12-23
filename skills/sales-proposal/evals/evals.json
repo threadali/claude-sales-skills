@@ -1,0 +1,19 @@
+{
+  "skill_name": "sales-proposal",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a proposal. Discovery notes. Maple Street Dental, 3 clinics. About 40 people a week start the booking form and 6 finish. The owner thinks a quarter of the rest would book. A patient is worth about 900 in year one. Ads cost 2,500 a month. The practice manager must approve the patient system integration. The owner does not want a 6 month project. My prices are form fix 2,400, full rebuild 9,000, rebuild plus 3 months support 15,000.",
+      "expected_output": "A short proposal with a summary in the buyer's numbers, three priced options with one recommended, scope and out of scope, the integration named as a risk, no promised result and a dated next step.",
+      "assertions": [
+        "Opens with a summary that uses the buyer's own numbers",
+        "Offers three options with prices and marks one as recommended",
+        "States what is out of scope or what is needed from the buyer",
+        "Does not promise a number of bookings or a guaranteed result",
+        "Names the patient system integration as a risk or an assumption",
+        "Ends with one next step and a date or a validity period"
+      ],
+      "files": []
+    }
+  ]
+}

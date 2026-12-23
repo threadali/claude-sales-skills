@@ -1,0 +1,24 @@
+{
+  "skill_name": "prospect-list-building",
+  "should_trigger": [
+    "build me a lead list of accounting firms in Leeds",
+    "find companies to sell our software to",
+    "find leads for my web design business",
+    "clean up and dedupe this prospect list before we send",
+    "do lead generation for outbound for my agency"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "score this lead list",
+      "belongs_to": "lead-qualification"
+    },
+    {
+      "phrase": "research Acme Corp before my call",
+      "belongs_to": "prospect-research"
+    },
+    {
+      "phrase": "define our ideal customer profile",
+      "belongs_to": "ideal-customer-profile"
+    }
+  ]
+}

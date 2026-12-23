@@ -1,0 +1,24 @@
+{
+  "skill_name": "account-mapping",
+  "should_trigger": [
+    "who do I email at this company",
+    "how do I get to the budget holder",
+    "map the stakeholders in this deal",
+    "I only have a junior contact, what now",
+    "how do I multi thread this account"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "research this company",
+      "belongs_to": "prospect-research"
+    },
+    {
+      "phrase": "write a LinkedIn connection note",
+      "belongs_to": "linkedin-outreach"
+    },
+    {
+      "phrase": "find me companies to sell to",
+      "belongs_to": "prospect-list-building"
+    }
+  ]
+}
