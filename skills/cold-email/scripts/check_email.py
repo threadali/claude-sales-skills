@@ -5,8 +5,14 @@ Usage:
     python scripts/check_email.py draft.txt
     python scripts/check_email.py draft.txt --max-words 75 --followup
 
-The first line of the draft may be "Subject: your subject". The rest is the body.
-Banned phrases are read from references/banned-phrases.txt next to this script.
+Layout of the draft file:
+    Subject: your subject        (first line, optional)
+    the message
+    --                           (optional, a line with two hyphens)
+    name, company, postal address and opt out line
+
+Everything under the two hyphen line is the signature and footer. It is not counted
+as part of the message. Banned phrases are read from references/banned-phrases.txt.
 Exit code 0 means nothing to fix, 1 means at least one problem, 2 means the file could not be read.
 """
 import argparse
@@ -52,6 +58,20 @@ def main():
     if lines and lines[0].lower().startswith("subject:"):
         subject = lines[0].split(":", 1)[1].strip()
         lines = lines[1:]
+    else:
+        # A short first line, a blank line and then a greeting is read as a subject.
+        rest = [l.strip() for l in lines[1:] if l.strip()]
+        first = lines[0].strip() if lines else ""
+        if (first and len(lines) > 2 and not lines[1].strip() and len(words_of(first)) <= 8
+                and rest and GREETING.match(rest[0]) and not GREETING.match(first)):
+            subject = first
+            lines = lines[1:]
+    footer = ""
+    for number, line in enumerate(lines):
+        if line.strip() == "--":
+            footer = "\n".join(lines[number + 1:]).strip()
+            lines = lines[:number]
+            break
     body = "\n".join(lines).strip()
     if not body:
         print("Cannot check this draft. The body is empty.")
@@ -94,8 +114,12 @@ def main():
     add("Banned phrases", "FIX" if hits else "OK", ", ".join(hits) if hits else "none found")
 
     # Placeholders
-    slots = re.findall(r"\{\{[^}]*\}\}|\{[A-Za-z_ ]+\}|\[[A-Za-z_ ]+\]|<[A-Za-z_ ]+>|%[A-Z_]+%|\bFNAME\b", body)
+    slot = r"\{\{[^}]*\}\}|\{[A-Za-z_ ]+\}|\[[A-Za-z_ ]+\]|<[A-Za-z_ ]+>|%[A-Z_]+%|\bFNAME\b"
+    slots = re.findall(slot, body)
     add("Unfilled placeholders", "FIX" if slots else "OK", ", ".join(slots) if slots else "none")
+    footer_slots = re.findall(slot, footer)
+    if footer_slots:
+        add("Footer to fill in", "NOTE", "Fill before sending: " + ", ".join(footer_slots))
 
     # Links
     links = len(re.findall(r"https?://|www\.", body, re.I))
@@ -149,6 +173,8 @@ def main():
     if subject is not None:
         print('Subject  "%s"' % subject)
     print("Body     %d words" % count)
+    if footer:
+        print("Footer   %d lines, not counted" % len([l for l in footer.split("\n") if l.strip()]))
     print()
     print("| Check | Result | Detail |")
     print("|---|---|---|")

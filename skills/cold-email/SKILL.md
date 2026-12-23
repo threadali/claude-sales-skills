@@ -59,7 +59,7 @@ One frame per email. Mixing two makes it long.
 | austin form step two | Boost your revenue 10x | Hype and a promise |
 
 ## Check every draft
-Save the draft as a text file with the subject on the first line, then run the checker from this skill's folder. Use `python3` where `python` is not found.
+Save the draft as a text file. The first line is `Subject:` followed by the subject. Put the sender's name, postal address and opt out line under a line that holds only `--`, so the checker does not count them as part of the message. Then run the checker from this skill's folder. Use `python3` where `python` is not found.
 
 ```
 python scripts/check_email.py assets/sample-good.txt
@@ -69,14 +69,15 @@ The output for the sample draft, as printed.
 
 ```
 Subject  "booking page on mobile"
-Body     45 words
+Body     42 words
+Footer   4 lines, not counted
 
 | Check | Result | Detail |
 |---|---|---|
 | Subject length | OK | 4 words, aim for 2 to 5 |
 | Subject case | OK | lowercase |
 | Subject punctuation | OK | none |
-| Body length | OK | 45 words |
+| Body length | OK | 42 words |
 | Banned phrases | OK | none found |
 | Unfilled placeholders | OK | none |
 | Links | OK | 0 |
@@ -106,8 +107,11 @@ on a phone. Three recent reviews mention giving up and calling.
 
 Is the long form there on purpose, or is it something you would want shorter?
 
+--
 Maya
 Fieldnote Studio
+12 Example Street, Austin, Texas
+Not for you? Reply "no thanks" and I will not write again.
 ```
 
 ```
