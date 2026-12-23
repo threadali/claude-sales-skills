@@ -1,0 +1,9 @@
+name,company,role_level,company_fit,signal,engaged,reachable,opted_out,red_flag
+Sara,Maple Street Dental,decision,3,verified,yes,yes,no,
+Tom,Bluepeak Software,manager,3,inferred,no,yes,no,
+Priya,Fernhill Accounting,senior,3,verified,no,yes,no,
+Marco,Oakline Roofing,decision,2,none,no,no,no,
+Ali,Solo Freelance Studio,decision,0,none,no,yes,no,
+Dana,Kite Logistics,senior,3,verified,no,yes,yes,
+Jon,Tidewater Physio,other,1,inferred,no,no,no,
+Lena,Harbour Lane Vets,decision,3,inferred,no,yes,no,stop
