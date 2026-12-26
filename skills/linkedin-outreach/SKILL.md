@@ -1,18 +1,18 @@
 ---
 name: linkedin-outreach
-description: Write LinkedIn outreach that gets accepted and answered without risking the account. Drafts a connection note under 300 characters, a first message, one follow up and a comment first warm up plan, with safe daily limits and a plain warning about automation tools. Use when asked to write a LinkedIn connection request or note, a LinkedIn message or DM to a prospect, an InMail, a LinkedIn prospecting sequence, or how many connection requests to send a day.
+description: Write LinkedIn outreach that gets accepted and answered without risking the account. Drafts a connection note under 200 characters, a first message, one follow up and a comment first warm up plan, with cautious daily limits and a plain warning about automation tools. Use when asked to write a LinkedIn connection request or note, a LinkedIn message or DM to a prospect, an InMail, a LinkedIn prospecting sequence, or how many connection requests to send a day.
 metadata:
   version: 1.0.0
 ---
 
 # LinkedIn outreach
 
-LinkedIn works when a real person sends a short, specific note to someone who has a reason to care. This skill drafts those notes and keeps the volume inside limits that do not put the account at risk.
+LinkedIn works when a real person sends a short, specific note to someone who has a reason to care. This skill drafts those notes and keeps the volume low enough for one person to do by hand.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
 ## Read this first
-Automating LinkedIn with bots, browser extensions that send for you or scraped contact lists can break the LinkedIn user agreement and get an account restricted or closed. Say this once, plainly, and then the person decides. The safe route is the one this skill uses. It writes the drafts and a person sends each one by hand from their own account.
+Automating LinkedIn with bots, browser extensions that send for you or scraped contact lists can break the [LinkedIn user agreement](https://www.linkedin.com/legal/user-agreement) and get an account restricted. LinkedIn says so on its page about [prohibited software](https://www.linkedin.com/help/linkedin/answer/a1341387), checked 2026-12-26. Say this once, plainly, and then the person decides. The safe route is the one this skill uses. It writes the drafts and a person sends each one by hand from their own account.
 
 ## Ground rules, never broken
 - A person sends every message. This skill only drafts.
@@ -36,7 +36,7 @@ Ask only when the answer changes the draft.
 | Question | Why it matters | If nobody answers |
 |---|---|---|
 | What did this person or firm publish that you want to mention | Without it there is no note | Ask for one link, and give the shape with a gap in brackets |
-| How long may a note be in your account | A note that is too long cannot be sent | Write under 200 characters, which fits both cases in the table |
+| How long may a note be in your account | A note that is too long cannot be sent | Write under 200 characters, the shorter of the two limits LinkedIn names |
 | Has an email gone out already | The note must not repeat it | Assume no, and put "check sent mail" on the list |
 
 ## Where the facts come from
@@ -57,20 +57,20 @@ When the profile and the company page differ on the role, use the newer one, or 
 | They accepted long ago and you never spoke | The first message, with a fresh signal | "Thanks for connecting" |
 | They sent you the request | Thank them, and ask what made them write | Your offer, unless they ask |
 | You cannot connect and have InMail | The shape of a first cold email | A long introduction of your firm |
-| Someone wants 200 a day by a tool | One plain warning, the safe pace, then their decision | Help with setting up the tool to avoid being noticed |
+| Someone wants 200 a day by a tool | One plain warning, the cautious pace, then their decision | Help with setting up the tool to avoid being noticed |
 
 ## Message shapes
 
 | Message | Limit | What goes in | What stays out |
 |---|---|---|---|
-| Connection note | 300 characters, and 200 on a free account | One specific observation about them and why you want to connect | A pitch, a link, a meeting request |
+| Connection note | 200 characters. A Premium account may allow 300 | One specific observation about them and why you want to connect | A pitch, a link, a meeting request |
 | First message after they accept | Under 80 words | Thanks in three words, the observation again in one line, one easy question | A deck, a calendar link |
 | Follow up, once | Under 50 words, a week later | One new fact or a useful resource | "Just checking in" |
 | InMail, when you cannot connect | A subject of 2 to 5 words and under 100 words | The same shape as a first cold email | Long company introductions |
 
-Free accounts get only a few personalised notes a month. Limits change, so check what your own account shows.
+Free accounts can add a personal note to only a few requests a month. LinkedIn's own help pages did not agree with each other on the number, or on the length for Premium, when they were read on 2026-12-26. So go by what your account shows, and look at the current page for [notes](https://www.linkedin.com/help/linkedin/answer/a563153), for [notes and InMail side by side](https://www.linkedin.com/help/linkedin/answer/a6239760) and for [InMail](https://www.linkedin.com/help/linkedin/answer/a546814). InMail needs a paid plan and the platform allows far more text than the table does. The shorter length is a choice.
 
-## Safe daily limits
+## Cautious daily limits
 
 | Action | Starting limit |
 |---|---|
@@ -79,10 +79,10 @@ Free accounts get only a few personalised notes a month. Limits change, so check
 | Profile views | 50 a day |
 | Messages to one person with no reply | 2, the first message and one follow up |
 
-These are cautious defaults for a normal account sending by hand. A new account or one with few connections should start lower.
+These are starting values from practice for a normal account sending by hand, so change them to fit yours. LinkedIn does not publish a number on its page about the [invitation limit](https://www.linkedin.com/help/linkedin/answer/a550555). It says there that a restriction typically lasts a week and that taking requests back does not lift it. A new account or one with few connections should start lower. A cadence that starts 4 new people a day stays well under all of these.
 
 ## The method
-1. **Check they are active.** A profile with no activity in six months rarely answers.
+1. **Check they are active.** With no activity in six months, try email or phone first.
 2. **Warm up when they post.** Leave one real comment on a recent post two or three days before the request. Add a point, do not flatter.
 3. **Write the connection note** from one signal. Say what you noticed and why connecting makes sense.
 4. **Wait a day after they accept.** Then send the first message with one question.
@@ -116,22 +116,22 @@ The output for the sample, as printed. The third draft is weak on purpose.
 ```
 | Draft | Characters | Words | Questions | Result | Detail |
 |---|---|---|---|---|---|
-| Connection note | 213 | 39 | 0 | OK |  |
+| Connection note | 168 | 30 | 0 | OK |  |
 | First message | 218 | 45 | 1 | OK |  |
 | Connection note | 109 | 20 | 0 | FIX | stock phrase "came across your profile"; holds a link; pitch wording "we help"; exclamation mark |
 
 A person checks that the signal is true and sends each message by hand.
 ```
 
-Add `--note-limit 200` for an account with the shorter limit. The first note then gets a FIX with 13 characters over. The script knows a few stock phrases and no more. Read each draft yourself. With no shell, count in any text editor, with spaces.
+Add `--note-limit 300` for an account that shows the longer limit. The script knows a few stock phrases and no more. Read each draft yourself. With no shell, count in any text editor, with spaces.
 
 ## Worked example
-Drafts for the owner of a made up dental group. The note is 213 characters, which fits a paid account. For a free account drop the last sentence. The first message is 45 words.
+Drafts for the owner of a made up dental group. The note is 168 characters, which fits a free account. The first message is 45 words.
 
 ```
 Hi Sara, I saw the marketing coordinator role on your careers page and the
-line about fixing online booking. I work on booking flows for clinic groups
-and would like to follow how you approach it. Glad to connect.
+line about fixing online booking. I work on booking flows for clinic groups.
+Glad to connect.
 ```
 
 ```
@@ -148,12 +148,12 @@ on that same form, so the phone issue hits your paid clicks first. Happy to
 send a two line note on what I saw.
 ```
 
-The short version for a free account, 168 characters.
+A longer version for an account that allows 300, with 213 characters.
 
 ```
 Hi Sara, I saw the marketing coordinator role on your careers page and the
-line about fixing online booking. I work on booking flows for clinic groups.
-Glad to connect.
+line about fixing online booking. I work on booking flows for clinic groups
+and would like to follow how you approach it. Glad to connect.
 ```
 
 ## When they answer
@@ -185,9 +185,9 @@ Glad to connect.
 **Minutes.** Cut the last sentence, the praise and the link. **An hour.** Mend the top of the sender's profile. **A week.** Fewer people, each with a comment first. **Needs approval.** A paid plan, a new sender or any tool that touches the account.
 
 ## Illustration
-Suppose you want to write to someone who runs a local Starbucks. You know that the chain has many shops, and so does everyone.
+Suppose you want to write to someone who runs a local shop of Bramblecup, a made up coffee chain. You know that the chain has many shops, and so does everyone.
 
-- "Hi, love Starbucks! Would be great to connect" fails C2, C3 and C6.
+- "Hi, love Bramblecup! Would be great to connect" fails C2, C3 and C6.
 - "Hi Dana, your post about training new staff before the holidays made me look at our own list. I write shift guides for cafes and would like to follow what works for you" would pass, if Dana wrote such a post and you do write such guides. Dana is made up, and the line shows only the shape.
 - A branch manager may not buy anything alone. So the first question is "do you choose this yourself or does it come from the region", which saves both of you time.
 
@@ -210,10 +210,10 @@ Suppose you want to write to someone who runs a local Starbucks. You know that t
 5. Status "needs approval, to be sent by hand".
 6. **Still open.** Gaps in brackets, and limits to look up in the account.
 
-If a tool was asked about, the warning comes first, in two sentences, with a pace that is safe to start with.
+If a tool was asked about, the warning comes first, in two sentences, with a cautious pace to start with.
 
 ## Related skills
 `buying-signals` (the observation), `cold-email` (the parallel email), `outbound-cadence` (how the channels fit together), `account-mapping` (who else to connect with), `cold-outreach-compliance`.
 
 ## Limits
-Say that LinkedIn changes its limits without notice and that the numbers here are cautious defaults, not official ones. Say that acceptance and reply rates vary widely by sector.
+Say that LinkedIn can change its limits and that the daily numbers here are cautious starting values, not official ones. Say that no acceptance or reply rate is promised.

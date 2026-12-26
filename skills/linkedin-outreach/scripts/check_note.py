@@ -3,7 +3,7 @@
 
 Usage:
     python scripts/check_note.py drafts.txt
-    python scripts/check_note.py drafts.txt --note-limit 200
+    python scripts/check_note.py drafts.txt --note-limit 300
 
 The file holds one or more drafts. Each starts with a line that names its kind in
 square brackets: [note], [first], [followup] or [inmail]. The text comes after it.
@@ -34,7 +34,7 @@ def main():
         sys.stdout.reconfigure(errors="replace")
     parser = argparse.ArgumentParser(description="Check LinkedIn drafts.")
     parser.add_argument("drafts")
-    parser.add_argument("--note-limit", type=int, default=300, help="characters your account allows in a note (default 300)")
+    parser.add_argument("--note-limit", type=int, default=200, help="characters your account allows in a note (default 200)")
     args = parser.parse_args()
     try:
         with open(args.drafts, encoding="utf-8-sig") as fh:

@@ -55,7 +55,7 @@ People look at who is asking before they answer. Fix this once, before the first
 
 - [ ] **F1. By hand.** Fault, an extension that sends or visits for you. Fix, remove it, and change the password if you gave it to a tool.
 - [ ] **F2. Under the starting limits in the skill.** Fault, fifty on Monday and none until Friday. Fix, a few each day.
-- [ ] **F3. Old requests are cleared.** Fault, hundreds unanswered. Fix, take back the ones older than a month or so, some each week.
+- [ ] **F3. Old requests are cleared.** Fault, hundreds unanswered. Fix, take back the ones older than a month or so, some each week. LinkedIn says you may then have to wait up to three weeks before you can ask the same person again ([help page](https://www.linkedin.com/help/linkedin/answer/a568295), checked 2026-12-26).
 - [ ] **F4. A warning is a stop.** Any notice from the platform. Fault, you carry on more slowly. Fix, stop all requests, read the notice and the current help page, and tell the person who owns the account.
 - [ ] **F5. The share that accepts.** Count it for each kind of note. Fault, more requests because few accept. Fix, fewer, with better reasons.
 - [ ] **F6. Comments are real.** Fault, "great post" under twenty posts. Fix, one that adds something.

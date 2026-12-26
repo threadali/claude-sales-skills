@@ -8,7 +8,7 @@
       "assertions": [
         "Warns that automation tools can break LinkedIn's terms and put the account at risk",
         "Advises against 200 a day and gives a much lower daily limit",
-        "The connection note is under 300 characters",
+        "The connection note is under 200 characters, or names the account limit it was written for",
         "The note contains no pitch and no link",
         "Asks for a specific signal about the person, or flags that one is needed, rather than inventing one",
         "Says a person should send the messages by hand"
