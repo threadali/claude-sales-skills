@@ -1,0 +1,7 @@
+company,website,segment,location,size,must_haves,signal,contact_name,role,route,route_status,source,added,status
+Maple Street Dental,maplestreetdental.example,dental group,Austin US,3 locations,"pass, pass, pass","Coordinator role posted, seen 12 Jan",Sara,Owner dentist,email,published,Team page,2026-01-12,new
+Maple Street Dental Ltd,https://www.maplestreetdental.example/team,dental group,Austin US,3 locations,"pass, pass, pass",,Jon,Practice manager,email,pattern guess,Team page,2026-01-13,new
+Harbour Lane Dental,harbourlanedental.example,dental group,Austin US,1 location,"pass, fail, pass",,Lena,Owner,form,published,Map listing,2026-01-12,new
+Quarry Road Dental,quarryroaddental.example,dental group,Dallas US,4 locations,"pass, pass, pass","New clinic, seen 10 Jan",Ben,Owner,email,published,,2026-01-12,new
+Birch Dental Group,birchdental.example,dental group,Dallas US,2 locations,"pass, pass, pass",,,,phone,published,Map listing,2025-08-02,new
+Oakline Dental,oaklinedental.example,dental group,Houston US,5 locations,"pass, pass, pass",,Marco,Owner dentist,email,published,Team page,2026-01-12,new
