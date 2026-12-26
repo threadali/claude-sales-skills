@@ -7,9 +7,19 @@ metadata:
 
 # Cold email
 
-A cold email earns a reply when it is short, true and about the reader. This skill writes the first email from one observation, plans two follow ups that each add something, and checks every draft before a person approves it.
+A cold email earns a reply when it is short, true and about the reader. This skill writes the first email from one observation, plans two follow ups that each add something, finds out why an old campaign got no replies and checks every draft before a person approves it.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
+
+## Ground rules, never broken
+- Never invent a signal, a result, a client name or a mutual contact.
+- No fake reply threads and no false urgency.
+- The first line of email 1 is written for one company. A merge field is not a first line.
+- An opt out ends contact on every channel at once. Keep the address on the opt out list.
+- Say so honestly if someone asks whether a message was written with AI.
+- Use only what the reader or the company published for business. Nothing private, however easy it is to find.
+- A person reads and approves every email before it is sent. This skill never sends.
+- Ask first before writing to a current customer, a rival's named contact or a second person at a company that has already said no.
 
 ## Before you start (restate in five lines)
 1. The reader. Name, role and company.
@@ -17,6 +27,35 @@ A cold email earns a reply when it is short, true and about the reader. This ski
 3. What you sell and the proof you can honestly claim.
 4. The sender's real name, role and usual tone.
 5. The reader's country, because the rules differ. See `cold-outreach-compliance`.
+
+Ask only when the answer changes the draft.
+
+| Question | Why it matters | If nobody answers |
+|---|---|---|
+| What did you see about them, and where | Without it there is no email 1 | Look it up when web access is on. If not, ask for one link and stop |
+| Which result can you prove, and may you name the customer | It decides the angle of email 2 | Use a fact about their own situation and claim nothing |
+| Have you or a colleague written to them before | A second "first" email looks careless | Write it as a first email and list "check the mailbox" before sending |
+
+## Where the facts come from
+1. **The company's own pages, ads, job posts and public listings**, with the link and the date you looked.
+2. **What the user tells you**, marked "from you".
+3. **News and public filings**, with the date of the article.
+4. **Data tools**, marked as unconfirmed until a page backs them up.
+
+When two disagree, such as a team page with 40 people and a profile that says 200, leave the number out of the email and list both for the sender. Write "skipped, no web access" when nothing could be looked up.
+
+## Which job is this
+
+| Case | What you do | What changes |
+|---|---|---|
+| One reader, one signal | Email 1 only, two subject options | Offer the sequence, do not force it |
+| One reader, full sequence | Three emails | Each needs its own angle. Compare them with each other |
+| A list | One draft per company, in batches of 20 to 30 | Run the paste test on the batch. Rows with no signal get no email |
+| Someone introduced you | Name the person in the first line, with their consent | The ask can be larger, such as a short call |
+| They came to you first | This is not cold. Answer what they did | Use `follow-up-sequence` |
+| An old customer | Say when you worked together and what changed | Check why they left before you write |
+| A campaign with no replies | Diagnose before you rewrite | Start with the table further down |
+| A draft to review | Mark it against the checks, then fix it | Keep their voice. Change the least that works |
 
 ## The sequence
 
@@ -29,15 +68,32 @@ A cold email earns a reply when it is short, true and about the reader. This ski
 Three unanswered emails is the limit. After that the lead moves to nurture.
 
 ## The method
-1. **Choose one signal** that you saw yourself. No verified signal means no email yet.
-2. **Pick one frame** from the table below and stay inside it.
-3. **Open with them.** The first line says what you noticed. It does not introduce you.
-4. **Make one ask** that takes one line to answer. A question beats a meeting request in the first email.
-5. **Write the subject.** Two to five words, lowercase, no punctuation, true to the content.
-6. **Sign with a real name and role.** Add the address and opt out line that the reader's country requires.
-7. **Run the checker** and fix every line marked FIX.
-8. **Apply the paste test.** Any sentence that could go to another company unchanged gets cut.
-9. **Show the draft** with the signal, its source and the status "needs approval". Nothing is sent by this skill.
+1. **Choose one signal** that you saw yourself. No verified signal means no email yet. Test it with the table below.
+2. **Write the bridge in one sentence for yourself.** "They have X, which often means Y, and we change Y." If you cannot finish it, the signal is wrong.
+3. **Pick one frame** and stay inside it.
+4. **Open with them.** The first line says what you noticed. It does not introduce you.
+5. **Make one ask** that takes one line to answer. A question beats a meeting request in the first email.
+6. **Cut.** Remove every sentence the email survives without. Then read it aloud.
+7. **Write the subject.** Two to five words, lowercase, no punctuation, true to the content.
+8. **Sign with a real name and role.** Add the address and opt out line that the reader's country requires.
+9. **Run the checker** and fix every line marked FIX. Read each NOTE and decide. Email 3 closes the loop and asks nothing, so its FIX on the ask can stand.
+10. **Go through the checks** in [email-checks.md](references/email-checks.md). Sections A to F for one email, G for a sequence, H for a list.
+11. **Apply the paste test.** Any sentence that could go to another company unchanged gets cut.
+12. **Show the draft** with the signal, its source and the status "needs approval". Nothing is sent by this skill.
+
+## Is the signal good enough
+
+| Signal | Use it | Why |
+|---|---|---|
+| A page or form you tried yourself and can describe | Yes | Specific, checkable and about their customers |
+| A job ad that names the problem | Yes | They wrote it, and it is current |
+| Several reviews that mention the same thing | Yes, say how many | Do not quote a customer by name |
+| A new location, product or market | Yes, with a question about what it changes | Congratulations alone lead nowhere |
+| A new person in the role | Yes, after a few weeks | Everyone else writes in week one |
+| Funding or an award | Only with a second detail | They get the same note from many senders |
+| "I saw you are growing" | No | It fits anyone |
+| A guess about their numbers | No | One wrong figure ends it |
+| Something from a personal account | No | It makes the reader uneasy |
 
 ## Frames
 
@@ -48,7 +104,7 @@ Three unanswered emails is the limit. After that the lead moves to nurture.
 | Before, after, bridge | Where they are. Where they could be. The small step between | Email 2 |
 | Close the loop | I will stop here. One line of value. The door stays open | Email 3 |
 
-One frame per email. Mixing two makes it long.
+One frame per email. Mixing two makes it long. In "problem, cost, fix" the cost is a figure the reader can check or a question, never your estimate stated as fact.
 
 ## Subject lines
 
@@ -94,6 +150,28 @@ The same check on `assets/sample-bad.txt` ends with a result line that says FIX 
 
 With no shell, check by hand against the same list. Word count, subject rules, banned phrases, placeholders, links, one ask, plain text.
 
+## Check a batch or a sequence
+
+```
+python scripts/compare_drafts.py assets/sample-batch
+```
+
+It lists sentences and subjects used in more than one draft and how much wording each pair shares. From the sample batch, as printed.
+
+```
+| Sentence | Drafts |
+|---|---|
+| Is the long form there on purpose, or is it something you would want shorter? | clinic.txt, garage.txt |
+
+| Pair | Shared wording | Result |
+|---|---|---|
+| clinic.txt and garage.txt | 52 percent | REWRITE |
+| clinic.txt and physio.txt | 0 percent | OK |
+| garage.txt and physio.txt | 0 percent | OK |
+```
+
+The garage draft carries a question about a form, and its signal is a phone number. The swap broke the email. Both scripts read text only. They cannot tell whether a claim is true or a line is kind, so read each draft yourself.
+
 ## A worked sequence
 Three emails to the owner of a made up dental group, from a made up studio. The signal was seen on the day of writing.
 
@@ -121,8 +199,8 @@ One more detail on the booking form. Your search ads for "emergency dentist
 Austin" land on that same page, so the clicks you pay most for meet the
 longest form.
 
-We shortened a form like this for a clinic group last year. Would a two line
-summary of what we changed be useful?
+I marked the fields a first booking could do without. Would the one page
+sketch be useful?
 
 Maya
 ```
@@ -131,12 +209,32 @@ Maya
 Hi Sara,
 
 I will stop here so I do not crowd your inbox. If the booking form comes up
-again, the offer of a short summary stands.
+again, the offer of the sketch stands.
 
 Maya
 ```
 
-## What to write in place of the usual lines
+Email 2 claims no past result. If you have a true one you may name, one sentence of it can replace the sketch. The sketch must exist before email 2 goes out.
+
+## How to fix a draft, smallest first
+**Minutes**
+1. Delete stock phrases, apologies, praise and the introduction. Do not replace them.
+2. Move the detail about them to the first line.
+3. Keep one question and put it last, on its own line.
+4. Rename the subject after the thing you saw.
+
+**An hour**
+5. Replace the claim with something you can show, or remove it.
+6. Swap the meeting request for a question they can answer in a line.
+7. Rewrite email 2 around a second fact, not a reminder.
+
+**A day or more**
+8. Look for better signals and drop the rows that have none.
+9. Change the reader, when the signal belongs to someone else.
+10. Return to `ideal-customer-profile`, when good emails to the list still get "not relevant".
+
+**Needs approval**
+11. A new sending address or domain, a higher daily volume or naming a customer as proof.
 
 | In place of | Write |
 |---|---|
@@ -147,29 +245,76 @@ Maya
 | A meeting request as the only ask | One question they can answer in a line |
 | A deadline that is not real | No deadline |
 
+A rewrite in three passes.
+
+```
+Before   Hi Sara, I hope you are well. I'm Maya from Fieldnote Studio, a web
+         agency that helps clinics grow. I came across your website and think
+         we could improve your conversions. Do you have 30 minutes this week?
+
+Pass 1   I think we could improve your conversions. Do you have 30 minutes?
+         What is left is a claim and a large ask. There was no signal.
+
+Pass 2   Your booking page asks for 14 fields on a phone.
+         One look at their page gave the missing first line.
+
+Pass 3   Your booking page asks for 14 fields on a phone. Is that on purpose,
+         or something you would want shorter?
+```
+
+## When a campaign gets no replies
+Read the first row that fits and fix that before the words. With fewer than about 50 sent, say that it is too early to judge.
+
+| What you see | Likely cause | First move |
+|---|---|---|
+| Many bounces | A bad list | Stop. Verify the addresses, then restart small |
+| Test sends land in spam | The sending set up or the volume | Stop. Check the domain records and cut the volume before you touch the copy |
+| Delivered, no replies at all | The first line or the reader | Read ten sent emails. Count how many open with something only that company has |
+| Replies say "not relevant" | Targeting | Back to the profile and the signal |
+| Replies say "who is this" or "how did you get this" | No context, or it felt intrusive | Say where you saw it, and drop anything personal |
+| Replies ask the price or for details | It works, and the next step is unclear | Prepare a two line answer and a small offer |
+| Good replies, no calls | The follow up is slow or too big an ask | Answer the same day and offer two times |
+| It worked and then stopped | The list ran down to weaker rows | Compare the signals of the first 50 with the last 50 |
+
 ## Sending basics
 - Plain text, no images, no tracking pixel and no link in email 1.
 - Send from a real mailbox that a person reads, on a domain with SPF, DKIM and DMARC set up.
 - Start with 10 to 20 new people a day per mailbox and raise it only while replies stay healthy.
 - Mid week mornings in the reader's time zone are a sensible first guess. Your own reply log decides after that.
 
-## Rules that matter
-- Never invent a signal, a result, a client name or a mutual contact.
-- No fake reply threads and no false urgency.
-- The first line of email 1 is written for one company. A merge field is not a first line.
-- An opt out ends contact on every channel at once. Keep the address on the opt out list.
-- Say so honestly if someone asks whether a message was written with AI.
-- A person reads and approves every email before it is sent.
+## Illustration
+Suppose you offer translated support pages and want to write to someone at Duolingo. It is widely known that the app teaches languages and reminds people about their daily streak.
+
+- "Big fan of Duolingo, we help companies like yours with localisation" fails A3, B4 and C6. It would suit any app.
+- "Your app teaches languages, so you must care about translation" fails A4. It is a pun, not a signal.
+- A line that could work needs a look at the real help pages. The shape is "your help article on [topic] is in English when I read the app in [language]. Is that planned, or on the list". Fill the brackets only with something you checked that day. If the article is translated, there is no email.
+
+## Pass criteria
+- [ ] The signal has a link, a date and someone who saw it.
+- [ ] The checker prints PASS for each draft, apart from the ask in email 3, and each NOTE was read and decided.
+- [ ] The first line fits only this company.
+- [ ] There is one question, and "no" is an easy answer.
+- [ ] Every claim has a source, and nothing about their business is guessed.
+- [ ] In a sequence each email adds a new fact. In a batch no two drafts share a sentence.
+- [ ] The footer matches the reader's country and the way out works.
+- [ ] Opt outs, customers and open conversations were taken off the list.
+- [ ] The status says "needs approval" and the fields to fill are listed.
+
+Read each email once more on a phone, as the reader, before it is handed over.
 
 ## Output format
 1. The email or the three email sequence, each in a code block, with word counts.
 2. Two subject options for email 1.
 3. The signal used, its link, the date seen and what was assumed.
-4. The checker result for each draft.
+4. The checker result for each draft, and the pair table for a batch.
 5. Status "needs approval" and the fields the person should edit.
 
+For a review, start with short bullets. The one change that matters most, then each fault with the exact words and the replacement, then the new version. For a list, add a table with company, reader, signal, link, date seen, draft and status, and list the rows left out with the reason.
+
+End with **still open**, which names anything you could not check.
+
 ## Related skills
-`buying-signals` (the observation), `prospect-research` (the brief), `outbound-cadence` (dates and channels), `linkedin-outreach` and `cold-call-script` (the other channels), `follow-up-sequence` (after they reply), `cold-outreach-compliance` (what the footer needs).
+`buying-signals` (the observation), `prospect-research` (the brief), `outbound-cadence` (dates and channels for the approved drafts), `linkedin-outreach` and `cold-call-script` (the other channels), `follow-up-sequence` (after they reply), `cold-outreach-compliance` (what the footer needs).
 
 ## Limits
 Say that no email can promise a reply and that word limits are starting points. Say which facts in the draft you checked and which the sender must confirm. The checker reads text. It cannot tell whether a claim is true.
