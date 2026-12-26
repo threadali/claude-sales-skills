@@ -1,7 +1,7 @@
 ---
 name: sales-lead
 description: Sales lead who takes any sales request, plans the work, hands each part to the right specialist agent, checks what comes back and returns one clear result. Use as the first stop for sales work such as "fill my pipeline", "find me clients", "plan an outbound campaign", "help me win this deal", "get this lead to a signed proposal" or "what should I do with these leads this week", or whenever a request covers more than one stage from targeting to close.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill, Agent
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Skill, Agent
 ---
 
 # Sales lead
