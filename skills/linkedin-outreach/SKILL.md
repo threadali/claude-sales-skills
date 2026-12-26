@@ -14,12 +14,50 @@ LinkedIn works when a real person sends a short, specific note to someone who ha
 ## Read this first
 Automating LinkedIn with bots, browser extensions that send for you or scraped contact lists can break the LinkedIn user agreement and get an account restricted or closed. Say this once, plainly, and then the person decides. The safe route is the one this skill uses. It writes the drafts and a person sends each one by hand from their own account.
 
+## Ground rules, never broken
+- A person sends every message. This skill only drafts.
+- Never use a fake profile and never write as someone without their consent.
+- Never invent a signal, a shared contact or a meeting that did not happen.
+- An opt out ends contact on every channel. At most seven touches across email, LinkedIn and phone before the lead is closed.
+- Do not scrape private groups or export contacts in bulk.
+- Say so honestly if asked whether a message was drafted with AI.
+- Never ask for the account password, and advise against giving it to any tool.
+- Ask first before writing to a customer, a rival's staff or a second person at the same company.
+
 ## Before you start (restate in five lines)
 1. The person. Name, role, company and profile link.
 2. The one signal to mention, with its source. With none, run `buying-signals` first.
 3. Whether they post or comment on LinkedIn at all. If not, email or phone may be the better channel.
 4. Who sends, from which account, and whether it is a free or a paid account.
 5. What has been sent to this person already on any channel.
+
+Ask only when the answer changes the draft.
+
+| Question | Why it matters | If nobody answers |
+|---|---|---|
+| What did this person or firm publish that you want to mention | Without it there is no note | Ask for one link, and give the shape with a gap in brackets |
+| How long may a note be in your account | A note that is too long cannot be sent | Write under 200 characters, which fits both cases in the table |
+| Has an email gone out already | The note must not repeat it | Assume no, and put "check sent mail" on the list |
+
+## Where the facts come from
+1. **What the person wrote themselves**, in a public post, a comment or their profile, opened today.
+2. **The company's own page and job ads.**
+3. **Your own message history and the CRM.**
+4. **LinkedIn's own help pages and user agreement**, for limits and rules. Not a blog, and not this skill.
+
+When the profile and the company page differ on the role, use the newer one, or write the note so that it holds for both.
+
+## Which case is this
+
+| Case | Start with | Leave out |
+|---|---|---|
+| They post about your subject | A real comment, then the request two or three days later | The pitch, for a long time |
+| They have a profile and do not use it | Email or phone | LinkedIn, apart from checking the role |
+| You met them, or share a contact who agreed | The request with one line on where you met | The warm up |
+| They accepted long ago and you never spoke | The first message, with a fresh signal | "Thanks for connecting" |
+| They sent you the request | Thank them, and ask what made them write | Your offer, unless they ask |
+| You cannot connect and have InMail | The shape of a first cold email | A long introduction of your firm |
+| Someone wants 200 a day by a tool | One plain warning, the safe pace, then their decision | Help with setting up the tool to avoid being noticed |
 
 ## Message shapes
 
@@ -50,7 +88,42 @@ These are cautious defaults for a normal account sending by hand. A new account 
 4. **Wait a day after they accept.** Then send the first message with one question.
 5. **Follow up once** after a week with something new. Then stop.
 6. **Move a real conversation to email or a call** when they show interest, and ask before you do.
-7. **Count the characters** of every draft and show the count.
+7. **Count the characters** of every draft with the script and show the count.
+8. **Go through the checks** in [linkedin-checks.md](references/linkedin-checks.md). Section A once for the sender, B to E for each person, F every week.
+9. **Mark the draft** "needs approval, to be sent by hand" and give the day for each step.
+
+## Warm up without flattery
+A comment is worth leaving when it does one of these.
+
+| It does this | Shape |
+|---|---|
+| Adds a case | "We saw the same with a two step form. The second step was the problem, not the first" |
+| Asks something real | "Did the front desk notice a difference, or only the numbers?" |
+| Disagrees politely, with a reason | "I would keep the phone number on the page. Some people will always ring" |
+| Answers someone else's question | Two useful lines, no link to yourself |
+
+Use a case only if it is true. With nothing to add, leave no comment and send the note without a warm up.
+
+## Check the drafts
+Put the drafts in a text file, each under a line with its kind in square brackets, which is `[note]`, `[first]`, `[followup]` or `[inmail]`. Run the script from this skill's folder. Use `python3` where `python` is not found.
+
+```
+python scripts/check_note.py assets/sample-drafts.txt
+```
+
+The output for the sample, as printed. The third draft is weak on purpose.
+
+```
+| Draft | Characters | Words | Questions | Result | Detail |
+|---|---|---|---|---|---|
+| Connection note | 213 | 39 | 0 | OK |  |
+| First message | 218 | 45 | 1 | OK |  |
+| Connection note | 109 | 20 | 0 | FIX | stock phrase "came across your profile"; holds a link; pitch wording "we help"; exclamation mark |
+
+A person checks that the signal is true and sends each message by hand.
+```
+
+Add `--note-limit 200` for an account with the shorter limit. The first note then gets a FIX with 13 characters over. The script knows a few stock phrases and no more. Read each draft yourself. With no shell, count in any text editor, with spaces.
 
 ## Worked example
 Drafts for the owner of a made up dental group. The note is 213 characters, which fits a paid account. For a free account drop the last sentence. The first message is 45 words.
@@ -75,20 +148,69 @@ on that same form, so the phone issue hits your paid clicks first. Happy to
 send a two line note on what I saw.
 ```
 
-## Rules that matter
-- A person sends every message. This skill only drafts.
-- Never use a fake profile and never write as someone without their consent.
-- No stock praise and no fake urgency. One signal per message.
+The short version for a free account, 168 characters.
+
+```
+Hi Sara, I saw the marketing coordinator role on your careers page and the
+line about fixing online booking. I work on booking flows for clinic groups.
+Glad to connect.
+```
+
+## When they answer
+
+| They write | Do this |
+|---|---|
+| "Thanks" or a thumb | Nothing for a week, then the one follow up |
+| An answer to your question | Take up their words, give one useful thing, ask the next small question |
+| "What do you do?" | One sentence, tied to the thing you saw. Then ask if it matters to them |
+| "Send me more" | Ask here or by email, and send the one page that fits |
+| "Not the right person" | Thank them and ask who is. Mention them to the other person only if they agree |
+| "Not interested" | "Thank you for telling me." The end |
+| A pitch of their own | Answer politely. It is not a lead |
+
 - Answer a reply the same day, as a person, not with a template.
-- An opt out ends contact on every channel. At most seven touches across email, LinkedIn and phone before the lead is closed.
-- Do not scrape private groups or export contacts in bulk.
-- Say so honestly if asked whether a message was drafted with AI.
+- No stock praise and no fake urgency. One signal per message.
+- Move to a call after two or three real exchanges, or when they ask for a price or a plan.
+
+## How to fix what is not working, smallest first
+
+| What you see | Likely cause | First move |
+|---|---|---|
+| Few accept | The note, or your own profile | Read ten notes. How many open with something only that person has? Then section A |
+| They accept and say nothing | The first message asks too much, or came too fast | One small question, a day later |
+| Answers, no calls | You never ask, or you ask too early | Offer after the second exchange, with two times |
+| "Is this automated?" | It reads like a template | Say the truth, and write the next ten from scratch |
+| A notice from LinkedIn | Pace, tools or complaints | Stop everything, read the current help page, tell the account owner |
+
+**Minutes.** Cut the last sentence, the praise and the link. **An hour.** Mend the top of the sender's profile. **A week.** Fewer people, each with a comment first. **Needs approval.** A paid plan, a new sender or any tool that touches the account.
+
+## Illustration
+Suppose you want to write to someone who runs a local Starbucks. You know that the chain has many shops, and so does everyone.
+
+- "Hi, love Starbucks! Would be great to connect" fails C2, C3 and C6.
+- "Hi Dana, your post about training new staff before the holidays made me look at our own list. I write shift guides for cafes and would like to follow what works for you" would pass, if Dana wrote such a post and you do write such guides. Dana is made up, and the line shows only the shape.
+- A branch manager may not buy anything alone. So the first question is "do you choose this yourself or does it come from the region", which saves both of you time.
+
+## Pass criteria
+- [ ] The signal is theirs, was seen today and has a link.
+- [ ] The script shows no FIX, and each READ was read.
+- [ ] The note has no pitch, no link and no request for a meeting.
+- [ ] The first message has one question that takes a line to answer.
+- [ ] No message went to this person on another channel on the same day.
+- [ ] The pace is under the starting limits, and nothing sends by itself.
+- [ ] The opt out list was checked.
+- [ ] Each step has a day, and there is a last one.
+- [ ] The status says "needs approval, to be sent by hand".
 
 ## Output format
 1. Each draft in a code block with its character or word count.
-2. The signal used and its source.
+2. The signal used, its source and the day it was seen.
 3. The plan with dates. Comment, request, first message, follow up.
-4. Status "needs approval, to be sent by hand".
+4. A next line for the two most likely answers.
+5. Status "needs approval, to be sent by hand".
+6. **Still open.** Gaps in brackets, and limits to look up in the account.
+
+If a tool was asked about, the warning comes first, in two sentences, with a pace that is safe to start with.
 
 ## Related skills
 `buying-signals` (the observation), `cold-email` (the parallel email), `outbound-cadence` (how the channels fit together), `account-mapping` (who else to connect with), `cold-outreach-compliance`.
