@@ -19,7 +19,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 - Calm replies to "too expensive", "not now" and "send me some information"
 - A proposal with three priced options, and a negotiation reply that trades and does not discount
 - A pipeline report with coverage, stale deals and one action for each deal
-- Twelve small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
+- Thirteen small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
 
 ## Install in 60 seconds
 
@@ -109,9 +109,9 @@ flowchart LR
 | `red-flag-check` | Screen a prospect or a deal and get a go, caution or stop verdict |
 | `pipeline-review` | Total the pipeline, test each deal, weight the forecast, show what slipped and set the week's actions |
 
-## Twelve scripts that run
+## Thirteen scripts that run
 
-Each script uses only the Python standard library and comes with a sample file, so you can try it the moment the pack is installed.
+Each script uses only the Python standard library and comes with a sample file or a ready command, so you can try it the moment the pack is installed.
 
 | Script | Skill | What it does |
 |---|---|---|
@@ -124,6 +124,7 @@ Each script uses only the Python standard library and comes with a sample file, 
 | `call_points.py` | `sales-call-review` | Points at the turns worth reading, with worries, numbers, pitches and promises |
 | `check_reply.py` | `objection-handling` | Checks a reply for arguing, discounts, promises, pressure and length |
 | `check_proposal.py` | `sales-proposal` | Checks a proposal for missing parts, promises, open scope, payment sums and a dated next step |
+| `price_math.py` | `price-negotiation` | Shows what a discount, a floor or a trade does to your profit |
 | `overdue.py` | `follow-up-sequence` | Lists which follow ups are overdue, due today or coming up |
 | `pipeline_report.py` | `pipeline-review` | Totals deals by stage, weights the forecast, works out coverage and flags stuck deals |
 | `pipeline_checks.py` | `pipeline-review` | Compares two exports and finds slipped dates, vanished deals and deals outside the period |
@@ -255,7 +256,7 @@ A skill is a method that Claude follows inside your current conversation. An age
 
 ### Do I need to install anything for the scripts?
 
-Only Python 3. The twelve scripts use the standard library and read plain CSV or text files.
+Only Python 3. The thirteen scripts use the standard library and read plain CSV or text files.
 
 ### Does it work outside Claude Code?
 
