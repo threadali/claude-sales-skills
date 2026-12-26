@@ -7,7 +7,7 @@ metadata:
 
 # Sales call review
 
-The call is where deals are won and lost, and most people never look back at one. This skill reads a call turn by turn, counts who talked, checks what was covered and turns it into three things to keep, three to change and the messages that repair what was missed.
+The call is where deals are won and lost, and it is easy never to look back at one. This skill reads a call turn by turn, counts who talked, checks what was covered and turns it into three things to keep, three to change and the messages that repair what was missed.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
@@ -222,7 +222,7 @@ The review of the sample call. Score 8 of 10.
 **Place a quick pass would miss.** Turn 22, "And I do not want a six month project", came after the say back. It is a condition for the proposal and it belongs in the recap.
 
 ## Illustration
-Picture a scheduling tool sold to a coffee chain on the scale of Starbucks, where many branches share one way of working. The lines are made up to show the method and are not from a real call.
+Picture a scheduling tool sold to a large coffee chain whose branches share one way of working. The chain and the lines are made up to show the method and are not from a real call.
 
 - The buyer says "every store does the rota a bit differently". The seller replies "our tool handles that".
 - The checks that fail are C1, a worry not followed, and F1, a pitch before the problem.

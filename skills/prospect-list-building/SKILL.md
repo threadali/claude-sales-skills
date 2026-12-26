@@ -181,7 +181,7 @@ The output for the sample, as printed.
 The check reads the file only. Open the source of a few rows yourself.
 ```
 
-Row 3 is worth a look before it goes. Jon is a second person at the same firm, so he belongs in the plan from `account-mapping` and not in a row of his own. Row 6 needs a new look at its page after half a year. With no shell, sort by website, by status and by date, and check the same things by eye.
+Row 3 is worth a look before it goes. Jon is a second person at the same firm, so he belongs in the plan from `account-mapping` and not in a row of his own. Row 6 needs a new look at its page after half a year. The script asks for one after 90 days, which is a starting value you change with `--max-age`. With no shell, sort by website, by status and by date, and check the same things by eye.
 
 ## How to repair an old or a weak list, smallest first
 **Minutes**
@@ -222,7 +222,7 @@ The summary line for the batch. Found 64, passed 50, dropped 14. Top reasons wer
 What the numbers say. Nine of 14 were dropped for a single location, so the next recipe starts with "our locations". Three belonged to a chain, which costs ten minutes each to find out, so look at the footer first.
 
 ## Illustration
-Take a partner directory such as the one Shopify is known to keep for agencies and apps. If you sell to agencies that build online shops, it gives names that already say what they do, by country and by service.
+Take a partner directory such as the one [Shopify keeps](https://www.shopify.com/partners/directory) for its partners, checked 2026-12-26. If you sell to agencies that build online shops, it gives names sorted by the service they offer.
 
 It is a place to find names and not a list to load. Copying it with a tool may break the terms, so read them. Each name still has to pass your must haves on its own site, and the "contact" button there is for their customers. Open the firm, find the person and note both links.
 

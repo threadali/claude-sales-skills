@@ -231,7 +231,7 @@ Not included. Ad spend, photography, changes to the patient system itself and tr
 Risk named in the proposal. The patient system may limit what the form can send. The call with the practice manager on Thursday checks this before any work starts.
 
 ## Illustration
-Apple sells its phones in several models at once, and a buyer can tell from a short list what the next one up adds. A services proposal needs the same clarity.
+Picture a made up phone maker with three models, where a buyer can tell from a short list what the next one up adds. A services proposal needs the same clarity.
 
 - Weak. Bronze, Silver and Gold, where Gold has "priority support" and "premium quality". The buyer cannot say what they lose with Bronze.
 - Strong. Fix the form. Fix the form and build the clinic pages. Do both and handle weekend calls for three months.

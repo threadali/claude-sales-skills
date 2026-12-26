@@ -92,10 +92,10 @@ Fifty six checks for a pipeline review. Sections A, B and G look at the list. Se
 ## Working with exports
 
 - **Dates come out in local order.** 03/04 is March or April depending on settings. Find a row with a day above 12 to tell which, then rewrite all dates as YYYY-MM-DD.
-- **A spreadsheet changes dates when it opens a CSV.** Import the date columns as text, or fix them in the CRM view before the export.
+- **A spreadsheet can change dates when it opens a CSV.** Excel converts text that looks like a date unless you turn that off ([Microsoft](https://support.microsoft.com/en-us/excel/data-import-and-analysis-options-in-excel), checked 2026-12-26). Import the date columns as text, or fix them in the CRM view before the export.
 - **Decimal commas.** The scripts drop commas, so 9.500,00 is misread. Change the number format first and compare the printed total with the CRM's own total.
 - **Negative amounts and brackets.** The minus sign is dropped. Take credits and refunds out of the list.
 - **Stage names differ by team.** Map them to one order before the run and keep the mapping in the notes.
-- **Last activity updates by itself.** Bulk emails and field edits can count as activity in a CRM. Check three deals by hand. If the field is not reliable, use the last meeting or the last reply.
+- **Last activity may update by itself.** Find out whether bulk emails or field edits count as activity in your CRM. Check three deals by hand. If the field is not reliable, use the last meeting or the last reply.
 - **Archived pipelines.** Check whether the export view leaves out other owners, other pipelines or deals older than a set date.
 - **Keep the file you used.** Save each week's export with its date. The comparison in `pipeline_checks.py` needs it.

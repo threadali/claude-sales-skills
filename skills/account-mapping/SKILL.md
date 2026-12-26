@@ -188,7 +188,7 @@ How it was reached. A deal of 9,000 is in the middle band, which would mean to s
 Still open. Whether Jon could stop it, and what the supplier of the patient system allows. Both are questions for the first call with Jon.
 
 ## Illustration
-A family buying a Lego set is a buying group. The child wants it, a grandparent may pay, a parent decides if there is room for it, and somebody has to help build it. It is common knowledge that the box shows the finished model, an age and the number of pieces.
+A family buying a building set is a buying group. The child wants it, a grandparent may pay, a parent decides if there is room for it, and somebody has to help build it. Say the box, from a made up toy maker, shows the finished model, an age and the number of pieces.
 
 - The picture speaks to the child, the age to the one who pays and the number of pieces to the one who will be on the floor all evening.
 - One box, one truth and three readers. A good account plan does the same with one problem.

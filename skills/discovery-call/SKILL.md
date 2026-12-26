@@ -225,7 +225,7 @@ Maya
 | Two of the three unknowns are still open | Ask for 15 more minutes. Do not fill the gaps with a proposal |
 
 ## Illustration
-You sell a customer support tool, and the buyer runs support for a furniture brand in the style of IKEA, where people put the product together at home. The answers are made up to show the method.
+You sell a customer support tool, and the buyer runs support for a furniture brand whose customers put the product together at home. The brand and the answers are made up to show the method.
 
 - Weak plan. "Do you get many support tickets." The answer is yes, and nothing follows.
 - Better plan. "What happens when someone opens the box and a part is missing." It is a scene from their world. It leads to who answers, how long it takes and what it costs to send the part.

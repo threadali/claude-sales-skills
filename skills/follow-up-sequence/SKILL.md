@@ -313,7 +313,7 @@ After    Hi Sara, your listing now shows Saturday hours, which it did not when
 The second one can only be sent if the listing really changed.
 
 ## Illustration
-A streaming service such as Netflix is known for suggesting something to watch, based on what you watched before. A message that says "come back" says nothing. A message that says "the next season of the series you finished is out" gives a reason, about you, that is true today.
+Picture two messages from a made up streaming service. One that says "come back" says nothing. One that says "the next season of the series you finished is out" gives a reason, about you, that is true today.
 
 Hold a follow up to the same test. Would this person miss something real if they never read it? If not, there is nothing to send yet.
 

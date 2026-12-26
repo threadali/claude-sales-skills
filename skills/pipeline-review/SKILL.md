@@ -294,7 +294,7 @@ Two deals from the sample list, taken through the checks.
 The forecast. Won is 18,500. Only Maple Street is in "will close", so the low end is 27,500. Fernhill, 14,000, and Oakline, 6,000, could close, so the high end is 47,500. The target is 60,000. Say so in January, while there is time to find new deals.
 
 ## Illustration
-Imagine a five person firm whose list holds one deal with a company on the scale of Toyota at 200,000 and nine local deals at 8,000 each. All figures are illustrative.
+Imagine a five person firm whose list holds one deal with a very large car maker at 200,000 and nine local deals at 8,000 each. The firm, the deals and the figures are made up.
 
 - The open total is 272,000, and the large deal is 74 percent of it. At a 40 percent chance it adds 80,000 to the weighted forecast, more than all the others together.
 - It will bring 200,000 or nothing, so 80,000 is the one result that cannot happen.

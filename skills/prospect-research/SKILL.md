@@ -185,7 +185,7 @@ A brief for a made up company, shortened.
 The three questions. How many people start the form in a week, and how many finish? What did the third clinic change? When you bought the patient system, who had to agree?
 
 ## Illustration
-Suppose you sell repair services and prepare for a talk with someone at Dyson, widely known for its vacuum cleaners.
+Suppose you sell repair services and prepare for a talk with someone at Whirlwick, a made up maker of vacuum cleaners.
 
 - Two lines on what they sell take a minute, and everyone has them. They are no advantage in the call.
 - A useful hour goes to the support pages. Try to book a repair for one model on a phone, count the steps and note where you had to choose between options you did not understand.

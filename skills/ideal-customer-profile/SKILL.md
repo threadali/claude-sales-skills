@@ -123,6 +123,8 @@ The output for the sample, as printed.
 That is a small sample, so one customer can change a reading. Treat it as a hint.
 ```
 
+The lines between the readings are starting values. A gap of 50 points or more reads as separates, 20 or more as leans, and minus 20 or less as the wrong way. With enough customers of your own, set them where they fit.
+
 What to do with each reading.
 
 | Reading | Ask yourself |
@@ -218,7 +220,7 @@ Backward test. All four best customers met three of three must haves. The three 
 What a quick pass would have missed. The worst three were not bad because they were small. They paid late because the dentist did the accounts at night. "Someone other than the dentist runs the office" may be the real must have, and the practice manager on the team page shows it. With seven customers in the test, that goes under "still open" and gets checked on the next ten calls.
 
 ## Illustration
-Lego sells to a clear group, and it is common knowledge that most boxes carry an age on the front. The number does two jobs. It tells the right buyer "this is for you" and the wrong one "not yet", before anyone opens the box.
+Picture a toy maker that prints an age on the front of every box. The number does two jobs. It tells the right buyer "this is for you" and the wrong one "not yet", before anyone opens the box.
 
 A profile should do the same. "For dental groups with two to ten clinics" lets a solo dentist see that it is not for them, and saves both of you a call. If your line has no number and no "not for", nobody can tell.
 

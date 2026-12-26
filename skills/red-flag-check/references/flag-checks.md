@@ -43,7 +43,7 @@ A line with nothing to read is not a pass. Mark it "not known" and turn it into 
 - [ ] **D6. Your exposure.** Add up the most they could owe you at any one moment, counting work done and not billed. Flag, you could not absorb the loss. Serious. Fix, bill earlier or in smaller parts until the figure is one you can lose.
 - [ ] **D7. Your own dependence.** Work out this client's share of your income. Flag, losing them would put you at risk. Minor or serious by your own limit. Fix, a longer notice period, or a smaller first scope.
 - [ ] **D8. Nothing to hide.** Flag, a request to split, relabel or date an invoice differently. Serious, and not fixable by a condition. Decline that request.
-- [ ] **D9. An overpayment story.** Flag, they pay too much and ask you to send the difference on to someone. This is a common fraud pattern. Stop. Refund nothing until your bank confirms the money has cleared for good.
+- [ ] **D9. An overpayment story.** Flag, they pay too much and ask you to send the difference on to someone. The US consumer regulator describes this pattern on its page about [fake check scams](https://consumer.ftc.gov/articles/how-spot-avoid-report-fake-check-scams), checked 2026-12-26. Stop. Refund nothing until your bank confirms the money has cleared for good.
 
 ## E. Method
 

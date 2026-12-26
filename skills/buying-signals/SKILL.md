@@ -191,7 +191,7 @@ Why this one. Two signals are seen and both are strong. The job ad ranks first b
 What was thrown out. "Third clinic opened", because March is more than 90 days ago. A photo of the owner at a charity run, because it is not about the business.
 
 ## Illustration
-Suppose you sell chairs and hear that Starbucks is opening a branch in your town. It is well known that the chain has many shops.
+Suppose you sell chairs and hear that Bramblecup, a made up coffee chain with hundreds of shops, is opening a branch in your town.
 
 - "Congratulations on the growth" is true for almost any month and fails G3.
 - The opening is timing, and it is no signal for you unless somebody there chooses chairs for that shop. A chain of this size probably decides that centrally. That is inferred, so it is a question and not a line.

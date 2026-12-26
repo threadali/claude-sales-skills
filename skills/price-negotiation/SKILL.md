@@ -217,7 +217,7 @@ What comes next depends on the answer.
 | "Then we have to pass" | "I understand. The offer stands until the 30th, and I am glad to help if things change" |
 
 ## Illustration
-IKEA is a familiar example of a price that rests on a trade. The customer usually collects and builds the furniture, and delivery or assembly can be bought on top. Nobody asks for the assembled wardrobe at the flat pack price.
+Picture a made up furniture shop where the price rests on a trade. The customer collects and builds the furniture, and delivery or assembly can be bought on top. Nobody asks for the assembled wardrobe at the flat pack price.
 
 Do the same with a service. Say what the buyer does in the lower priced version, such as writing the text or loading the products, and what it costs to have you do it. The lower price then has a reason, and the full price is still true.
 

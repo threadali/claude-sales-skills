@@ -94,7 +94,7 @@ Before you settle on a verdict, look at the edge cases.
 
 | What you see | Verdict | Why |
 |---|---|---|
-| About half the areas not known | Never a go. Mark it "from one message" and ask first | An empty table looks like a clean one |
+| About half the areas not known | Not a go yet. Mark it "from one message" and ask first. Half is a starting value, so set your own | An empty table looks like a clean one |
 | A serious flag they already agreed to fix, in writing | Caution, with that line quoted | The fix is real once it is on paper |
 | A serious flag they fixed only by saying so | Stays serious | Nothing holds them to it |
 | A request that is deceptive or illegal, everything else clean | Stop on that part. Caution on the rest if they accept the refusal | Watch how they take the no |
@@ -209,7 +209,7 @@ The one question. "If we could not promise a position, only the work and a month
 The innocent reading was tried on each line. "This week" may only mean keen, so urgency was not scored. "Useless" may be fair, so it stayed minor, with a question about what the last two did well. Scope, method, legal and fit are not known from one email, so the stop is marked "from one message" and the question goes out before the decline does.
 
 ## Illustration
-Picture an enquiry from the owner of one restaurant in a large franchise on the scale of McDonald's, where the brand is widely known to keep its look and its marketing consistent. The enquiry is made up.
+Picture an enquiry from the owner of one restaurant in a large franchise whose head office keeps the look and the marketing the same everywhere. The franchise and the enquiry are made up.
 
 - "I want my own website and logo treatment by Friday, head office does not need to know."
 - A2 fails, because someone above the contact has not agreed. F2 may fail, because the owner may not hold the rights to the brand.

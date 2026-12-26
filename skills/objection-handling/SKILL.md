@@ -218,7 +218,7 @@ It acknowledges, asks, answers the risk with a smaller step and confirms. It doe
 If she says it is the total, ask what figure she planned and fit the scope to it. If she says she is not sure, book the form fix. If she says neither, ask what would have to be true for it to be worth it.
 
 ## Illustration
-There is an old saying in business that nobody ever got fired for buying IBM. It is about blame, not about price or quality. A buyer who picks a well known name can defend the choice if it goes wrong.
+A buyer compares your small firm with the best known name in the market. The worry is often about blame, not about price or quality. Whoever picks the well known name can defend the choice if it goes wrong.
 
 - So "we would feel safer with a bigger company" is an objection about risk to the person.
 - A weak reply compares sizes or lowers the price.

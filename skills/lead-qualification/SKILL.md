@@ -241,7 +241,7 @@ An enquiry through the website, from a made up company. "Hi, I run operations at
 The reply answers his question first. "Most teams your size pay between X and Y a month, depending on the number of people. Before I narrow that, how many requests go missing in a normal week, and who else will want a say before June?" The seller fills in X and Y. They are never made up.
 
 ## Illustration
-Imagine scoring Netflix as a lead for a small video studio. It is widely known as a large streaming company that makes and licenses films and series.
+Imagine scoring Brightreel, a made up streaming company with thousands of staff that makes its own series, as a lead for a small video studio.
 
 - The name is exciting, and a famous name earns no points. If the must haves are "under 200 staff" and "no team of its own", company fit is 1 at best and may be 0.
 - A press article about a new series is not a signal for this studio. Nothing in it says they need a supplier.

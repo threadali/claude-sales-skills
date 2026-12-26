@@ -210,7 +210,7 @@ MAYA    Friday at ten, fifteen minutes, invite to you and Jon. Is it Jon at the
 Maya dropped two of her three questions, because Sara had no time and the first answer was enough. That is the script working as it should.
 
 ## Illustration
-Think of the staff in an Apple shop. Someone usually greets you and asks what brings you in before they point at a table. Few people would stay for a speech at the door.
+Think of a good shop. Someone greets you and asks what brings you in before they point at a table. Few people would stay for a speech at the door.
 
 A cold call has less room still, since nobody walked into your shop. The opener says who you are and asks for the half minute. The first question is the "what brings you in", and it has to be about their day and not about your product.
 
