@@ -236,7 +236,7 @@ It can build a prospect list from public sources when web search is on. The `pro
 
 ### Is cold email legal?
 
-It depends on where the reader is. In the United States a first B2B email is allowed if it carries a postal address and a working opt out. In the United Kingdom you can email staff at limited companies but not sole traders without consent. Germany asks for consent first. The `cold-outreach-compliance` skill checks a plan country by country. It gives general guidance and is not legal advice.
+It depends on where the reader is and who they are. Some countries let you write first if you are honest about who you are and offer a way out. Others ask for consent before the first email, and some treat sole traders like private people. The `cold-outreach-compliance` skill sorts your list by country, names the official page to read for each one and checks the message and the opt out route. It gives general guidance and is not legal advice.
 
 ### Does it send emails or connect to my CRM?
 
