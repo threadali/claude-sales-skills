@@ -19,7 +19,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 - Calm replies to "too expensive", "not now" and "send me some information"
 - A proposal with three priced options, and a negotiation reply that trades and does not discount
 - A pipeline report with coverage, stale deals and one action for each deal
-- Thirteen small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
+- Fourteen small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
 
 ## Install in 60 seconds
 
@@ -109,12 +109,13 @@ flowchart LR
 | `red-flag-check` | Screen a prospect or a deal and get a go, caution or stop verdict |
 | `pipeline-review` | Total the pipeline, test each deal, weight the forecast, show what slipped and set the week's actions |
 
-## Thirteen scripts that run
+## Fourteen scripts that run
 
 Each script uses only the Python standard library and comes with a sample file or a ready command, so you can try it the moment the pack is installed.
 
 | Script | Skill | What it does |
 |---|---|---|
+| `test_profile.py` | `ideal-customer-profile` | Shows which traits your good customers share and your bad ones lack |
 | `score_leads.py` | `lead-qualification` | Scores a CSV of leads out of 10, sorts them into tiers and removes opt outs |
 | `check_email.py` | `cold-email` | Checks a draft for length, subject rules, banned phrases, placeholders, links and the ask |
 | `compare_drafts.py` | `cold-email` | Finds sentences and subjects repeated across a batch or a sequence |
@@ -256,7 +257,7 @@ A skill is a method that Claude follows inside your current conversation. An age
 
 ### Do I need to install anything for the scripts?
 
-Only Python 3. The thirteen scripts use the standard library and read plain CSV or text files.
+Only Python 3. The fourteen scripts use the standard library and read plain CSV or text files.
 
 ### Does it work outside Claude Code?
 
