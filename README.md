@@ -19,7 +19,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 - Calm replies to "too expensive", "not now" and "send me some information"
 - A proposal with three priced options, and a negotiation reply that trades and does not discount
 - A pipeline report with coverage, stale deals and one action for each deal
-- Six small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
+- Twelve small Python scripts with nothing to install, and nothing sent, posted or dialled without your yes
 
 ## Install in 60 seconds
 
@@ -96,7 +96,7 @@ flowchart LR
 | Skill | Ask it to |
 |---|---|
 | `discovery-call` | Prepare a 30 minute call with an agenda, ten questions and the recap |
-| `sales-call-review` | Review a call transcript for talk share, coverage and what to change |
+| `sales-call-review` | Review a call transcript against sixty checks for talk share, coverage and what to change |
 | `objection-handling` | Draft a calm reply to price, timing, "send me information" and eleven more |
 | `follow-up-sequence` | Follow up after a call, a proposal or a silence, and list who is overdue |
 
@@ -104,12 +104,12 @@ flowchart LR
 
 | Skill | Ask it to |
 |---|---|
-| `sales-proposal` | Turn discovery notes into a short proposal with three priced options |
+| `sales-proposal` | Turn discovery notes into a short proposal with three priced options, or review a draft before it goes out |
 | `price-negotiation` | Answer a discount request with a trade and see what a discount costs in profit |
 | `red-flag-check` | Screen a prospect or a deal and get a go, caution or stop verdict |
-| `pipeline-review` | Total the pipeline, weight the forecast, flag stale deals and set the week's actions |
+| `pipeline-review` | Total the pipeline, test each deal, weight the forecast, show what slipped and set the week's actions |
 
-## Six scripts that run
+## Twelve scripts that run
 
 Each script uses only the Python standard library and comes with a sample file, so you can try it the moment the pack is installed.
 
@@ -117,10 +117,16 @@ Each script uses only the Python standard library and comes with a sample file, 
 |---|---|---|
 | `score_leads.py` | `lead-qualification` | Scores a CSV of leads out of 10, sorts them into tiers and removes opt outs |
 | `check_email.py` | `cold-email` | Checks a draft for length, subject rules, banned phrases, placeholders, links and the ask |
+| `compare_drafts.py` | `cold-email` | Finds sentences and subjects repeated across a batch or a sequence |
+| `check_questions.py` | `discovery-call` | Marks questions that lead, hold two parts or can be answered with yes or no |
 | `plan_dates.py` | `outbound-cadence` | Prints the send date of every touch, skipping weekends and days off |
 | `talk_ratio.py` | `sales-call-review` | Counts talk share, questions and the longest turn for each speaker in a transcript |
+| `call_points.py` | `sales-call-review` | Points at the turns worth reading, with worries, numbers, pitches and promises |
+| `check_reply.py` | `objection-handling` | Checks a reply for arguing, discounts, promises, pressure and length |
+| `check_proposal.py` | `sales-proposal` | Checks a proposal for missing parts, promises, open scope, payment sums and a dated next step |
 | `overdue.py` | `follow-up-sequence` | Lists which follow ups are overdue, due today or coming up |
 | `pipeline_report.py` | `pipeline-review` | Totals deals by stage, weights the forecast, works out coverage and flags stuck deals |
+| `pipeline_checks.py` | `pipeline-review` | Compares two exports and finds slipped dates, vanished deals and deals outside the period |
 
 This is the pipeline report on the sample deal list, unedited.
 
@@ -249,7 +255,7 @@ A skill is a method that Claude follows inside your current conversation. An age
 
 ### Do I need to install anything for the scripts?
 
-Only Python 3. The six scripts use the standard library and read plain CSV or text files.
+Only Python 3. The twelve scripts use the standard library and read plain CSV or text files.
 
 ### Does it work outside Claude Code?
 
