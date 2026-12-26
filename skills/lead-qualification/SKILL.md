@@ -11,12 +11,60 @@ Selling time is the scarce thing. This skill scores each lead on five checkable 
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
+## Ground rules, never broken
+- A score is a suggestion. Show the rows, mark guesses as guesses and wait for the person to confirm before anything is sent or moved.
+- Leave a cell empty before you invent a value. Say what would fill it.
+- Score the company and the role, never personal traits.
+- An opt out is final and applies on every channel.
+- The score never overrides a removal rule. A 10 who opted out is still out.
+- No lead is deleted by this skill. It proposes, and the person confirms.
+- Tell people the truth when they do not qualify. Never keep someone waiting to fill a pipeline.
+
 ## Before you start (restate in five lines)
 1. The leads to score, as a list, a CSV or a pasted enquiry.
 2. The customer profile and its must haves. With none, run `ideal-customer-profile` first.
 3. What is known about each lead. Role, company, any signal, any reply.
 4. The usual deal size, which decides between BANT and MEDDIC.
 5. The opt out list and any red flags already found.
+
+Ask only when the answer changes the order.
+
+| Question | Why it matters | If nobody answers |
+|---|---|---|
+| What are the three to five must haves | Company fit is up to three of the ten points | Take them from the best customers named in the chat, and mark the fit column as a guess |
+| How many leads can you write to by hand this week | It decides where tier A stops in practice | Suggest the top five and say why |
+| Did any of them come to you first | They go ahead of the list | Look for forms and replies in what was supplied |
+
+## Where the facts come from
+1. **What the lead said or wrote**, with the date.
+2. **Their company's own pages, job ads and the public register**, with a link.
+3. **Your CRM and mailbox**, for past contact and opt outs.
+4. **Data tools and enrichment**, marked inferred until a page backs them up.
+
+When two disagree, such as a tool that says 200 staff and a team page with 30 faces, keep the page, note the other and lower the confidence. If it changes a must have, ask.
+
+## Which job is this
+
+| Case | Do this | Leave out |
+|---|---|---|
+| A cold list | Score, sort, remove. BANT is mostly unknown, and that is normal | MEDDIC |
+| One inbound enquiry | Answer the same day. BANT from their words, then the two missing questions | The rank table |
+| After a discovery call | BANT or MEDDIC from the notes, each line with a quote | Points for signal and reach. You are already talking |
+| A large deal | MEDDIC, one line per letter, then the gaps in order | The ten point score, which was made for lists |
+| Setting up scoring for a team | The points table, five leads scored together, then a trial month | Changing the points before there are results |
+| Old leads | Check the person and the signal again before any score | Last year's tier |
+
+## The method
+1. **Remove first.** Opt outs, exclusions, stop verdicts, customers and rivals. Do not score what you will not contact.
+2. **Merge doubles** by company domain.
+3. **Fill the five points** for each lead, and write the source beside each value.
+4. **Run the script** or add up by hand.
+5. **Read the top and the edge.** Every tier A row, and every row one point under a tier line. Those are the ones a single wrong cell moves.
+6. **Go through the checks** in [qualification-checks.md](references/qualification-checks.md). Sections A, B and G for a list, C to F for a deal.
+7. **Find the cheapest fact.** For each lead near a line, name the one look up that could move it, such as opening the careers page.
+8. **Fill BANT or MEDDIC** for tier A and for anyone you are talking to.
+9. **Set the order of contact** and what to send.
+10. **Show it for confirmation** with the guesses at the top.
 
 ## The fit score
 
@@ -27,6 +75,19 @@ Selling time is the scarce thing. This skill scores each lead on five checkable 
 | Signal | A signal you saw yourself in the last 90 days 2, an inferred or older one 1, none 0 | 2 |
 | Engagement | Replied or asked a question 1, nothing yet 0 | 1 |
 | Reach | A verified work address or a direct line 1, a guess or a form only 0 | 1 |
+
+Common judgement calls.
+
+| You find | Score it |
+|---|---|
+| The owner of a three person firm | Role 3. They decide |
+| A consultant who chooses suppliers for the company | Role 2, with the person who signs in the notes |
+| A must have you could not check | Count it as missed for now and list it as a question |
+| A job ad that is closed but recent | Signal 1. The need may have been filled |
+| A signal a data tool reports, with no page behind it | Signal 1 |
+| A reply with "send me a price" | Engagement 1, and move it to the discovery stage |
+| A mobile number on a public company page | Reach 1. Check the calling rules first with `cold-outreach-compliance` |
+| A LinkedIn profile and no address | Reach 0. You can still use `linkedin-outreach` |
 
 | Score | Tier | What to do |
 |---|---|---|
@@ -82,8 +143,18 @@ Scores are suggestions. A person confirms each row before anyone is contacted.
 
 With no shell, score by hand from the two tables and show the sum for each lead.
 
+Read the result before you act on it. Marco is the case to look at. He decides, the company nearly fits and he sits in tier C only because nobody has found a signal or an address. Ten minutes on his site could make him an A. Tom has a sound 6, and no amount of research will turn a manager into the signer, so ask him who else is involved.
+
+| Pattern in the table | Likely cause | First move |
+|---|---|---|
+| Most rows have signal 0 | Nobody looked | Run `buying-signals` on the best fits only |
+| Most rows have fit 1 or 2 | The list was built on a loose profile | Back to `prospect-list-building` |
+| High scores, no replies | The message, or a must have that does not matter | Read ten sent emails, then test the profile on won deals |
+| Low scores that keep buying | A point is wrong | Look at what those buyers share |
+| Everyone is an A | The values are generous | Score five again with the links open |
+
 ## BANT for smaller deals
-Check these four before you invest real time. Mark each as known, guessed or unknown.
+Check these four before you invest real time. Mark each as known, guessed or unknown. Known means they said it or you can point to it.
 
 | Letter | Question | Good enough when |
 |---|---|---|
@@ -91,6 +162,24 @@ Check these four before you invest real time. Mark each as known, guessed or unk
 | Authority | Is this the person who decides | They sign, or they named who does and will bring them in |
 | Need | Is there a real problem today | They described it in their own words, with a cost |
 | Timing | Why now | There is a date, an event or a deadline |
+
+Questions that get there without sounding like a form.
+
+| Letter | Ask | Not |
+|---|---|---|
+| Budget | "Projects like this usually land between 6,000 and 12,000. How does that sit with you?" Use your own range | "What is your budget?" |
+| Authority | "Who else will want to see this before it goes ahead?" | "Are you the decision maker?" |
+| Need | "What made you write today and not last month?" | "What are your pain points?" |
+| Timing | "What has to be true by then?" | "When do you want to buy?" |
+
+| BANT picture | Do this |
+|---|---|
+| All four known | Move to a proposal with `sales-proposal` |
+| Need known, budget unknown | Give a range now, before more work |
+| Need and budget known, authority unknown | Next call includes the signer |
+| Need known, no timing | Offer a small first step, or agree a date to look again |
+| Budget and timing, weak need | Slow down. They may be collecting quotes |
+| Need unknown | Not a deal yet. One more question or a kind close |
 
 ## MEDDIC for larger deals
 Use it when several people decide or the deal is worth more than about 50,000 a year. Fill every line or write unknown.
@@ -106,6 +195,19 @@ Use it when several people decide or the deal is worth more than about 50,000 a 
 
 A deal with no known economic buyer or no champion is not ready to forecast.
 
+Write each line as a fact, a source and the next step.
+
+```
+Metrics            Known. 34 lost bookings a week, her count, call on 12 May
+Economic buyer     Known, not met. Jon Reed. Sara to bring him on Thursday
+Decision criteria  Guessed. Ease for the front desk. Ask Sara to rank three
+Decision process   Unknown. Ask how the phone system was approved
+Identified pain    Known. "Hardly anyone finishes it"
+Champion           Likely. Sara sent the form data the same day, unasked
+```
+
+Work on the gap that could end the deal, not on the easiest one. That is usually the economic buyer first, then the process.
+
 ## What to send at each stage
 
 | Where the lead is | Send |
@@ -115,19 +217,58 @@ A deal with no known economic buyer or no champion is not ready to forecast.
 | Asking how it works | One small step. A 15 minute call, a short audit or a sample |
 | Asking about price or dates | A discovery call, then a proposal |
 
-## Rules that matter
-- A score is a suggestion. Show the rows, mark guesses as guesses and wait for the person to confirm before anything is sent or moved.
-- Leave a cell empty before you invent a value. Say what would fill it.
-- Score the company and the role, never personal traits.
-- An opt out is final and applies on every channel.
-- Tune the points on your own closed deals once you have 20 or more, and write down what you changed.
+A lead who does not qualify still gets an answer. "Thank you for the detail. I do not think we are the right size for this, because our smallest project is larger than what you describe. If that changes, write to me." No list of their faults, and no invented reason.
+
+## Tuning the points
+Tune the points on your own closed deals once you have 20 or more, and write down what you changed.
+
+1. Score the closed deals as they looked on the first day, not with what you know now.
+2. Put won and lost side by side, point by point.
+3. A point that looks the same in both groups is not helping. Lower it or replace it.
+4. Change one thing, run the old deals again and keep the change only if the won ones move up.
+5. Save the old table with its date, so last quarter's scores can still be read.
+
+## Worked example
+An enquiry through the website, from a made up company. "Hi, I run operations at Bluepeak. We lose track of customer requests between email and chat. Our support lead leaves in June. What do you charge? Tom."
+
+| Letter | State | From |
+|---|---|---|
+| Budget | Unknown | He asks the price, which shows interest and not money |
+| Authority | Guessed | "I run operations". He may decide, or may recommend |
+| Need | Known | "We lose track of customer requests between email and chat". No cost yet |
+| Timing | Known | The support lead leaves in June |
+
+The reply answers his question first. "Most teams your size pay between X and Y a month, depending on the number of people. Before I narrow that, how many requests go missing in a normal week, and who else will want a say before June?" The seller fills in X and Y. They are never made up.
+
+## Illustration
+Imagine scoring Netflix as a lead for a small video studio. It is widely known as a large streaming company that makes and licenses films and series.
+
+- The name is exciting, and a famous name earns no points. If the must haves are "under 200 staff" and "no team of its own", company fit is 1 at best and may be 0.
+- A press article about a new series is not a signal for this studio. Nothing in it says they need a supplier.
+- The person found is a manager in another department, so role is 1.
+- The total sits in tier D. The honest advice is to spend the week on ten local companies that meet the profile.
+
+## Pass criteria
+- [ ] Removals were made first and each has a reason.
+- [ ] Every value has a source, and guesses are marked.
+- [ ] Every tier A row and every row one point from a line was read by a person.
+- [ ] No score uses a personal trait, an open or a famous name.
+- [ ] BANT or MEDDIC lines say known, guessed or unknown, and each known has a quote or a link.
+- [ ] Each lead in tier A has a next step and an owner.
+- [ ] The number in tier A can be written to by hand this week.
+- [ ] Inbound enquiries are at the top and get an answer today.
+
+Then pick two rows at random and check them against their links. If one is wrong, check the whole column.
 
 ## Output format
-1. The scored table, best first, with the source of each value.
-2. The removed leads with the reason.
-3. For the top tier, the BANT or MEDDIC lines with known, guessed or unknown.
-4. The suggested order of contact and what to send to each.
-5. The questions that would settle the guesses.
+1. **The short version.** How many leads, how many worth writing to and the first three names with the reason for each.
+2. The scored table, best first, with the source of each value.
+3. The removed leads with the reason.
+4. For the top tier, the BANT or MEDDIC lines with known, guessed or unknown.
+5. The suggested order of contact and what to send to each.
+6. **Still open.** The questions that would settle the guesses, and the sources that were skipped.
+
+The scores stay a table. For one enquiry, give the four BANT lines, the verdict and the reply, and skip the rest.
 
 ## Related skills
 `ideal-customer-profile` (the must haves), `buying-signals` (the signal point), `red-flag-check` (the stop verdict), `account-mapping` (reaching the decision maker), `discovery-call` (filling BANT and MEDDIC), `pipeline-review` (what happens after).
