@@ -57,7 +57,7 @@ Forty six checks. A before you search, B on each company, C on the person and th
 - [ ] **E2. Count the reasons for dropping.** Fault, nobody looks. Fix, if one reason takes a third of the rows, change the recipe.
 - [ ] **E3. The best ten by hand.** Fault, the list goes out in the order it was found. Fix, `lead-qualification`, then read the top.
 - [ ] **E4. The countries are in it.** Fault, "Europe". Fix, one country in each row, for `cold-outreach-compliance`.
-- [ ] **E5. The size fits the week.** Fault, 500 rows for a person who can write to 15 a day. Fix, the next 50 when these are done. Old rows lose their worth.
+- [ ] **E5. The size fits the week.** Fault, 500 rows for a person who can start with 4 new people a day. Fix, the next 50 when these are done. Old rows lose their worth.
 - [ ] **E6. The import was tried with three rows.** Fault, 50 broken records in the CRM. Fix, three, look, then the rest.
 - [ ] **E7. What came back is used.** Bounces, "wrong person" and "we closed". Fault, only in the mailbox. Fix, back into the list, with the day.
 - [ ] **E8. Someone owns it.** Fault, three copies. Fix, one file, one name.

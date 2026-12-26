@@ -279,13 +279,13 @@ Read the first row that fits and fix that before the words. With fewer than abou
 ## Sending basics
 - Plain text, no images, no tracking pixel and no link in email 1.
 - Send from a real mailbox that a person reads, on a domain with SPF, DKIM and DMARC set up.
-- Start with 10 to 20 new people a day per mailbox and raise it only while replies stay healthy.
+- Start with about 4 new people a day for each sender, the starting value in `outbound-cadence`. Raise it only while replies stay healthy and someone has time to answer them.
 - Mid week mornings in the reader's time zone are a sensible first guess. Your own reply log decides after that.
 
 ## Illustration
-Suppose you offer translated support pages and want to write to someone at Duolingo. It is widely known that the app teaches languages and reminds people about their daily streak.
+Suppose you offer translated support pages and want to write to someone at Linguapond, a made up language app that reminds people about their daily lesson.
 
-- "Big fan of Duolingo, we help companies like yours with localisation" fails A3, B4 and C6. It would suit any app.
+- "Big fan of Linguapond, we help companies like yours with localisation" fails A3, B4 and C6. It would suit any app.
 - "Your app teaches languages, so you must care about translation" fails A4. It is a pun, not a signal.
 - A line that could work needs a look at the real help pages. The shape is "your help article on [topic] is in English when I read the app in [language]. Is that planned, or on the list". Fill the brackets only with something you checked that day. If the article is translated, there is no email.
 

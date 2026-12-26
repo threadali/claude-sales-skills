@@ -14,7 +14,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 - A customer profile built from your best and worst customers, with who to leave out
 - A prospect list where every row has a source and a reason to make contact
 - A first cold email under 60 words, built on one true observation and checked by a script before you see it
-- LinkedIn notes and cold call scripts that sound like a person and stay inside safe limits
+- LinkedIn notes and cold call scripts that sound like a person and stay inside cautious limits
 - A discovery call plan with ten questions in order, then a review of the call with talk share and a scorecard
 - Calm replies to "too expensive", "not now" and "send me some information"
 - A proposal with three priced options, and a negotiation reply that trades and does not discount
@@ -86,7 +86,7 @@ flowchart LR
 | Skill | Ask it to |
 |---|---|
 | `cold-email` | Write a first cold email and a three email sequence, then check each draft |
-| `linkedin-outreach` | Draft a connection note, a first message and one follow up, with safe daily limits |
+| `linkedin-outreach` | Draft a connection note, a first message and one follow up, with cautious daily limits |
 | `cold-call-script` | Write an opener, three questions, a voicemail and lines for the gatekeeper |
 | `outbound-cadence` | Plan the touches across email, LinkedIn and phone and print the send dates |
 | `cold-outreach-compliance` | Check a campaign against CAN-SPAM, GDPR, PECR, CASL and the Spam Act |
@@ -122,7 +122,7 @@ Each script uses only the Python standard library and comes with a sample file o
 | `compare_drafts.py` | `cold-email` | Finds sentences and subjects repeated across a batch or a sequence |
 | `check_note.py` | `linkedin-outreach` | Counts characters and words and spots links, pitches and stock phrases |
 | `check_questions.py` | `discovery-call` | Marks questions that lead, hold two parts or can be answered with yes or no |
-| `plan_dates.py` | `outbound-cadence` | Prints the send date of every touch, skipping weekends and days off |
+| `plan_dates.py` | `outbound-cadence` | Prints the send date of every touch, skipping weekends and days off, and the daily load for one sender (4 new people a day unless you change it) |
 | `talk_ratio.py` | `sales-call-review` | Counts talk share, questions and the longest turn for each speaker in a transcript |
 | `call_points.py` | `sales-call-review` | Points at the turns worth reading, with worries, numbers, pitches and promises |
 | `check_reply.py` | `objection-handling` | Checks a reply for arguing, discounts, promises, pressure and length |

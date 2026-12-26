@@ -98,6 +98,6 @@ Fifty six checks for a draft, a sequence or a campaign that gets no replies. Tic
 - **A merge field cannot carry a signal.** If the sentence around it is the same for all, the reader sees a form letter. Write the whole first sentence into the sheet, not a word for a slot.
 - **Capital letters from a list.** Export names, fix the case by hand and look for "Mc", "De" and double names.
 - **Test by sending to yourself.** Send to a mailbox at two providers, read on a phone and look at what the footer became.
-- **Opens are a weak measure.** Some mail apps load images by themselves and others block them. Judge by replies, and count useful replies apart from "stop".
+- **Opens are a weak measure.** Apple Mail can load images in the background when a message arrives ([Apple](https://support.apple.com/guide/mail/mlhlp1205/mac), checked 2026-12-26), and some readers block them. Judge by replies, and count useful replies apart from "stop".
 - **A bounce is a stop sign.** Do not try three spellings of the same address on a live mailbox.
 - **The reply is a conversation.** Answer the question they asked, in two or three lines, before offering a call.

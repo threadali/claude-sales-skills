@@ -26,14 +26,14 @@ One email is not a campaign and twelve is harassment. This skill plans a short s
 1. The segment and how many accounts are in this batch.
 2. The channels you can use. Email, LinkedIn by hand, phone.
 3. The countries, because the rules differ. See `cold-outreach-compliance`.
-4. How many new people one sender can handle a day. Default to 15.
+4. How many new people one sender can handle a day. Start with 4 and change it once you know your own times.
 5. The start date and any days off.
 
 Ask only when the answer changes the plan.
 
 | Question | Why it matters | If nobody answers |
 |---|---|---|
-| How many hours a day does one person have for this | It sets the number of new people, more than the list does | Take an hour and a half, and show what fits |
+| How many hours a day does one person have for this | It sets the number of new people, more than the list does | Four new people a day, which needs about two hours with replies. Show the sum |
 | Which channel did your last customers answer on | It decides which touches stay | The standard cadence |
 | Is the mailbox new or in daily use | A new one must start slower | Assume daily use, and list it as a check |
 
@@ -83,7 +83,7 @@ The output, as printed.
 ```
 | Touch | Working day | Date | Weekday | Channel | What goes out | Note |
 |---|---|---|---|---|---|---|
-| 1 | 1 | 2026-01-12 | Monday | Email | First email. One observation and one question | Monday send. Tuesday to Thursday often does better |
+| 1 | 1 | 2026-01-12 | Monday | Email | First email. One observation and one question | Monday send. Check your own log for the days people answer |
 | 2 | 3 | 2026-01-14 | Wednesday | LinkedIn | Connection note. No pitch and no link |  |
 | 3 | 6 | 2026-01-20 | Tuesday | Email | Second email in the same thread. A new angle |  |
 | 4 | 8 | 2026-01-22 | Thursday | Phone | One call. One voicemail under 20 seconds |  |
@@ -92,35 +92,38 @@ The output, as printed.
 
 6 touches over 11 working days. The last one goes out on 2026-01-27.
 A reply or an opt out stops every later touch. With no reply, review this lead again on 2026-04-27.
+
+The load at 4 new people every working day. From working day 11 on it is 24 touches a day (12 Email, 8 LinkedIn, 4 Phone).
 ```
 
-For your own plan pass `--plan "1=Email,4=Phone,6=Email,9=Phone,11=Email"`, which is the version for email and phone. With no shell, count working days by hand from the table.
+For your own plan pass `--plan "1=Email,4=Phone,6=Email,9=Phone,11=Email"`, which is the version for email and phone. `--per-day` changes the number of new people a day, and 4 is only a starting value. With no shell, count working days by hand from the table.
 
 ## Work out the load
-The first day is easy and the eleventh is not. If 15 new people start every working day with the standard cadence, this is what one person sends.
+The first day is easy and the eleventh is not. If 4 new people start every working day with the standard cadence, this is what one person sends. Four is a starting value, so put your own number in.
 
 | Working day | Touches that day | Of these |
 |---|---|---|
-| 1 | 15 | 15 emails |
-| 3 | 30 | 15 emails, 15 LinkedIn |
-| 6 | 45 | 30 emails, 15 LinkedIn |
-| 8 | 60 | 30 emails, 15 LinkedIn, 15 calls |
-| 11 and after | 90 | 45 emails, 30 LinkedIn, 15 calls |
+| 1 | 4 | 4 emails |
+| 3 | 8 | 4 emails, 4 LinkedIn |
+| 6 | 12 | 8 emails, 4 LinkedIn |
+| 8 | 16 | 8 emails, 4 LinkedIn, 4 calls |
+| 9 | 20 | 8 emails, 8 LinkedIn, 4 calls |
+| 11 and after | 24 | 12 emails, 8 LinkedIn, 4 calls |
 
-A batch of 60 that starts over four days is lighter. It peaks at 45 touches on days 9 and 11 and is over on day 14.
+A batch of 20 that starts over five days is lighter. It peaks at 12 touches a day on days 9 to 12 and is over on day 15.
 
 To find your own number, turn it round.
 
 1. Time three real touches of each kind, with the look at the page. Say 4 minutes for an email, 3 for LinkedIn and 5 for a call. These are examples.
 2. Add them for one person. Three emails, two LinkedIn touches and a call make 23 minutes.
-3. Divide the minutes you have each day by that. Ninety minutes gives about four new people a day, not fifteen.
-4. Take a quarter off for replies.
+3. Multiply by the new people a day. Four people make 92 minutes on a full day.
+4. Keep a quarter of the time free for replies. Four new people a day then need about two hours, and someone with 90 minutes should start three.
 
 If the answer is smaller than hoped, cut a channel or the list. Do not cut the look at the page.
 
 ## The method
 1. **Fix the segment.** One cadence serves one segment with one problem.
-2. **Choose the channels** the segment answers on. Owners of local businesses pick up the phone. Software buyers read email and LinkedIn.
+2. **Choose the channels** the segment answers on. Owners of local businesses may prefer the phone and software buyers email or LinkedIn. Your own log decides.
 3. **Give every touch a new angle.** Observation, why it matters, proof, close. No touch repeats the last one.
 4. **Set the volume.** New people per day times touches gives the daily workload. Keep it to what one person can send and answer properly.
 5. **Write the stop rules** into the plan.
@@ -173,7 +176,7 @@ Some cases need a decision.
 | Meetings from positive replies | Under about half | Slow or heavy handling of replies | Answer the same day and offer two times |
 | Opt outs | Above about 2 percent | Message reads as mass sent | Send fewer and write them better |
 
-The thresholds are starting points, not benchmarks. Use your own numbers once you have sent to 200 people. Do not steer by open rates. Mail apps load images on their own, so opens are inflated, and tracking pixels can hurt delivery.
+The thresholds are starting points, not benchmarks. Use your own numbers once you have sent to 200 people. Google asks senders to Gmail to keep reported spam under 0.10 percent and never to reach 0.30 ([sender guidelines](https://support.google.com/a/answer/81126), checked 2026-12-26). The other numbers are working values. Do not steer by open rates. Apple Mail can load the images of a message in the background when it arrives, so an open may be no person at all ([Apple](https://support.apple.com/guide/mail/mlhlp1205/mac), checked 2026-12-26).
 
 Read them in this order, and stop at the first one that is off. Bounces, complaints, opt outs, replies, good replies, meetings. A weak first line cannot be judged while the list is broken.
 
@@ -199,13 +202,13 @@ Sixty accounting firms in the UK, email and phone, start on Monday 2 March 2026.
 
 - Five touches, on working days 1, 4, 6, 9 and 11. Three emails and two calls, about 22 minutes for each firm at the example times.
 - Ninety minutes less a quarter for replies leaves 67, so three firms can start each day. Sixty firms take twenty working days to start, and the last touch falls ten working days after that.
-- March is a busy time for many accountants there, which should be checked with one of them. If so, start with twenty firms, read the answers and plan the rest for later.
+- Ask one accountant there which weeks are the busiest before you fix the dates. Start with twenty firms, read the answers and plan the rest around those weeks.
 - Before the start, look up the UK rules, separate companies from sole traders and screen the numbers. Pass any public holidays to `--skip`.
 
-The honest answer to "60 firms from Monday" is therefore 20 firms in March, or a second person, or no calls.
+The honest answer to "60 firms from Monday" is therefore 20 firms first, or a second person, or no calls.
 
 ## Illustration
-Duolingo is widely known for reminding people to do their lesson, and also for a message that says the reminders do not seem to work and will stop. People repeat that one to each other.
+Picture Linguapond, a made up language app. It reminds people to do their lesson, and after two silent weeks it writes "these reminders do not seem to help, so we will stop sending them". Then it stops.
 
 A last touch that truly ends is worth copying. The reminders before it are not, because the learner chose the app and your reader did not choose you. Someone who never asked for messages gets fewer of them, and each one has to bring something.
 

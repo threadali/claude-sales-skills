@@ -76,8 +76,8 @@ Forty five checks. A and B before the first send, C on the touches, D on the sto
 
 ## Working notes
 
-- **Start on several days, not on one.** Fifteen a day for four days makes later days even.
+- **Start on several days, not on one.** Four a day for five days makes later days even.
 - **Print the plan and tick it.** One sheet for a batch of 50 shows gaps faster than a tool.
-- **The call works better in the middle.** By then they may have seen your name twice. If the call comes first, the emails need to say that you tried.
+- **Try the call in the middle.** By then they may have seen your name twice. If the call comes first, the emails need to say that you tried.
 - **Fewer and better beats longer.** If touch 3 has nothing new, end at touch 2 with a kind close.
 - **Write down why someone left the plan.** After three batches, these reasons are your best profile.
