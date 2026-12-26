@@ -74,7 +74,7 @@ This table shows the general direction, so that you know which question to take 
 | Place | Law to read | General direction for a first B2B email | Settle this on the official page |
 |---|---|---|---|
 | United States | CAN-SPAM Act, and state law | Built on opting out. A first email is generally possible when it is honest and carries a postal address and a way out | What each message must show, whether it must be marked as an ad, how fast an opt out counts |
-| European Union | GDPR, plus each country's own marketing law | Differs by country. Some ask for consent before marketing email, business addresses included. Germany is known as a strict one, so treat it as stop without consent | The national rule, whether legitimate interest is enough, what to tell people about their data |
+| European Union | GDPR, plus each country's own marketing law | Differs by country. Some ask for consent before marketing email, business addresses included. Germany asks for prior consent, so treat it as stop without it | The national rule, whether legitimate interest is enough, what to tell people about their data |
 | United Kingdom | UK GDPR and PECR | Companies and individuals are treated differently. Sole traders and some partnerships count as individuals, who generally need to have agreed | Which of your recipients are individuals, what the exception for customers covers |
 | Canada | CASL | Built on consent, stated or implied | What implied consent covers, how long it lasts, what a message must hold |
 | Australia | Spam Act 2003 | Built on consent, stated or inferred | When a published work address counts, what a message must hold, how fast an opt out counts |
@@ -196,12 +196,12 @@ A plan to email 120 clinic owners. 80 in Texas, 25 in England, 15 in Germany. No
 |---|---|---|
 | United States | Fix first | Generally possible, but the draft has no postal address and no opt out line. Add both, then read the FTC guide for businesses |
 | United Kingdom | Fix first | Companies and sole traders are treated differently. 6 of the 25 are sole traders, so remove them or get consent. Add who you are and an opt out line. Read the ICO pages on direct marketing |
-| Germany | Stop | Known as strict on marketing email without prior consent, for business addresses too. Use an introduction or post, after a check of the rules |
+| Germany | Stop | Its law asks for consent before marketing email, for business addresses too. Use an introduction or post, after a check of the rules |
 
 The question for a lawyer. "May we send one unasked email to the published work address of the owner of a German clinic group, yes or no, and does it change if we met at a trade fair?"
 
 ## Illustration
-Suppose the list holds one person at a well known German company such as Siemens, who works in its office in Texas, writes from a German address and has a profile that says London.
+Suppose the list holds one person at a made up German engineering group, who works in its office in Texas, writes from a German address and has a profile that says London.
 
 - The brand is no help, and neither is the address. A1 asks where the person works.
 - With three possible countries, take the strictest until one is confirmed. Here that is Germany, so the row is stop.
