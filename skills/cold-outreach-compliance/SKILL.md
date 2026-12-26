@@ -7,13 +7,13 @@ metadata:
 
 # Cold outreach compliance
 
-The rules for contacting a stranger depend on where that person is, not on where you are. This skill sorts a plan by country, sends you to the official text for each one, checks the message and the list, and sets up opt out handling. It gives general guidance and is not legal advice.
+The rules for contacting a stranger depend first on where that person is. Your own country can count as well. This skill sorts a plan by country, sends you to the official text for each one, checks the message and the list, and sets up opt out handling. It gives general information and is not legal advice. A qualified lawyer in the recipient's country decides.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
 ## Ground rules, never broken
 - This is not legal advice. For a regulated sector, a large campaign or an unclear country, ask a lawyer in the recipient's country.
-- The recipient's country decides, not the sender's.
+- Start with the recipient's country, then check the sender's. Australia, Canada and the European Union each reach some senders on their own soil who write abroad.
 - Never state a clause, a deadline or a fine from memory. Open the official page, quote it with the link and the day, or write "not checked".
 - An opt out ends contact on every channel, the same day.
 - Never buy or use a list you cannot trace to a source.
@@ -73,10 +73,10 @@ This table shows the general direction, so that you know which question to take 
 
 | Place | Law to read | General direction for a first B2B email | Settle this on the official page |
 |---|---|---|---|
-| United States | CAN-SPAM Act, and state law | Built on opting out. A first email is generally possible when it is honest and carries a postal address and a way out | What each message must show, whether it must be marked as an ad, how fast an opt out counts |
-| European Union | GDPR, plus each country's own marketing law | Differs by country. Some ask for consent before marketing email, business addresses included. Germany asks for prior consent, so treat it as stop without it | The national rule, whether legitimate interest is enough, what to tell people about their data |
-| United Kingdom | UK GDPR and PECR | Companies and individuals are treated differently. Sole traders and some partnerships count as individuals, who generally need to have agreed | Which of your recipients are individuals, what the exception for customers covers |
-| Canada | CASL | Built on consent, stated or implied | What implied consent covers, how long it lasts, what a message must hold |
+| United States | CAN-SPAM Act, and state law | Built on opting out. A first email is generally possible when it is honest, makes clear that it is an ad or a sales message, and carries a postal address and a way out | How to show that it is a sales message, how fast an opt out counts, how long the way out must keep working |
+| European Union | GDPR, plus each country's own marketing law | The shared rule asks for consent before marketing email to private people and leaves companies to each country, so it differs. Some ask for consent for business addresses too. Germany asks for prior consent, so treat it as stop without it | The national rule, whether legitimate interest is enough, what the first message must tell people about their data |
+| United Kingdom | UK GDPR and PECR | Companies and individuals are treated differently. Sole traders and some partnerships count as individuals, who generally need to have agreed. A named person at a company still has data protection rights | Which of your recipients are individuals, what the exception for customers covers, what every message must show |
+| Canada | CASL | Built on consent, stated or implied | When a published work address counts, how long implied consent lasts, what a message must hold |
 | Australia | Spam Act 2003 | Built on consent, stated or inferred | When a published work address counts, what a message must hold, how fast an opt out counts |
 
 Anywhere else, look up the country before sending and treat it as fix first until you have.
@@ -97,6 +97,7 @@ Mixed cases.
 | One group in a country is fine and the other is not | Two rows, two verdicts |
 | The person lives in one country and works for a firm in another | The stricter of the two, until checked |
 | A person wrote to you first and asked | Go for an answer to that question. It does not cover a newsletter |
+| You want to email them to ask for consent | Fix first. In Canada that request counts as a commercial message itself. Look up the same point elsewhere |
 | They handed you a card at an event | Fix first. Look up whether that counts, and say in the first line where you met |
 
 Other routes when email is stopped. An introduction by someone they know, a letter by post after a look at the rules, an advert, an event where they come to you, or useful public content with a form they fill in themselves.
@@ -109,7 +110,7 @@ Other routes when email is stopped. An introduction by someone they know, a lett
 | Automatic diallers and recorded or made voices | The separate rules for them, which are often stricter | Do not use them for cold calls |
 | Recording a call | Whether one person or everyone must agree | Ask everyone, every time |
 | Text messages | Whether consent is needed first | Assume it is |
-| LinkedIn | The current user agreement on automation and copied data | By hand, no tools that log in as you |
+| LinkedIn | The current user agreement on automation and copied data. Also whether the country's marketing law covers direct messages, not only email | By hand, no tools that log in as you |
 
 ## What a careful cold email carries
 A sound default. The official page may ask for more.
@@ -118,8 +119,8 @@ A sound default. The official page may ask for more.
 |---|---|
 | From name and address | A real person or company, and a mailbox that is read |
 | Subject | True to the content. No fake reply or forward marks |
-| Body | Says who you are and why you write. Where data protection law applies, also where you found their details and that they can object |
-| Postal address | A valid one for the sender, in the footer |
+| Body | Says who you are and why you write. In the United States, also that it is a sales message. Where data protection law applies, also where you found their details, a link to your privacy page, and the right to object, set apart from the rest |
+| Postal address | A valid one for the sender, in the footer. Some places also want a phone number, an email or a web address, and the client's name when you write for a client |
 | Opt out line | One plain sentence, such as "Reply with no thanks and I will not write again" |
 
 A footer to adapt.
@@ -128,7 +129,7 @@ A footer to adapt.
 --
 Maya Kline, Fieldnote Studio
 12 Example Street, Austin, Texas
-I found your name on your clinic's team page. If you would rather not hear
+This is a sales email. I found your name on your clinic's team page. If you would rather not hear
 from me, reply "no thanks" and I will not write again.
 ```
 
@@ -146,7 +147,7 @@ If they ask for an answer, this is enough. "Done. You are off our list and will 
 The opt out list needs five columns. The address or number, the name and company to match other mailboxes, the date, the channel it came from and who recorded it.
 
 ## The short record for legitimate interest
-Where you rely on legitimate interest, write three lines and keep them with the campaign.
+It is a ground for using someone's data. It does not replace consent where the marketing law asks for consent first. Where you rely on it, write three lines and keep them with the campaign.
 1. Purpose. Why you are contacting this group and what you offer them.
 2. Need. Why this contact is a reasonable way to do it and what data you use.
 3. Balance. Why a person in that role would expect it, and how they can stop it.
@@ -194,8 +195,8 @@ A plan to email 120 clinic owners. 80 in Texas, 25 in England, 15 in Germany. No
 
 | Country | Verdict | Reason and fix |
 |---|---|---|
-| United States | Fix first | Generally possible, but the draft has no postal address and no opt out line. Add both, then read the FTC guide for businesses |
-| United Kingdom | Fix first | Companies and sole traders are treated differently. 6 of the 25 are sole traders, so remove them or get consent. Add who you are and an opt out line. Read the ICO pages on direct marketing |
+| United States | Fix first | Generally possible, but the draft has no postal address, no opt out line and nothing that says it is a sales message. Add all three, then read the FTC guide for businesses |
+| United Kingdom | Fix first | Companies and sole traders are treated differently. 6 of the 25 are sole traders, so remove them, or keep only those who have already agreed. Add who you are and an opt out line. Read the regulator's pages on direct marketing |
 | Germany | Stop | Its law asks for consent before marketing email, for business addresses too. Use an introduction or post, after a check of the rules |
 
 The question for a lawyer. "May we send one unasked email to the published work address of the owner of a German clinic group, yes or no, and does it change if we met at a trade fair?"
@@ -221,4 +222,4 @@ Suppose the list holds one person at a made up German engineering group, who wor
 `prospect-list-building` (where the data comes from), `cold-email`, `linkedin-outreach` and `cold-call-script` (the messages), `outbound-cadence` (the stop rules), `objection-handling` (an opt out is never an objection).
 
 ## Limits
-Say that this is not legal advice, that the table shows a direction and not the rules, and that it does not cover every country or state. Say which countries on the list were not checked against an official page and on which day the others were.
+Say that this is general information and not legal advice, that a qualified lawyer in the recipient's country decides, that the table shows a direction and not the rules, and that it does not cover every country or state. Say which countries on the list were not checked against an official page and on which day the others were.

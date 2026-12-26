@@ -59,7 +59,7 @@ Fifty six checks for a draft, a sequence or a campaign that gets no replies. Tic
 
 - [ ] **F1. A real person.** Name, role and company. Fault, "the growth team". Fix, the person who will read the reply.
 - [ ] **F2. Two to four lines.** Fault, a logo, five links and a quote. Fix, cut to text.
-- [ ] **F3. What the reader's country asks for.** Address and a way out. Check it with `cold-outreach-compliance`. Fault, missing. Fix, add it under the two hyphen line.
+- [ ] **F3. What the reader's country asks for.** Address, a way out and in some places a clear sign that it is a sales message. Check it with `cold-outreach-compliance`. Fault, missing. Fix, add it under the two hyphen line.
 - [ ] **F4. The way out is easy.** Fault, a form or a login. Fix, "reply no thanks", and someone who acts on it the same day.
 - [ ] **F5. The reply goes to a person.** Fault, a no reply address or an unread mailbox. Fix, send from the mailbox the sender works in.
 

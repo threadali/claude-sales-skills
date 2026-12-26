@@ -240,4 +240,4 @@ It is a place to find names and not a list to load. Copying it with a tool may b
 `ideal-customer-profile` (who belongs on the list), `account-mapping` (which person in each company), `buying-signals` (why now), `lead-qualification` (the score), `cold-outreach-compliance` (what you may send where).
 
 ## Limits
-Say that public listings go out of date, that a role or an address seen today may have changed, and which rows rest on a guess.
+Say that public listings go out of date, that a role or an address seen today may have changed, and which rows rest on a guess. Say that anything here about privacy rules is general information and that a qualified lawyer in the recipient's country decides.

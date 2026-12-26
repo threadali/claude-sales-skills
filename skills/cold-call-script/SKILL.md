@@ -257,4 +257,4 @@ For a review of a script, start with the one sentence to change, then list each 
 `buying-signals` (the reason for the call), `outbound-cadence` (where the call sits among the emails), `objection-handling` (when the brush off is a real objection), `discovery-call` (the meeting you booked), `cold-outreach-compliance` (calling rules).
 
 ## Limits
-Say that calling rules vary by country and by state and that this is not legal advice. Say that a script cannot replace listening. If the person raises something off script, follow them.
+Say that calling rules vary by country and by state, that this is general information and not legal advice, and that a qualified lawyer in the country of the person you call decides. Say that a script cannot replace listening. If the person raises something off script, follow them.

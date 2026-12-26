@@ -239,7 +239,7 @@ It can build a prospect list from public sources when web search is on. The `pro
 
 ### Is cold email legal?
 
-It depends on where the reader is and who they are. Some countries let you write first if you are honest about who you are and offer a way out. Others ask for consent before the first email, and some treat sole traders like private people. The `cold-outreach-compliance` skill sorts your list by country, names the official page to read for each one and checks the message and the opt out route. It gives general guidance and is not legal advice.
+It depends on where the reader is and who they are, and sometimes on where you are. Some countries let you write first if you are honest about who you are and offer a way out. Others ask for consent before the first email, and some treat sole traders like private people. The `cold-outreach-compliance` skill sorts your list by country, names the official page to read for each one and checks the message and the opt out route. It gives general information and is not legal advice. A qualified lawyer in the reader's country decides.
 
 ### Does it send emails or connect to my CRM?
 

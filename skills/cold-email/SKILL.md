@@ -75,7 +75,7 @@ Three unanswered emails is the limit. After that the lead moves to nurture.
 5. **Make one ask** that takes one line to answer. A question beats a meeting request in the first email.
 6. **Cut.** Remove every sentence the email survives without. Then read it aloud.
 7. **Write the subject.** Two to five words, lowercase, no punctuation, true to the content.
-8. **Sign with a real name and role.** Add the address and opt out line that the reader's country requires.
+8. **Sign with a real name and role.** Add what the reader's country requires, such as the address, the opt out line and, in the United States, a clear sign that this is a sales message.
 9. **Run the checker** and fix every line marked FIX. Read each NOTE and decide. Email 3 closes the loop and asks nothing, so its FIX on the ask can stand.
 10. **Go through the checks** in [email-checks.md](references/email-checks.md). Sections A to F for one email, G for a sequence, H for a list.
 11. **Apply the paste test.** Any sentence that could go to another company unchanged gets cut.
@@ -189,7 +189,7 @@ Is the long form there on purpose, or is it something you would want shorter?
 Maya
 Fieldnote Studio
 12 Example Street, Austin, Texas
-Not for you? Reply "no thanks" and I will not write again.
+This is a sales email. Reply "no thanks" and I will not write again.
 ```
 
 ```
@@ -213,6 +213,8 @@ again, the offer of the sketch stands.
 
 Maya
 ```
+
+The same footer goes under messages two and three as well. It is left out here only to save space.
 
 Email 2 claims no past result. If you have a true one you may name, one sentence of it can replace the sketch. The sketch must exist before email 2 goes out.
 
@@ -317,4 +319,4 @@ End with **still open**, which names anything you could not check.
 `buying-signals` (the observation), `prospect-research` (the brief), `outbound-cadence` (dates and channels for the approved drafts), `linkedin-outreach` and `cold-call-script` (the other channels), `follow-up-sequence` (after they reply), `cold-outreach-compliance` (what the footer needs).
 
 ## Limits
-Say that no email can promise a reply and that word limits are starting points. Say which facts in the draft you checked and which the sender must confirm. The checker reads text. It cannot tell whether a claim is true.
+Say that no email can promise a reply and that word limits are starting points. Say that anything here about email law is general information and that a qualified lawyer in the reader's country decides. Say which facts in the draft you checked and which the sender must confirm. The checker reads text. It cannot tell whether a claim is true.

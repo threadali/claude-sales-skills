@@ -238,4 +238,4 @@ For a review of a finished batch, give the numbers as a table by person, three r
 `cold-email`, `linkedin-outreach` and `cold-call-script` (the messages for each touch), `account-mapping` (several people in one company), `follow-up-sequence` (once they have replied), `pipeline-review` (what the campaign produced), `cold-outreach-compliance`.
 
 ## Limits
-Say that the cadence is a starting plan and that the right number of touches depends on the segment. Say that the thresholds are rough guides. The script counts weekends and the days you pass in. It does not know public holidays by country.
+Say that the cadence is a starting plan and that the right number of touches depends on the segment. Say that the thresholds are rough guides. Say that anything here about the rules of a country is general information and that a qualified lawyer in the recipient's country decides. The script counts weekends and the days you pass in. It does not know public holidays by country.

@@ -1,6 +1,6 @@
 # Plan checks
 
-Forty six checks on an outreach plan. They are good practice and questions to settle, not a summary of any law. Where a line depends on the law of a place, it sends you to the official text, and the list of those pages is in [official-sources.md](official-sources.md). This is not legal advice.
+Forty six checks on an outreach plan. They are good practice and questions to settle, not a summary of any law. Where a line depends on the law of a place, it sends you to the official text, and the list of those pages is in [official-sources.md](official-sources.md). This is general information and not legal advice. A qualified lawyer in the recipient's country decides.
 
 Tick a line only when you have seen the thing itself, such as the message as it arrives or the row in the list. "We always do that" is not a tick.
 
@@ -27,7 +27,7 @@ Tick a line only when you have seen the thing itself, such as the message as it 
 
 - [ ] **C1. The question is answered for each country.** Is prior consent needed, for this kind of recipient, on this channel. Fault, "B2B is always fine". Fix, read the official page and note the link and the day.
 - [ ] **C2. Consent can be shown.** Who, when, to what wording. Fault, a tick in a column. Fix, keep the form or the message.
-- [ ] **C3. Consent covers this sender and this subject.** Fault, they agreed to an event newsletter. Fix, ask again or leave them out.
+- [ ] **C3. Consent covers this sender and this subject.** Fault, they agreed to an event newsletter. Fix, leave them out, or ask by a route the country allows. An email that asks for consent can itself count as marketing.
 - [ ] **C4. An existing relationship is real and recent.** Fault, "customer" from six years ago. Fix, look up what counts and for how long in that country.
 - [ ] **C5. Where you rely on legitimate interest, it is written down.** Fault, nobody can find it. Fix, the three lines in the skill, dated, before the first send.
 - [ ] **C6. They would expect it.** Read the message as the person in that role. Fault, "how do they know that". Fix, change the audience or the data used.
@@ -36,14 +36,14 @@ Tick a line only when you have seen the thing itself, such as the message as it 
 
 Send a test to yourself. Check what arrives, not the draft.
 
-- [ ] **D1. The sender is real.** Name, company and address match. Fault, an invented person. Fix, use someone who works there.
+- [ ] **D1. The sender is real.** Name, company and address match. Fault, an invented person, or a client who is never named. Fix, use someone who works there. If you write for a client, look up whether both names must be shown.
 - [ ] **D2. Replies are read.** Fault, a no reply address, or a mailbox nobody opens. Fix, name the person who reads it each working day.
 - [ ] **D3. The subject is true.** Fault, "Re" on a first message, or an invoice that is none. Fix, say what is inside.
-- [ ] **D4. The purpose is plain.** Fault, a survey that turns into a pitch. Fix, say why you write. Look up whether the country wants it labelled as advertising.
+- [ ] **D4. The purpose is plain.** Fault, a survey that turns into a pitch. Fix, say why you write. Look up whether the country wants it labelled as advertising. The United States asks for it to be clear.
 - [ ] **D5. The postal address is there and valid.** Fault, missing on the phone view, or an old office. Fix, put it in plain text under the signature.
 - [ ] **D6. The way out is visible.** Fault, grey text on grey, or only on message three. Fix, one plain sentence in every message.
 - [ ] **D7. The way out works.** Use it yourself. Fault, a login, a form with ten questions, a dead link. Fix, a reply with two words is enough.
-- [ ] **D8. Where you found them.** For places with data protection law, look up what a first message must say about the source and their rights. Fault, nothing at all. Fix, one line, and a link to your privacy page.
+- [ ] **D8. Where you found them.** For places with data protection law, look up what a first message must say about the source and their rights. Fault, nothing at all, or the right to object buried in a long paragraph. Fix, one line on the source, a link to your privacy page, and the right to object on a line of its own.
 - [ ] **D9. Hidden tracking.** Fault, a pixel nobody thought about. Fix, turn it off, or look up whether it needs consent there.
 - [ ] **D10. Everyone's address is private.** Fault, twenty people in the "to" line. Fix, one message each.
 
@@ -56,7 +56,7 @@ Send a test to yourself. Check what arrives, not the draft.
 - [ ] **E5. Diallers, recorded voices and made voices.** These often have stricter rules than a person who dials. Fault, treated as a normal call. Fix, look it up or dial by hand.
 - [ ] **E6. Recording.** Ask everyone, before you press the button. Fault, "this call may be recorded" said after it began. Fix, ask, wait for the yes and stop if there is none.
 - [ ] **E7. Texts.** Fault, a cold text because you had the mobile number. Fix, get consent first.
-- [ ] **E8. Social platforms.** Read the current user agreement of the platform. Fault, a tool that logs in as you. Fix, by hand. See `linkedin-outreach`.
+- [ ] **E8. Social platforms.** Read the current user agreement of the platform. Fault, a tool that logs in as you. Fix, by hand. See `linkedin-outreach`. Look up too whether the country's marketing law covers direct messages.
 
 ## F. Opt outs and requests
 

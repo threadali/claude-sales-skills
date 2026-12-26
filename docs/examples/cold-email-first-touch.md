@@ -38,6 +38,8 @@ If you'd rather state the offer, add this after the question. Use it only if it'
 
 I checked the length and wording by hand; the automated email checker didn't run because the command wasn't approved. I can also write the two follow-ups if you want them.
 
+**Added on review, 2026-12-26.** US rules also want the message to be clear that it is an ad or a sales message, and the draft above does not say so. The footer needs a line such as "This is a sales email". See [official-sources.md](../../skills/cold-outreach-compliance/references/official-sources.md). This is general information, and a qualified lawyer in the reader's country decides.
+
 ## The checker on that draft
 
 In this run the test settings did not approve the shell command, so Claude checked the draft by hand and said so, which is what the skill tells it to do when there is no shell. This is what the checker prints for the file Claude wrote.
