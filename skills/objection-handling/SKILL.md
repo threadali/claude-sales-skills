@@ -105,7 +105,7 @@ By email you cannot wait for the answer, so there are two ways to write it.
 Reply drafts for fourteen objections are in [common-objections.md](references/common-objections.md). The sorting question and the branches for each are in [objection-playbook.md](references/objection-playbook.md).
 
 ## What buyers weigh
-Buyers usually settle the risk of failing first, then the return, then speed and trust, and price last. So lead with what lowers risk. A discount lowers the price and leaves the risk where it was.
+An objection about price can hide a worry about risk, return, speed or trust. Which one weighs most differs by buyer, so ask before you assume. When the worry is risk, answer the risk. A discount lowers the price and leaves the risk where it was.
 
 | The fear behind it | What lowers it | Only offer it when |
 |---|---|---|
