@@ -39,19 +39,10 @@ def count_words(text):
     return len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'\u2019]*", text))
 
 
-def main():
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(errors="replace")
-    parser = argparse.ArgumentParser(description="Talk share, questions and longest stretch per speaker.")
-    parser.add_argument("transcript", help="text file with speaker labels")
-    parser.add_argument("--seller", default="", help="name of the seller, or several separated by commas")
-    parser.add_argument("--max-share", type=int, default=50, help="highest seller talk share in percent (default 50)")
-    parser.add_argument("--max-stretch", type=int, default=150, help="longest seller turn in words (default 150, about a minute)")
-    parser.add_argument("--min-questions", type=int, default=6, help="fewest seller questions (default 6)")
-    args = parser.parse_args()
-
+def read_turns(path):
+    """Return the transcript as a list of [speaker, text]. call_points.py uses this too."""
     try:
-        text = Path(args.transcript).read_text(encoding="utf-8-sig")
+        text = Path(path).read_text(encoding="utf-8-sig")
     except OSError as err:
         stop("The file could not be opened (%s)." % err.strerror)
 
@@ -79,6 +70,21 @@ def main():
             else:
                 merged.append([speaker, said])
         turns = merged
+    return turns
+
+
+def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")
+    parser = argparse.ArgumentParser(description="Talk share, questions and longest stretch per speaker.")
+    parser.add_argument("transcript", help="text file with speaker labels")
+    parser.add_argument("--seller", default="", help="name of the seller, or several separated by commas")
+    parser.add_argument("--max-share", type=int, default=50, help="highest seller talk share in percent (default 50)")
+    parser.add_argument("--max-stretch", type=int, default=150, help="longest seller turn in words (default 150, about a minute)")
+    parser.add_argument("--min-questions", type=int, default=6, help="fewest seller questions (default 6)")
+    args = parser.parse_args()
+
+    turns = read_turns(args.transcript)
 
     stats = {}
     for speaker, said in turns:
