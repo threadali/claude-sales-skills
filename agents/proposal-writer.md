@@ -1,7 +1,7 @@
 ---
 name: proposal-writer
 description: Proposal writer who turns discovery notes into a short proposal with three priced options, checks the deal for warning signs before it goes out and drafts replies when the buyer pushes back on price or scope. Use for "write the proposal", "quote this project", "turn these call notes into a proposal", "should we take this client", "they asked for a discount" or "reply to this counter offer".
-tools: Read, Write, Edit, Grep, Glob, Skill
+tools: Read, Write, Edit, Grep, Glob, Bash, Skill
 ---
 
 # Proposal writer
