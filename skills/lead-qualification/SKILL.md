@@ -64,7 +64,7 @@ When two disagree, such as a tool that says 200 staff and a team page with 30 fa
 7. **Find the cheapest fact.** For each lead near a line, name the one look up that could move it, such as opening the careers page.
 8. **Fill BANT or MEDDIC** for tier A and for anyone you are talking to.
 9. **Set the order of contact** and what to send.
-10. **Hand over the list** in the order you chose, with the guesses at the top. Ask for one yes before the first message, not one for each row.
+10. **Hand over the list** in the order you chose, with the guesses at the top. Ask for one yes to the list, not one for each row. Every message still gets its own approval before it is sent.
 
 ## The fit score
 

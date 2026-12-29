@@ -72,7 +72,7 @@ Fifty one checks. A and B score the lead, C to F test a deal with BANT or MEDDIC
 - [ ] **G9. Scores have an age.** Fault, last quarter's tier decides today's call. Fix, score again when the signal is older than 90 days, when they reply or when the person moves.
 - [ ] **G10. Tier D has an exit.** Fault, it sits in the CRM for ever. Fix, a reason and a date to look again, or delete it.
 - [ ] **G11. Inbound first.** Fault, a stranger with 8 points is written to before a person who asked yesterday. Fix, answer people who came to you the same day, then work the list.
-- [ ] **G12. A person confirmed.** Fault, the script's order went straight into a sequence. Fix, read the rows, put them in your own order and get a yes from the person before the first message.
+- [ ] **G12. A person confirmed.** Fault, the script's order went straight into a sequence. Fix, read the rows, put them in your own order and get a yes to the list. Every message still needs its own.
 
 ## Places a careless pass misses
 
