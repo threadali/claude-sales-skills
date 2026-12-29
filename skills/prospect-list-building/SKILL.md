@@ -67,7 +67,7 @@ When a directory and the site differ, the site wins, unless it is older. When a 
 8. **Run the check script** with the do not contact file, and fix or drop each row it names.
 9. **Open five rows at random** and test every value against its source.
 10. **Go through the checks** in [list-checks.md](references/list-checks.md), forty six lines.
-11. **Hand over** to `buying-signals` for the hook and to `lead-qualification` for the score.
+11. **Hand over** to `buying-signals` for the hook and to `lead-qualification` for the verdict.
 
 Build in batches. Send to 50, learn from the replies, then build the next 50.
 
@@ -237,7 +237,7 @@ It is a place to find names and not a list to load. Copying it with a tool may b
 - [ ] The batch is no larger than what can be written to while it is fresh.
 
 ## Related skills
-`ideal-customer-profile` (who belongs on the list), `account-mapping` (which person in each company), `buying-signals` (why now), `lead-qualification` (the score), `cold-outreach-compliance` (what you may send where).
+`ideal-customer-profile` (who belongs on the list), `account-mapping` (which person in each company), `buying-signals` (why now), `lead-qualification` (the verdict), `cold-outreach-compliance` (what you may send where).
 
 ## Limits
 Say that public listings go out of date, that a role or an address seen today may have changed, and which rows rest on a guess. Say that anything here about privacy rules is general information and that a qualified lawyer in the recipient's country decides.

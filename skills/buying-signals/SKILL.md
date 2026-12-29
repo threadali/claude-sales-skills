@@ -26,7 +26,7 @@ A good first message is about one true thing that is happening at the company. T
 2. The account or the list to check.
 3. The triggers named in the customer profile, if there is one.
 4. The sources you can use. The open web, or a data tool the person already has.
-5. What the signal is for. A hook for outreach, a score, or call preparation.
+5. What the signal is for. A hook for outreach, a lead verdict, or call preparation.
 
 Ask only when the answer changes the search.
 
@@ -208,7 +208,7 @@ Suppose you sell chairs and hear that Bramblecup, a made up coffee chain with hu
 - [ ] Accounts with nothing are listed as nothing.
 
 ## Related skills
-`ideal-customer-profile` (which triggers matter for you), `prospect-research` (the full account brief), `lead-qualification` (signals feed the score), `cold-email`, `linkedin-outreach` and `cold-call-script` (where the hook is used).
+`ideal-customer-profile` (which triggers matter for you), `prospect-research` (the full account brief), `lead-qualification` (signals feed the verdict), `cold-email`, `linkedin-outreach` and `cold-call-script` (where the hook is used).
 
 ## Limits
 Say when each signal was seen and that it can change. Say which signals are inferred. With no web access, list what to look for and where, and mark every signal as not checked.

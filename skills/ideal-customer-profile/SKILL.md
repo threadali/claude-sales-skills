@@ -236,7 +236,7 @@ A profile should do the same. "For dental groups with two to ten clinics" lets a
 - [ ] There is a date to look at it again.
 
 ## Related skills
-`prospect-list-building` (find the companies that fit), `buying-signals` (spot the triggers), `lead-qualification` (score each lead against the card), `account-mapping` (the buying group inside one account).
+`prospect-list-building` (find the companies that fit), `buying-signals` (spot the triggers), `lead-qualification` (judge each lead against the card), `account-mapping` (the buying group inside one account).
 
 ## Limits
 Say how many customers the profile rests on. Under ten is a hypothesis, not a finding. Say which traits came from data and which from memory, and that the market size is an estimate.

@@ -15,7 +15,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 - A prospect list where every row has a source and a reason to make contact
 - A short first cold email, usually under 60 words, built on one true observation and checked by a script before you see it
 - LinkedIn notes and cold call scripts that sound like a person and stay inside cautious limits
-- A discovery call plan with ten questions in order, then a review of the call with talk share and a scorecard
+- A discovery call plan with ten questions in order, then a review of the call with talk share and a verdict in words
 - Calm replies to "too expensive", "not now" and "send me some information"
 - A proposal with three priced options, and a negotiation reply that trades and does not discount
 - A pipeline report with coverage, stale deals and one action for each deal
@@ -78,7 +78,7 @@ flowchart LR
 | `prospect-list-building` | Build a lead list from public sources with one row per company and a source for every value |
 | `buying-signals` | Find the trigger events that mean now and pick the one hook to open with |
 | `prospect-research` | Write a one page account brief before a call or a pitch, with every fact sourced |
-| `lead-qualification` | Score leads out of 10, run BANT or MEDDIC and say who to contact first |
+| `lead-qualification` | Rank leads with a reason for each, run BANT or MEDDIC and say who to contact first |
 | `account-mapping` | Work out who decides inside a company and where to start |
 
 ### Cold email, LinkedIn and cold call outreach skills
@@ -117,7 +117,7 @@ Each script uses only the Python standard library and comes with a sample file o
 |---|---|---|
 | `test_profile.py` | `ideal-customer-profile` | Shows which traits your good customers share and your bad ones lack |
 | `check_list.py` | `prospect-list-building` | Finds doubles, missing sources, failed must haves and people who must not be contacted |
-| `score_leads.py` | `lead-qualification` | Scores a CSV of leads out of 10, sorts them into tiers and removes opt outs |
+| `score_leads.py` | `lead-qualification` | Gives a CSV of leads a rough first order and removes opt outs |
 | `check_email.py` | `cold-email` | Checks a draft for length, subject rules, banned phrases, placeholders, links and the ask |
 | `compare_drafts.py` | `cold-email` | Finds sentences and subjects repeated across a batch or a sequence |
 | `check_note.py` | `linkedin-outreach` | Counts characters and words and spots links, pitches and stock phrases |
@@ -179,7 +179,7 @@ Six Claude Code subagents that work like a small sales team. Talk to the lead. I
 | Agent | Talk to it when |
 |---|---|
 | `sales-lead` | A request covers more than one stage and you want one plan and one answer |
-| `prospect-researcher` | You need to know who to target, a lead list, an account brief or a lead score |
+| `prospect-researcher` | You need to know who to target, a lead list, an account brief or your leads ranked |
 | `outreach-writer` | You need cold emails, LinkedIn notes, a call script, a cadence or a follow up |
 | `discovery-call-coach` | You have a call to prepare, a transcript to review or an objection to answer |
 | `proposal-writer` | You need a proposal, a risk check on a deal or a reply to a discount request |

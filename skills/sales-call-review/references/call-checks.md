@@ -109,4 +109,4 @@ The type tags say where a check applies. **All** is every call. **D** is discove
 - **Speaker names with symbols.** The scripts read letters, digits, spaces, dots, apostrophes, underscores and hyphens. Rename "Sara (Acme)" to "Sara".
 - **No question marks.** Some tools leave them out and the count drops to zero. If the script shows no questions on a call that clearly has them, count by hand and say so.
 - **Several sellers.** Pass every name, separated by commas, so an engineer's demo is not counted as the buyer.
-- **Notes in place of a transcript.** Notes hold what the seller thought mattered. Score only what they show, mark the rest "not in the notes" and ask the seller three questions, starting with what the buyer said about cost, people and timing.
+- **Notes in place of a transcript.** Notes hold what the seller thought mattered. Judge only what they show, mark the rest "not in the notes" and ask the seller three questions, starting with what the buyer said about cost, people and timing.

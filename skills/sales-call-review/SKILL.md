@@ -1,6 +1,6 @@
 ---
 name: sales-call-review
-description: Review a sales call from a transcript or notes and get a scorecard with what to do next. Measures talk share, questions asked and the longest stretch of talking, checks whether the problem, its cost, the decision process and a dated next step were covered, pulls out what the buyer said that matters and drafts the recap and the CRM note. Use when asked to review, score or analyse a sales call, a discovery call recording or a demo transcript, to coach a rep on a call, to find why calls do not convert, or to pull next steps from a call. Use it whenever a transcript is supplied, because it runs the talk ratio script.
+description: Review a sales call from a transcript or notes and get a verdict in words with what to do next. Measures talk share, questions asked and the longest stretch of talking, checks whether the problem, its cost, the decision process and a dated next step were covered, pulls out what the buyer said that matters and drafts the recap and the CRM note. Use when asked to review, score or analyse a sales call, a discovery call recording or a demo transcript, to coach a rep on a call, to find why calls do not convert, or to pull next steps from a call. Use it whenever a transcript is supplied, because it runs the talk ratio script.
 metadata:
   version: 1.0.0
 ---
@@ -17,7 +17,7 @@ The call is where deals are won and lost, and it is easy never to look back at o
 - Review the call, not the person. Say what to do next time.
 - The scripts point and count. The judgement comes from reading the turns.
 - A transcript holds personal data. Keep it where the buyer was told it would be kept, and do not paste it into tools they did not agree to.
-- Nothing is sent and no CRM record is changed. The recap and the note are drafts, and the scores are a suggestion for a person to confirm.
+- Nothing is sent and no CRM record is changed. The recap and the note are drafts, and the verdict is a suggestion for a person to confirm.
 - Ask first before a review is shared beyond the seller, or before one call is used to judge someone's job. One call is not a pattern.
 
 ## Before you start (restate in five lines)
@@ -60,11 +60,11 @@ The shares are starting points, not rules. A buyer who asks for an explanation w
 1. **Prepare the text.** One turn per line, speaker name, colon, words. Fix merged speakers first. The list of transcript problems is at the end of [call-checks.md](references/call-checks.md).
 2. **Count the talking** with the first script.
 3. **Get the pointers** with the second script.
-4. **Read the whole call once, start to end,** without scoring. Write one sentence on what the buyer wanted. If you cannot, that is the main finding.
+4. **Read the whole call once, start to end,** without judging. Write one sentence on what the buyer wanted. If you cannot, that is the main finding.
 5. **Read it again with the checks.** Go through [call-checks.md](references/call-checks.md) from A to H, sixty lines, and leave out what the call type rules out.
 6. **Fill the coverage table** with covered, partly or missing, and the line that proves each.
 7. **Find the turning points.** The best question, the answer that was not followed up, the point where the pitch started, the turn where the buyer's answers got shorter.
-8. **Score the call** on the scorecard, evidence first and number second.
+8. **Judge the five areas,** evidence first and verdict second.
 9. **Decide what happens to the deal** with the decision table.
 10. **Write what to keep and what to change**, up to three of each, the ones that matter most. Then draft the recap and the CRM note, and run the pass criteria.
 
@@ -146,9 +146,9 @@ The pointers match words. They flag harmless lines and miss anything said withou
 
 Mark each as covered, partly or missing.
 
-## Scorecard
+## The five areas
 
-| Area | 0 | 1 | 2 |
+| Area | Missing | Partly | Strong |
 |---|---|---|---|
 | Preparation | No sign of research | General knowledge of the company | A specific fact about them used early |
 | Questions and listening | Mostly telling | Questions asked, answers not followed | Open questions, follow ups, buyer talks more |
@@ -156,13 +156,13 @@ Mark each as covered, partly or missing.
 | Decision | Not asked | People or process, not both | Signer, process and timing known |
 | Next step | None | Vague | Dated, with an owner on each side |
 
-The total is a hint for comparing calls. Say in words how strong the call was and which gap matters most. An 8 with no signer named can still need a second call, and a 5 with a dated step may only need a good recap.
+Say in words how strong the call was and which gap matters most. A strong call with no signer named can still need a second call, and a patchy one with a dated step may only need a good recap.
 
-- Write the quote first and the number after it. No quote, no 2.
-- Between two scores, give the lower one and say what would have earned the higher.
-- Talk share on its own never earns or loses the listening score. Followed answers do.
-- For a demo, a walk through or a negotiation, score the same five areas on what that call needed, and say so. "Problem and cost" then means the seller tied the talk back to them.
-- An untrue claim or a promised outcome is reported above the score, whatever the total is.
+- Write the quote first and the verdict after it. No quote, not strong.
+- Between two verdicts, give the lower one and say what would have earned the higher.
+- Talk share on its own never decides the listening verdict. Followed answers do.
+- For a demo, a walk through or a negotiation, judge the same five areas on what that call needed, and say so. "Problem and cost" then means the seller tied the talk back to them.
+- An untrue claim or a promised outcome is reported first, however strong the rest is.
 
 ## What happens to the deal
 
@@ -205,15 +205,15 @@ Next time. "What makes you say a quarter? Is there a week we could check?"
 ```
 
 ## Worked example
-The review of the sample call. Score 8 of 10.
+The review of the sample call. A strong call with one gap, the decision, because budget and date were never asked.
 
-| Area | Score | Evidence from the call |
+| Area | Verdict | Evidence from the call |
 |---|---|---|
-| Preparation | 1 | Opened with a general aim. The booking form was not mentioned until the buyer raised it in turn 6 |
-| Questions and listening | 2 | 12 questions, most built on the last answer. Turn 7, "When they do not call at all, how do you find out?" |
-| Problem and cost | 2 | 40 start the form, 6 finish, a patient is worth about 900 dollars, ads cost 2,500 a month |
-| Decision | 1 | Jon named as the second decision maker in turn 16. Budget and the date were not asked |
-| Next step | 2 | Thursday at one with Jon, invite and recap promised the same day |
+| Preparation | Partly | Opened with a general aim. The booking form was not mentioned until the buyer raised it in turn 6 |
+| Questions and listening | Strong | 12 questions, most built on the last answer. Turn 7, "When they do not call at all, how do you find out?" |
+| Problem and cost | Strong | 40 start the form, 6 finish, a patient is worth about 900 dollars, ads cost 2,500 a month |
+| Decision | Partly | Jon named as the second decision maker in turn 16. Budget and the date were not asked |
+| Next step | Strong | Thursday at one with Jon, invite and recap promised the same day |
 
 **Keep.** The cost questions in turns 9 and 11, the say back in turn 21 and the small next step in turn 23.
 
@@ -234,7 +234,7 @@ The review is done when all of these are true.
 - [ ] Every finding has a turn number and exact words, and each quote was checked against the text.
 - [ ] Every line the script pointed at was read, and harmless ones were dropped.
 - [ ] The coverage table has ten rows and no blanks. Missing is an answer.
-- [ ] The scorecard adds up, and each 2 has a quote.
+- [ ] All five areas have a verdict, and each strong one has a quote.
 - [ ] What to keep and what to change are named, and each change has a replacement line.
 - [ ] Every figure in the recap was said on the call, and sums were redone.
 - [ ] Promises made by either side are on the action list with an owner and a date.
@@ -243,13 +243,13 @@ The review is done when all of these are true.
 Then read the recap once as the buyer. If a line surprises you, fix it.
 
 ## Output format
-The written review uses short bullets. The counts, the coverage and the scores stay as tables.
+The written review uses short bullets. The counts, the coverage and the five areas stay as tables.
 
-1. **Verdict.** Two lines. What the buyer wanted, how strong the call was and the one thing that matters most, with the score beside it.
+1. **Verdict.** Two lines. What the buyer wanted, how strong the call was and the one thing that matters most.
 2. **Must correct.** Anything untrue or promised, with the turn. Leave it out when there is none.
 3. The talk table and the four checks from the script.
 4. The coverage table with covered, partly or missing and a quote for each.
-5. The scorecard with a total.
+5. The five areas, each with its verdict and the quote behind it.
 6. What to keep and what to change, each with its turn and the line to use.
 7. The buyer's key lines, word for word, with turns.
 8. The recap email and a five line CRM note with the next step and its date.
