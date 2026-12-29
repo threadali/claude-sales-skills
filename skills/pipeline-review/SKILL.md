@@ -68,7 +68,7 @@ A stage is set by what the buyer has done, not by how the last call felt.
 | Won | Signed | |
 | Lost | A clear no, or no reply for 60 days after the last follow up | |
 
-The chances are defaults. Replace them with your own once you have 20 closed deals.
+The chances are defaults. Replace them with your own once you have 20 closed deals. Until then the weighted number is a hint, and the forecast rests on the three groups further down.
 
 ## The method
 1. **Clean the list.** Every open deal needs an amount, a stage, the date of last contact, a close date and a next step. Go through section A of [deal-checks.md](references/deal-checks.md).
@@ -243,7 +243,7 @@ State the forecast as a range. The low end is won plus "will close". The high en
 | No need | A targeting problem. Fix the profile |
 | Lost contact | Single threaded. Map the buying group earlier |
 
-Three losses with the same reason are worth a change. One is an event.
+One loss is an event. A reason that keeps coming back, in the buyers' own words, is worth a change.
 
 ## How to fix, smallest first
 **In the meeting**

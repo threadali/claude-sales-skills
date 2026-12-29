@@ -90,7 +90,7 @@ One area can hold several flags. Count the area once, at its worst level. Two ar
 | Caution | One serious flag that a condition can fix, or three or more minor ones | Proceed only with the protections below, in writing |
 | Stop | Two or more serious flags, or one that cannot be fixed | Decline politely |
 
-Before you settle on a verdict, look at the edge cases.
+The counts are a hint. The verdict rests on what each flag could cost and whether a condition can fix it, so leave the table when the evidence says so, and give the reason. Then look at the edge cases.
 
 | What you see | Verdict | Why |
 |---|---|---|
