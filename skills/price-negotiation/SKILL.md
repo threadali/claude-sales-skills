@@ -239,7 +239,7 @@ Read the draft as the buyer's boss. It should look fair and firm, never annoyed.
 2. The question to ask first.
 3. Your walk away point, as given by the person. Mark this block private.
 4. Two trade options with what each costs you, from the script table.
-5. The reply draft, under 120 words.
+5. The reply draft, usually under 120 words.
 6. What to do if they say no, and the three most likely answers with a next line for each.
 7. **Still open.** Costs that were assumed, the rival quote if you have not seen it, and anything a lawyer should read.
 

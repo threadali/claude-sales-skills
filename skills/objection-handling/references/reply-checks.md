@@ -70,7 +70,7 @@ Fifty two checks for a reply to an objection, spoken or written, and for a team'
 - [ ] **G5. It says when to stop.** Fault, a sheet that teaches how to keep pushing. Fix, add the two tries rule and the opt out rule.
 - [ ] **G6. Repeated objections go back upstream.** Fault, the same one every week, answered better each time. Fix, change the message, the list or the proposal that causes it.
 - [ ] **G7. The words are the seller's own.** Fault, everyone reads the same line. Fix, practise the question and let people phrase the rest.
-- [ ] **G8. It is one or two pages.** Fault, nobody opens it. Fix, keep the ten most common.
+- [ ] **G8. It is one or two pages.** Fault, nobody opens it. Fix, keep the ones that come back.
 
 ## H. Opt outs
 

@@ -61,8 +61,8 @@ When two disagree, such as a team page with 40 people and a profile that says 20
 
 | Email | Job | Length | When |
 |---|---|---|---|
-| 1. Observation | One true thing you noticed and one easy question. No offer | 25 to 45 words, 60 at most | Day 1 |
-| 2. Angle | Why it matters to them, with one fact or a small proof. One small ask | About 50 words, 75 at most | Five working days later, same thread |
+| 1. Observation | One true thing you noticed and one easy question. No offer | Usually 25 to 45 words, rarely over 60 | Day 1 |
+| 2. Angle | Why it matters to them, with one fact or a small proof. One small ask | About 50 words, rarely over 75 | Five working days later, same thread |
 | 3. Close the loop | A last short note. Say you will stop and leave the door open | About 30 words | Five more working days, same thread |
 
 Three unanswered emails is the limit. After that the lead moves to nurture.
@@ -76,7 +76,7 @@ Three unanswered emails is the limit. After that the lead moves to nurture.
 6. **Cut.** Remove every sentence the email survives without. Then read it aloud.
 7. **Write the subject.** Two to five words, lowercase, no punctuation, true to the content.
 8. **Sign with a real name and role.** Add what the reader's country requires, such as the address, the opt out line and, in the United States, a clear sign that this is a sales message.
-9. **Run the checker** and fix every line marked FIX. Read each NOTE and decide. Email 3 closes the loop and asks nothing, so its FIX on the ask can stand.
+9. **Run the checker** and fix every line marked FIX. Read each NOTE and decide. Email 3 closes the loop and asks nothing, so its FIX on the ask can stand. So can a FIX on length when every sentence earns its place.
 10. **Go through the checks** in [email-checks.md](references/email-checks.md). Sections A to F for one email, G for a sequence, H for a list.
 11. **Apply the paste test.** Any sentence that could go to another company unchanged gets cut.
 12. **Show the draft** with the signal, its source and the status "needs approval". Nothing is sent by this skill.
@@ -293,7 +293,7 @@ Suppose you offer translated support pages and want to write to someone at Lingu
 
 ## Pass criteria
 - [ ] The signal has a link, a date and someone who saw it.
-- [ ] The checker prints PASS for each draft, apart from the ask in email 3, and each NOTE was read and decided.
+- [ ] The checker prints PASS for each draft, apart from the ask in email 3 or a length you can defend, and each NOTE was read and decided.
 - [ ] The first line fits only this company.
 - [ ] There is one question, and "no" is an easy answer.
 - [ ] Every claim has a source, and nothing about their business is guessed.

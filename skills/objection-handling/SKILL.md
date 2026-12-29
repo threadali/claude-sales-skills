@@ -83,7 +83,7 @@ By email you cannot wait for the answer, so there are two ways to write it.
 4. **Choose the sorting question** for it from [objection-playbook.md](references/objection-playbook.md).
 5. **Pick the one that blocks the deal** when there are several.
 6. **Choose what lowers the risk** with the table below.
-7. **Draft the reply** with the five steps, under 90 words for email.
+7. **Draft the reply** with the five steps, usually under 90 words for email.
 8. **Write a second option** with a smaller step, or with only the question.
 9. **Run the checker**, then go through [reply-checks.md](references/reply-checks.md), sections A to F.
 10. **Say what comes next** for each likely answer, and note the objection in the deal.
@@ -182,7 +182,7 @@ Maya
 
 ## Build a sheet for a team
 1. Collect the last 20 or more replies and call notes, with the exact words. Remove names.
-2. Group them by meaning and count them. Keep the ten most common.
+2. Group them by meaning and count them. Keep the ones that come back.
 3. For each, write the sorting question, two branches, one true fact with its source and what never to say.
 4. Write the limits. What nobody offers without asking.
 5. Look upstream. An objection that turns up every week usually starts in the message, the list or the proposal. Fix it there.
@@ -227,7 +227,7 @@ A buyer compares your small firm with the best known name in the market. The wor
 ## Pass criteria
 - [ ] Their exact words are quoted, and the meaning is marked as a guess.
 - [ ] The reply names their point, asks one sorting question and answers one concern.
-- [ ] The script prints PASS, and each NOTE was read and decided.
+- [ ] The script prints PASS, apart from a length you can defend, and each NOTE was read and decided.
 - [ ] Every fact, term and step in it was supplied or approved by the user.
 - [ ] No discount, promise, false date or remark about a rival.
 - [ ] The next move is ready for each likely answer.
@@ -241,7 +241,7 @@ Short bullets, with the drafts in code blocks.
 
 1. The objection, and what it most likely means, marked as a guess.
 2. The one question to ask first.
-3. A reply draft that follows the five steps, under 90 words for email.
+3. A reply draft that follows the five steps.
 4. A second option that offers a smaller step.
 5. What not to say, in one line.
 6. What to do for each likely answer, one line each.

@@ -61,11 +61,11 @@ When the profile and the company page differ on the role, use the newer one, or 
 
 ## Message shapes
 
-| Message | Limit | What goes in | What stays out |
+| Message | Length | What goes in | What stays out |
 |---|---|---|---|
 | Connection note | 200 characters. A Premium account may allow 300 | One specific observation about them and why you want to connect | A pitch, a link, a meeting request |
-| First message after they accept | Under 80 words | Thanks in three words, the observation again in one line, one easy question | A deck, a calendar link |
-| Follow up, once | Under 50 words, a week later | One new fact or a useful resource | "Just checking in" |
+| First message after they accept | Usually under 80 words | Thanks in three words, the observation again in one line, one easy question | A deck, a calendar link |
+| Follow up, once | Usually under 50 words, a week later | One new fact or a useful resource | "Just checking in" |
 | InMail, when you cannot connect | A subject of 2 to 5 words and under 100 words | The same shape as a first cold email | Long company introductions |
 
 Free accounts can add a personal note to only a few requests a month. LinkedIn's own help pages did not agree with each other on the number, or on the length for Premium, when they were read on 2026-12-26. So go by what your account shows, and look at the current page for [notes](https://www.linkedin.com/help/linkedin/answer/a563153), for [notes and InMail side by side](https://www.linkedin.com/help/linkedin/answer/a6239760) and for [InMail](https://www.linkedin.com/help/linkedin/answer/a546814). InMail needs a paid plan and the platform allows far more text than the table does. The shorter length is a choice.
@@ -193,7 +193,7 @@ Suppose you want to write to someone who runs a local shop of Bramblecup, a made
 
 ## Pass criteria
 - [ ] The signal is theirs, was seen today and has a link.
-- [ ] The script shows no FIX, and each READ was read.
+- [ ] The script shows no FIX, apart from a word count you can defend, and each READ was read.
 - [ ] The note has no pitch, no link and no request for a meeting.
 - [ ] The first message has one question that takes a line to answer.
 - [ ] No message went to this person on another channel on the same day.

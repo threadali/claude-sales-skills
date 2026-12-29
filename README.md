@@ -13,7 +13,7 @@ Claude Code skills for sales that take you from an empty pipeline to a signed pr
 
 - A customer profile built from your best and worst customers, with who to leave out
 - A prospect list where every row has a source and a reason to make contact
-- A first cold email under 60 words, built on one true observation and checked by a script before you see it
+- A short first cold email, usually under 60 words, built on one true observation and checked by a script before you see it
 - LinkedIn notes and cold call scripts that sound like a person and stay inside cautious limits
 - A discovery call plan with ten questions in order, then a review of the call with talk share and a scorecard
 - Calm replies to "too expensive", "not now" and "send me some information"
@@ -231,7 +231,7 @@ A skill is a folder with a `SKILL.md` file that teaches Claude one job, such as 
 
 ### Can Claude write cold emails that do not sound like AI?
 
-Yes, when it has a method. The `cold-email` skill opens with one thing it can point to about the company, keeps the first email under 60 words, asks one question and then runs a checker that rejects stock phrases, unfilled placeholders, hype words and fake reply threads. A person still reads and sends every email.
+Yes, when it has a method. The `cold-email` skill opens with one thing it can point to about the company, keeps the first email short, asks one question and then runs a checker that rejects stock phrases, unfilled placeholders, hype words and fake reply threads. A person still reads and sends every email.
 
 ### Can Claude find leads for me?
 
