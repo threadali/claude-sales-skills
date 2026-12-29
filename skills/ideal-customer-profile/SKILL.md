@@ -27,7 +27,7 @@ Good outreach to the wrong list still fails. An ideal customer profile is a shor
 4. How many new customers a month you can take on.
 5. What data is on hand. A CRM export, invoices, a spreadsheet or memory.
 
-Ask only when the answer changes the profile.
+Ask only when the answer changes the profile, in one message, after a first card is drafted with the answers in the last column. The other skills read the card and do not ask again.
 
 | Question | Why it matters | If nobody answers |
 |---|---|---|
@@ -62,7 +62,7 @@ When the invoices and the memory disagree about who was good, show both. The fav
    - Company traits. Sector, size, location, business model and tools in use.
    - Situation traits. What had just happened when they bought.
    - People traits. Who signed, who pushed for it and who slowed it down.
-4. **Sort the traits** into must haves, nice to haves and hard exclusions. Keep three to five must haves, and make sure each one can be checked from public information in under five minutes.
+4. **Sort the traits** into must haves, nice to haves and hard exclusions. Keep as many must haves as the evidence supports, usually three to five, and make sure each one can be checked from public information in under five minutes.
 5. **Name the buying group.** The person who signs, the person who feels the problem, the people who use the result and the person who can block it.
 6. **Name the triggers.** The events that make this kind of company buy now. Hand them to `buying-signals`.
 7. **Check the size.** Estimate how many companies fit. The table below says what the count means.
@@ -156,7 +156,7 @@ A quick way to count. Take one place you know, such as one city. Count the compa
 | Company type | Sector and business model in plain words |
 | Size | Staff, locations or revenue band, whichever you can check |
 | Place | Countries, regions or cities you serve |
-| Must haves | Three to five traits, each with where to check it |
+| Must haves | The traits that decide, each with where to check it |
 | Nice to haves | Traits that raise priority but are not required |
 | Hard exclusions | Who you do not take, and why |
 | Buying group | Signer, champion, users, likely blocker |
@@ -226,8 +226,8 @@ A profile should do the same. "For dental groups with two to ten clinics" lets a
 
 ## Pass criteria
 - [ ] The evidence lists all customers for this offer, with the best and the worst third marked.
-- [ ] There are three to five must haves, each a fact with a place to check it in under five minutes.
-- [ ] There are at least two exclusions, each with the case that taught it.
+- [ ] Each must have is a fact with a place to check it in under five minutes.
+- [ ] Somebody is excluded, and each exclusion names the case that taught it.
 - [ ] Every trait has a source or "from memory".
 - [ ] The backward test was run, and the wins score clearly higher.
 - [ ] Twenty companies nobody chose were tried, and the time was noted.

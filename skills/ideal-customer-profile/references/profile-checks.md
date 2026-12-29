@@ -23,13 +23,13 @@ Forty six checks. A on the evidence, B on each trait, C on the exclusions, D on 
 - [ ] **B5. Two people agree.** Give five companies to a colleague. Fault, you differ on two. Fix, write the rule more sharply.
 - [ ] **B6. It separates.** Fault, the worst customers have it too. Fix, drop it or make it a nice to have. The script shows this.
 - [ ] **B7. There is a reason.** Fault, "they are all in the north", because you live there. Fix, say why the trait makes them buy or stay. No reason means coincidence.
-- [ ] **B8. Three to five.** Fault, nine must haves and eleven companies. Fix, keep the ones that would make you refuse a lead.
+- [ ] **B8. Few enough to use.** Usually three to five. Fault, nine must haves and eleven companies. Fix, keep the ones that would make you refuse a lead.
 - [ ] **B9. No double.** Fault, "more than one location" and "over 20 staff" pick the same companies. Fix, keep the one that is easier to check.
 - [ ] **B10. Nothing personal.** Fault, the age, sex, belief or origin of the owner. Fix, delete it.
 
 ## C. Exclusions
 
-- [ ] **C1. At least two.** Fault, "anyone who can pay". Fix, look at the worst third.
+- [ ] **C1. Somebody is left out.** Fault, "anyone who can pay". Fix, look at the worst third.
 - [ ] **C2. Each came from a case.** Fault, a prejudice about a trade. Fix, name the customer or the deal that taught it, or remove it.
 - [ ] **C3. Checkable before contact.** Fault, "slow payers", which you learn too late. Fix, a sign that goes with it, or a deposit for everyone.
 - [ ] **C4. Reason beside it.** Fault, nobody knows in a year why it is there. Fix, one line.
