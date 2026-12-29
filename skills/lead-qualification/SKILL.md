@@ -12,7 +12,7 @@ Selling time is the scarce thing. This skill scores each lead on five checkable 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
 ## Ground rules, never broken
-- A score is a suggestion. Show the rows, mark guesses as guesses and wait for the person to confirm before anything is sent or moved.
+- The score is a hint. Set the order by your own reading of each lead, say why where it differs from the tier, and mark guesses as guesses. Nothing is sent or moved without a yes.
 - Leave a cell empty before you invent a value. Say what would fill it.
 - Score the company and the role, never personal traits.
 - An opt out is final and applies on every channel.
@@ -57,14 +57,14 @@ When two disagree, such as a tool that says 200 staff and a team page with 30 fa
 ## The method
 1. **Remove first.** Opt outs, exclusions, stop verdicts, customers and rivals. Do not score what you will not contact.
 2. **Merge doubles** by company domain.
-3. **Fill the five points** for each lead, and write the source beside each value.
+3. **Fill the five points** for each lead. Note the source where a value decides the tier, and mark the guesses.
 4. **Run the script** or add up by hand.
 5. **Read the top and the edge.** Every tier A row, and every row one point under a tier line. Those are the ones a single wrong cell moves.
 6. **Go through the checks** in [qualification-checks.md](references/qualification-checks.md). Sections A, B and G for a list, C to F for a deal.
 7. **Find the cheapest fact.** For each lead near a line, name the one look up that could move it, such as opening the careers page.
 8. **Fill BANT or MEDDIC** for tier A and for anyone you are talking to.
 9. **Set the order of contact** and what to send.
-10. **Show it for confirmation** with the guesses at the top.
+10. **Hand over the list** in the order you chose, with the guesses at the top. Ask for one yes before the first message, not one for each row.
 
 ## The fit score
 
@@ -250,8 +250,8 @@ Imagine scoring Brightreel, a made up streaming company with thousands of staff 
 
 ## Pass criteria
 - [ ] Removals were made first and each has a reason.
-- [ ] Every value has a source, and guesses are marked.
-- [ ] Every tier A row and every row one point from a line was read by a person.
+- [ ] Every value that decides a tier has a source, and guesses are marked.
+- [ ] Every tier A row and every row one point from a line was read, not only added up.
 - [ ] No score uses a personal trait, an open or a famous name.
 - [ ] BANT or MEDDIC lines say known, guessed or unknown, and each known has a quote or a link.
 - [ ] Each lead in tier A has a next step and an owner.
@@ -262,7 +262,7 @@ Then pick two rows at random and check them against their links. If one is wrong
 
 ## Output format
 1. **The short version.** How many leads, how many worth writing to and the first three names with the reason for each.
-2. The scored table, best first, with the source of each value.
+2. The scored table in the order you would contact them, with a reason wherever that differs from the score.
 3. The removed leads with the reason.
 4. For the top tier, the BANT or MEDDIC lines with known, guessed or unknown.
 5. The suggested order of contact and what to send to each.
