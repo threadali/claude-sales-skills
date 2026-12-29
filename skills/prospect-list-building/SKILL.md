@@ -24,7 +24,7 @@ A small list of the right companies beats a large list of everyone. This skill t
 ## Before you start (restate in five lines)
 1. The customer profile. Must haves, exclusions and triggers. With none, run `ideal-customer-profile` first.
 2. The segment and the place for this batch.
-3. How many accounts are wanted. Default to 50.
+3. How many accounts are wanted. Default to 50, and stop short when fewer fit. Never loosen a must have to reach the number.
 4. What already exists. Current customers, open deals, past leads and the list of people who opted out.
 5. The tools on hand. Web search only, or a paid data source the person already has.
 

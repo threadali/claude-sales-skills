@@ -12,7 +12,7 @@ A call goes better when you already know what the website could have told you. T
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
 ## Ground rules, never broken
-- Every fact carries a link and the date you saw it.
+- Every fact carries a link. Put the day of the research at the top, and a date beside events and anything seen on another day.
 - Mark each line verified, inferred or unknown. Never present an inference as a fact, in the brief or in outreach.
 - Never invent a number, a name or a quote. A missing figure is written as unknown.
 - Public sources only. No logins, no closed platforms, no private data and no false identity to get an answer.
@@ -64,7 +64,7 @@ When two disagree, show both with their links and turn it into a question. "Your
 4. **Check the footprint** that matters for what you sell, using the table below.
 5. **Find the people.** Who owns the area you serve, who signs and who else has a say. Role and source for each.
 6. **Look for change.** New hires, open roles, funding, launches, new locations, leadership moves. Date each one.
-7. **Name three competitors** and one way the prospect differs from each.
+7. **Name the competitors a buyer would compare**, up to three, and one difference for each, read on the competitor's own page.
 8. **Form one hypothesis.** The single gap you would fix first, with the evidence and what would prove you wrong.
 9. **Choose the hook and the next step** with `buying-signals`.
 10. **List what you do not know.** These become the questions for the call.
@@ -115,7 +115,7 @@ What to sort a finding into.
 | Online footprint | What works, what does not, with links |
 | People | Names, roles and sources. Who probably owns the decision |
 | Recent changes | Dated events from the last six months |
-| Competitors | Three, with one difference each |
+| Competitors | Up to three, with one difference each and the link |
 | Hypothesis | The gap to fix first, the evidence, what would disprove it |
 | Hook and next step | One of each |
 | Risks | Anything from `red-flag-check` |
@@ -166,7 +166,7 @@ Say what you saw, not that you did research. "I have been studying your company"
 3. The three best questions to ask.
 4. **Still open.** What was not checked, with the reason, and facts that disagreed.
 
-Keep it under 400 words so it is read before the call. Links go in the cell they belong to.
+Keep it to one page, usually under 400 words, so it is read before the call. Links go in the cell they belong to.
 
 ## Worked example
 A brief for a made up company, shortened.
@@ -194,13 +194,13 @@ Suppose you sell repair services and prepare for a talk with someone at Whirlwic
 
 ## Pass criteria
 - [ ] The legal name, the domain and the place match one company.
-- [ ] Every line is verified, inferred or unknown, and the verified ones have a link and a day.
+- [ ] Every line is verified, inferred or unknown, and the verified ones have a link.
 - [ ] The main action was tried on a phone, or the brief says that it was not.
 - [ ] Each event has a date.
 - [ ] There is one hypothesis, with what would prove it wrong.
 - [ ] Nothing private about a person is in the brief or the notes.
 - [ ] The three questions cannot be answered from the website.
-- [ ] It is under 400 words, and it was finished inside the time box.
+- [ ] It fits on one page, and it was finished inside the time box.
 
 Open three links at random before you hand it over. If one does not show what the brief says, check them all.
 

@@ -57,7 +57,7 @@ Do it on a phone, in a private window, as someone who wants to buy.
 - [ ] **F2. Inside six months.** Fault, a two year old launch. Fix, keep it only if it explains something today.
 - [ ] **F3. Job ads read in full.** Tools named, problems named, who it reports to. Fault, only the title. Fix, copy the one sentence that touches your service.
 - [ ] **F4. What the change means.** Fault, a list of news. Fix, one line each, "so they will need".
-- [ ] **F5. Three rivals a customer would compare.** Fault, the three largest in the sector. Fix, search as a buyer, and note who appears beside them.
+- [ ] **F5. The rivals a customer would compare.** Fault, the three largest in the sector. Fix, search as a buyer, and note who appears beside them.
 - [ ] **F6. One real difference each.** Fault, "better service". Fix, something you can see, such as prices on the page or open on Sunday.
 - [ ] **F7. What a rival does that they do not.** Only one, and only if you saw it. Fault, a claim about results.
 - [ ] **F8. Their current supplier.** Look for a credit in the footer, a tool named in a job ad, a case study by the supplier. Fault, not looked for. Fix, note it, and do not attack it.
@@ -73,7 +73,7 @@ Do it on a phone, in a private window, as someone who wants to buy.
 
 ## H. The brief
 
-- [ ] **H1. Under 400 words.** Fault, four pages. Fix, the rest goes into a notes file.
+- [ ] **H1. One page, usually under 400 words.** Fault, four pages. Fix, the rest goes into a notes file.
 - [ ] **H2. Each line has its word.** Verified, inferred or unknown. Fault, a line with none. Fix, look again or write unknown.
 - [ ] **H3. Links open.** Fault, a link behind a login. Fix, use the public page.
 - [ ] **H4. No copied prose.** Fault, their "about" text pasted in. Fix, your own two lines.
