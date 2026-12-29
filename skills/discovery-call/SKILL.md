@@ -85,7 +85,7 @@ What would make this half hour useful for you?
 2. **Write the goal** as one sentence with a decision in it.
 3. **Pick the three unknowns** that decide whether there is a deal. For most calls they are the cost, the signer and the date.
 4. **Choose the case** and change the plan to suit.
-5. **Adapt the ten questions** to this buyer. Use a detail from their world in at least three.
+5. **Adapt the ten questions** to this buyer. Drop the ones they have already answered, and use a detail from their world wherever you have a true one.
 6. **Check the list** with the script and with sections A and B of [discovery-checks.md](references/discovery-checks.md).
 7. **Prepare the hard moments.** Your price range, your honest limit and what you will say if it is not a fit.
 8. **Choose three next steps**, for yes, for not sure and for no.
@@ -236,7 +236,7 @@ You sell a customer support tool, and the buyer runs support for a furniture bra
 Before the call.
 
 - [ ] The goal, the three unknowns and three possible next steps are written.
-- [ ] The question list passes the script, and at least three questions hold a detail from their world.
+- [ ] The question list passes the script, nothing on it was already answered, and the true details from their world are used.
 - [ ] Every fact in the plan has a source, and guesses are marked.
 - [ ] The price range and the reasons to say no are ready.
 
@@ -254,7 +254,7 @@ A plan is one page that can sit beside the call window.
 
 1. The goal of the call in one sentence and the next step you will propose.
 2. The agenda with times.
-3. The ten questions, adapted to this prospect, with the unknowns they cover.
+3. The questions, ten at most, adapted to this prospect, with the unknowns they cover.
 4. The three things you most need to learn.
 5. Known, guessed and unknown, as short bullets with sources.
 6. Three moments to be ready for, each with a line to say.

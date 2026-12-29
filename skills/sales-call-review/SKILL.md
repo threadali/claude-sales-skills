@@ -7,7 +7,7 @@ metadata:
 
 # Sales call review
 
-The call is where deals are won and lost, and it is easy never to look back at one. This skill reads a call turn by turn, counts who talked, checks what was covered and turns it into three things to keep, three to change and the messages that repair what was missed.
+The call is where deals are won and lost, and it is easy never to look back at one. This skill reads a call turn by turn, counts who talked, checks what was covered and turns it into what to keep, what to change and the messages that repair what was missed.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) for winning agency clients.
 
@@ -66,7 +66,7 @@ The shares are starting points, not rules. A buyer who asks for an explanation w
 7. **Find the turning points.** The best question, the answer that was not followed up, the point where the pitch started, the turn where the buyer's answers got shorter.
 8. **Score the call** on the scorecard, evidence first and number second.
 9. **Decide what happens to the deal** with the decision table.
-10. **Write three to keep and three to change.** Then draft the recap and the CRM note, and run the pass criteria.
+10. **Write what to keep and what to change**, up to three of each, the ones that matter most. Then draft the recap and the CRM note, and run the pass criteria.
 
 ## Count the talking
 Save the transcript as a text file where every turn starts with the speaker's name and a colon. Run the script from this skill's folder. Use `python3` where `python` is not found.
@@ -156,7 +156,7 @@ Mark each as covered, partly or missing.
 | Decision | Not asked | People or process, not both | Signer, process and timing known |
 | Next step | None | Vague | Dated, with an owner on each side |
 
-Eight or more is a strong call. Five to seven is workable with a good recap. Under five, plan a second call to cover what was missed.
+The total is a hint for comparing calls. Say in words how strong the call was and which gap matters most. An 8 with no signer named can still need a second call, and a 5 with a dated step may only need a good recap.
 
 - Write the quote first and the number after it. No quote, no 2.
 - Between two scores, give the lower one and say what would have earned the higher.
@@ -235,7 +235,7 @@ The review is done when all of these are true.
 - [ ] Every line the script pointed at was read, and harmless ones were dropped.
 - [ ] The coverage table has ten rows and no blanks. Missing is an answer.
 - [ ] The scorecard adds up, and each 2 has a quote.
-- [ ] There are three to keep and three to change, and each change has a replacement line.
+- [ ] What to keep and what to change are named, and each change has a replacement line.
 - [ ] Every figure in the recap was said on the call, and sums were redone.
 - [ ] Promises made by either side are on the action list with an owner and a date.
 - [ ] Nothing in the recap would embarrass the seller if the buyer's boss read it.
@@ -245,12 +245,12 @@ Then read the recap once as the buyer. If a line surprises you, fix it.
 ## Output format
 The written review uses short bullets. The counts, the coverage and the scores stay as tables.
 
-1. **Verdict.** Two lines. The score, what the buyer wanted and the one thing that matters most.
+1. **Verdict.** Two lines. What the buyer wanted, how strong the call was and the one thing that matters most, with the score beside it.
 2. **Must correct.** Anything untrue or promised, with the turn. Leave it out when there is none.
 3. The talk table and the four checks from the script.
 4. The coverage table with covered, partly or missing and a quote for each.
 5. The scorecard with a total.
-6. Three to keep and three to change, each with its turn and the line to use.
+6. What to keep and what to change, each with its turn and the line to use.
 7. The buyer's key lines, word for word, with turns.
 8. The recap email and a five line CRM note with the next step and its date.
 9. **Still open.** What the call did not settle, who can answer it, and which sources were skipped.
