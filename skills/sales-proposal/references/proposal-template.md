@@ -1,6 +1,6 @@
 # Proposal template
 
-Replace every line in brackets. Delete any section that does not apply, apart from scope, options, terms and next step. Three pages at most.
+Replace every line in brackets. Delete any section that does not apply, apart from scope, options, terms and next step. Usually three pages or fewer.
 
 ## Proposal for [buyer company]
 

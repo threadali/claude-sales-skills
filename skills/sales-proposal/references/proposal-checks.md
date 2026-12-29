@@ -80,7 +80,7 @@ Fifty eight checks for a proposal, a quote or a statement of work, before it goe
 
 - [ ] **H1. No leftovers.** **Script** for slots. Search for the last client's name, in the text, the file name and the document properties. This is the fault buyers remember.
 - [ ] **H2. Names are right.** Company, people, job titles. Fix, copy from their site or their email signature.
-- [ ] **H3. Three pages or fewer.** **Script** counts words. Fix, cut the "about us" first.
+- [ ] **H3. Usually three pages or fewer.** **Script** counts words. Fix, cut the "about us" first.
 - [ ] **H4. Headings tell the story.** Read the headings only. Fault, they could sit in any proposal. Fix, "what we found in the booking form".
 - [ ] **H5. Reads on a phone.** Wide tables break. Fix, three to five columns, or one option under another.
 

@@ -87,7 +87,7 @@ A fillable version is in [proposal-template.md](references/proposal-template.md)
 ## The method
 1. **Pull the raw material from the notes.** Four lists. Their words for the problem, their numbers, their conditions, and the people with a say. Anything missing becomes a question.
 2. **Write the summary first**, using their words and their numbers. If you cannot, discovery is not finished.
-3. **List the evidence.** Keep the findings that change the plan, ideally three. Mark anything that is your estimate and redo every sum.
+3. **List the evidence.** Keep only the findings that change the plan. Mark anything that is your estimate and redo every sum.
 4. **Write the scope** as things the buyer can check off, each with a count. Add the out of scope list and the access and approvals you need, with names and days.
 5. **Build three options** with the rules below.
 6. **Test the price** with the table below, from their side and from yours.
@@ -251,9 +251,9 @@ Picture a made up phone maker with three models, where a buyer can tell from a s
 Then read the final file, not the draft, from start to end before it is handed over.
 
 ## Output format
-1. The proposal in the seven parts, three pages at most.
+1. The proposal in the seven parts, usually three pages or fewer.
 2. The options as one table.
-3. A list of every claim and where it came from.
+3. The sentences only the person can confirm, such as a past result or a customer's name. Each with why, what you found and room for the answer. Leave the list out when there are none.
 4. What is assumed or missing, with the question that would settle each.
 5. A two line cover note for sending it after the walk through.
 
